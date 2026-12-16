@@ -1,2556 +1,614 @@
 # LAPORAN
-**Diperbarui pada:** 16-12-2026 06:37 WIB
+**Diperbarui pada:** 16-12-2026 07:09 WIB
 
-### 📁 MAC_PLAYLIST.M3U
-- ⚠️ **[FZ]** UK┃ SKY SPORTS+ EVENT 2 cocok [fz] (470302)
-- ⚠️ **[FZ]** UK┃ SKY SPORTS+ EVENT 11 cocok [fz] (470293)
-- ⚠️ **[EVENT]** PSF01 | 12:00 Liverpool vs Como // 18:00 Liverpool vs Como otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF02 | 14:00 Nottingham Forest vs Brest otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF03 | 16:00 Newcastle United vs Strasbourg otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF04 | 15:00 Arsenal vs Manchester City otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF05 | 15:00 Arsenal vs Manchester City otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF06 | 15:00 Arsenal vs Manchester City otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF07 | 14:30 Union Berlin vs Ipswich Town otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF08 | 15:00 Brentford vs Eintracht Frankfurt otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF10 | 15:00 Brighton & Hove Albion vs Bologna otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF11 | 15:00 Everton vs Lil otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF12 | 15:00 Newcastle United vs Bayer Leverkusen otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF13 | 15:00 Tottenham Hotspur vs Hoffenheim otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF14 | 15:00 Hull City vs Nice otomatis masuk jadwal
-- ⚠️ **[EVENT]** PSF15 | 15:45 Manchester United vs Milan otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 01 : Chelsea v  London City 12:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 02 : Barrow vs Kidderminster  20:00 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 03 : Georgia vs Hungary 17:00 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 04 : Portugal vs Denmark 19:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 05 : Northern Ireland vs Ukraine 19:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 06 : Austria vs Republic of Ireland 19:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 08 : Sweden vs Bosnia 19:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 09 : Manchester United vs Crystal Palace 12:45 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 10: Chelsea vs Manchester City 13:30 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 11 : Spurs vs Everton 15:00 pm otomatis masuk jadwal
-- ⚠️ **[EVENT]** Live Football 12 : Brighton vs Liverpool 17:15 pm otomatis masuk jadwal
-- ⚠️ **[FZ]** UK┃ TNT SPORTS BOX OFFICE FHD HEVC | cocok [fz] (12358)
-- ⚠️ **[EVENT]** D+ FR 13|  NCAA - Football - Eastern vs. Susquehanna (First Round) (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 17|  NCAA - Football - Syracuse vs. Boston College (2026-11-21 16:50:03) otomatis masuk jadwal
-- ⚠️ **[FZ]** USA┃ NBC SPORTS CHICAGO PLUS 2 HD cocok [fz] (587578)
-- ⚠️ **[EVENT]** USA Soccer01: Europe - UEFA Champions League : Paphos vs Monaco @ 12:45pm EST otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA Soccer02: Europe - UEFA Champions League : København vs Kairat @ 12:45pm EST otomatis masuk jadwal
-- ⚠️ **[BASI]** USA Soccer03: Europe - UEFA Champions League : Liverpool vs PSV @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[BASI]** USA Soccer04: Europe - UEFA Champions League : Arsenal vs Bayern München @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[BASI]** USA Soccer05: Europe - UEFA Champions League : Sporting CP vs Club Brugge @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[BASI]** USA Soccer06: Europe - UEFA Champions League : PSG vs Tottenham Hotspur @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[BASI]** USA Soccer07: Europe - UEFA Champions League : Atlético Madrid vs Internazionale @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[BASI]** USA Soccer08: Europe - UEFA Champions League : Olympiakos Piraeus vs Real Madrid @ 03:00pm EST diblokir (KADALUARSA)
-- ⚠️ **[FZ]** USA┃ PARAMOUNT+ SPORT 7 | CONCACAF NATIONS LEAGUE PUERTO RICO VS ARUBA NOV 15 6:50 PM cocok [fz] (9169)
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 13 | UEFA EUROPA LEAGUE THE GOLAZO SHOW NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 14 | UEFA EUROPA LEAGUE BODØ GLIMT VS QARABAĞ FK NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 15 | UEFA EUROPA LEAGUE EINTRACHT FRANKFURT VS SLAVIA PRAHA NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 16 | UEFA EUROPA LEAGUE GALATASARAY VS TOTTENHAM NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 17 | UEFA EUROPA LEAGUE NICE VS TWENTE NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[EVENT]** USA┃ PARAMOUNT+ SPORT 18 | UEFA CONFERENCE LEAGUE BAČKA TOPOLA VS LUGANO NOV 7 12:00 PM ET otomatis masuk jadwal
-- ⚠️ **[FZ]** NL┃ HBO MAX SPORT 35 | cocok [fz] (589381)
-- ⚠️ **[FZ]** NL┃ ZIGGO SPORT 2 8K+ UHD cocok [fz] (392311)
-- ⚠️ **[FZ]** NL┃ ZIGGO SPORT 5 8K+ UHD cocok [fz] (392311)
-- ⚠️ **[FZ]** NL┃ ZIGGO SPORT 6 8K+ UHD cocok [fz] (392317)
-- ⚠️ **[EVENT]** Tallon vs Blockx, Alexander @ Dec 13 13:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  01" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="[line.ciao-ott.net] PPV┃ TENNIS PPV" tvg-chno="1886",Griekspoor, Tallon vs Blockx, Alexander @ Dec 13 13:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  01 otomatis masuk jadwal
-- ⚠️ **[EVENT]** Félix vs Humbert, Ugo @ Dec 13 14:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  02" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="[line.ciao-ott.net] PPV┃ TENNIS PPV" tvg-chno="1887",Auger-Aliassime, Félix vs Humbert, Ugo @ Dec 13 14:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  02 otomatis masuk jadwal
-- ⚠️ **[EVENT]** Brandon vs Rune, Holger @ Dec 13 15:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  03" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="[line.ciao-ott.net] PPV┃ TENNIS PPV" tvg-chno="1888",Nakashima, Brandon vs Rune, Holger @ Dec 13 15:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  03 otomatis masuk jadwal
-- ⚠️ **[EVENT]** Andrey vs Borg, Leo @ Dec 13 16:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  04" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="[line.ciao-ott.net] PPV┃ TENNIS PPV" tvg-chno="1889",Rublev, Andrey vs Borg, Leo @ Dec 13 16:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  04 otomatis masuk jadwal
-- ⚠️ **[EVENT]** Martin vs Blanch, Darwin @ Dec 13 17:00 PM - Next Gen ATP Finals :Tennis  05" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" group-title="[line.ciao-ott.net] PPV┃ TENNIS PPV" tvg-chno="1890",Landaluce, Martin vs Blanch, Darwin @ Dec 13 17:00 PM - Next Gen ATP Finals :Tennis  05 otomatis masuk jadwal
-- ⚠️ **[EVENT]** TBD vs TBD @ Dec 13 17:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  06 otomatis masuk jadwal
-- ⚠️ **[FZ]** F1 TV┃ HAD HADJAR ┃ ALPHA TAURI cocok [fz] (3625)
-- ⚠️ **[FZ]** IE┃ PREMIER SPORTS 1 4K cocok [fz] (483396)
-- ⚠️ **[FZ]** IE┃ PREMIER SPORTS 2 4K cocok [fz] (483395)
-- ⚠️ **[FZ]** FR┃ BEIN SPORTS 1 HD cocok [fz] (410418)
-- ⚠️ **[EVENT]** D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 03|  NCAA - Football - William & Mary vs. Richmond (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 05|  NCAA - Football - Vanderbilt vs. #24 Florida (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 07|  NCAA - Football - #10 BYU vs. Kansas (2026-11-21 16:50:32) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 08|  NCAA - Football - Colorado vs. Cincinnati (2026-11-21 16:50:01) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 09|  NCAA - Football - Memphis vs. Navy (2026-11-21 16:50:05) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 10|  NCAA - Football - North Texas vs. Tulane (2026-11-21 16:50:04) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 11|  NCAA - Football - Long Island University vs. Robert Morris (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 12|  NCAA - Football - Wofford vs. #25 Ole Miss (2026-11-21 16:50:03) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 15|  NCAA - Football - Bridgewater State vs. Amherst (First Round) (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 16|  NCAA - Football - Fayetteville State vs. #2 Kutztown (PA) (First Round) (2026-11-21 16:50:03) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 18|  NCAA - Football - Rensselaer vs. Trinity (CT) (First Round) (2026-11-21 16:50:06) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 19|  NCAA - Football - Monmouth-Illinois vs. Heidelberg (First Round) (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 20|  NCAA - Football - #11 Wake Forest vs. Georgia Tech (2026-11-21 16:50:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 22|  Spanish LALIGA - Séville FC - Betis Séville (2026-11-21 17:13:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 23|  NCAA - Football - Lafayette Home Feed - Lehigh vs. Lafayette (2026-11-21 17:20:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 24|  NCAA - Football - Cornell vs. Columbia (2026-11-21 16:50:01) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 25|  Full Metal Plaquettes (2026-11-21 17:40:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 26|  Spanish LALIGA - Rayo Vallecano - Valence CF (2026-11-21 14:58:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 27|  NCAA - Football - North Carolina vs. Virginia (2026-11-21 17:20:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 28|  NCAA - Football - Truman State vs. #1 Ferris State (First Round) (2026-11-21 17:20:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 29|  NCAA - Football - Lehigh Away Feed - Lehigh vs. Lafayette (2026-11-21 17:20:00) otomatis masuk jadwal
-- ⚠️ **[EVENT]** D+ FR 30|  Full Metal Plaquettes (2026-11-21 15:40:00) otomatis masuk jadwal
-- ⚠️ **[FZ]** GR┃ NOVA SPORTS PRIME HD cocok [fz] (418724)
-- ⚠️ **[FZ]** GR┃ MAGENTA SPORT 6 HD cocok [fz] (561885)
-- ⚠️ **[FZ]** GR┃ EUROSPORT 2 FHD cocok [fz] (413189)
-- ⚠️ **[FZ]** IT┃ SKY SPORT GOLF FHD cocok [fz] (524063)
-- ⚠️ **[FZ]** ES┃ EUROSPORT 1 cocok [fz] (497447)
-- ⚠️ **[FZ]** HU┃ DIGI SPORT 1 HD cocok [fz] (381835)
-- ⚠️ **[FZ]** HU┃ DIGI SPORT 3 HD cocok [fz] (381833)
-- ⚠️ **[FZ]** PL┃ TVP SPORT HD cocok [fz] (12191)
-- ⚠️ **[FZ]** AR┃ BEIN SPORTS 7 HD S1 cocok [fz] (422349)
-- ⚠️ **[FZ]** AR┃ BEIN SPORTS 8 HD S3 cocok [fz] (9568)
-- ⚠️ **[FZ]** AR┃ BEIN SPORTS 9 HD S3 cocok [fz] (9169)
-- ⚠️ **[FZ]** AR┃ STARZPLAY SPORTS CRICLIFE 2 4K cocok [fz] (7232)
-- ⚠️ **[FZ]** MT┃ TVM SPORT+ cocok [fz] (451927)
-- ⚠️ **[FZ]** SPORTS┃ SONY TEN SPORTS 2 HD cocok [fz] (397399)
-- ⚠️ **[FZ]** HK┃ NOW SPORTS 2 cocok [fz] (538282)
-- ⚠️ **[FZ]** HK┃ NOW PREMIER SPORTS 7 cocok [fz] (538282)
-- ⚠️ **[FZ]** HK┃ NOW PREMIER SPORTS 8 cocok [fz] (538282)
-- ⚠️ **[FZ]** ARG┃ DIRECTV SPORTS 2 HD cocok [fz] (10675)
-- ⚠️ **[FZ]** FI┃ V SPORT JAKIEKKO HD cocok [fz] (524124)
-- ⚠️ **[FZ]** FI┃ V SPORT GOLF HD cocok [fz] (524123)
--  **[KS]** UCL┃ TNT SPORTS 1 HD [UK] tidak cocok id epg
--  **[KS]** UCL┃ TNT SPORTS 2 HD [UK] tidak cocok id epg
--  **[KS]** UCL┃ TNT SPORTS 3 HD [UK] tidak cocok id epg
--  **[KS]** UCL┃ TNT SPORTS 4 HD [UK] tidak cocok id epg
--  **[KS]** UCL┃ TNT SPORTS 5 HD [UK] tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 1 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 3 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 4 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 5 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 6 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 7 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 8 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 9 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 10 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 12 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 13 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 14 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 15 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 16 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 17 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 18 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 19 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 20 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 21 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 22 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 23 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 24 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 25 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 26 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 27 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 28 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 29 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 30 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 31 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 32 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 33 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 34 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 35 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 36 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 37 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 38 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 39 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 40 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 41 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 42 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 43 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 44 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 45 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 46 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 47 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 48 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 49 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 50 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 51 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 52 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 53 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 54 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 55 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 56 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 57 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 58 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 59 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 60 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 61 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 62 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 63 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 64 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 65 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 66 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 67 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 68 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 69 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 70 tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ EVENT 71 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 1 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 2 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 3 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 4 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 5 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 6 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 7 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 8 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 9 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 10 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 11 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 12 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 13 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 14 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 15 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 16 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 17 tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS EVENT 18 tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS RAW 50FPS ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS ULTIMATE 4K tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 RAW 50FPS tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS RAW ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 RAW tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS HEVC RAW ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 HEVC RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 HEVC RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 HEVC RAW tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 HEVC RAW tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS HEVC FHD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 HEVC FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS HEVC HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 HEVC HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 HEVC HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 HEVC HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 HEVC HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS FHD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 FHD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 1 HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 2 HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 3 HD tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS 4 HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS 4K ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENTS 4K tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 4K tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS 1 4K tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS 2 4K tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS RAW DOLBY ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENT 50 FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS PREMIER LEAUGE 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS FOOTBALL 50 FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MIX RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS RACING RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS TENNIS RAW 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS GOLF 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ RAW 50FPS tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS HEVC FHD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENTS HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS FOOTBALL HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MIX HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS RACING HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS TENNIS HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS GOLF HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA TV HEVC FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS HEVC HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENTS HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS FOOTBALL HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MIX HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS RACING HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS TENNIS HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS GOLF HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ HEVC HD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA TV HEVC HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS FHD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENT FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS PREMIER LEAGUE FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS FOOTBALL FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MIX FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS RACING FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS TENNIS FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS GOLF FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA TV FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MAIN EVENT HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS FOOTBALL HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS MIX HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS RACING HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS TENNIS HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS GOLF HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS+ HD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA TV HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ PREMIER SPORTS ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 RAW 50FPS FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 RAW 50FPS FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 HEVC FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 HEVC FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 HEVC HD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 HEVC HD IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 FHD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 HD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 HD (IRELAND) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 FHD (UK) tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 FHD (UK) tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 1 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 2 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 3 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 4 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 5 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 6 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 7 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 8 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 9 tidak cocok id epg
--  **[KS]** UK┃ PREMIER LEAGUE+ 10 tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ BEIN SPORTS EN LIVE ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 EN FHD tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 EN FHD tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 EN FHD HEVC tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 EN FHD HEVC tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 EN HD tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 EN HD tidak cocok id epg
--  **[KS]** UK┃ ☰☰☰☰ ┃UK┃ BEIN SPORTS EN 4K (MATCH TIME) ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 4K EN FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ EIN SPORTS 2 4K EN FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 4K EN HEVC FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 4K EN HEVC FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 4K EN HD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 4K EN HD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ ☰☰☰☰ ┃UK┃ BEIN SPORTS EN UHD (MATCH TIME) ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 UHD EN FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 UHD EN FHD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 UHD EN HEVC (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 UHD EN HEVC (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 1 UHD EN HD (MATCH TIME) tidak cocok id epg
--  **[KS]** UK┃ BEIN SPORTS 2 UHD EN HD (MATCH TIME) tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ LA LIGA TEAMS ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - REAL MADRID FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - BARCELONA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - ATLETICO MADRID FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - ATHLETIC BILBAO FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - SEVILLA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - VALENCIA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - VILLAREAL FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - REAL BETIS FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - REAL OVIEDO FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - REAL SOCIEDAD FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - ALAVES FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - CADIZ FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - CELTA VIGO FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - ELCHE FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - ESPANYOL FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - GETAFE FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - GIRONA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - LEVANTE FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - MALLORCA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - OSASUNA FHD tidak cocok id epg
--  **[KS]** UK┃ LA LIGA - RAYO VALLECANO FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SERIE A TEAMS ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SERIE A - JUVENTUS FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - INTER MILAN FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - AC MILAN FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - NAPOLI FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - AS ROMA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - ATALANTA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - BOLOGNA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - CAGLIARI FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - COMO FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - CREMONESE FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - FIORENTINA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - GENOA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - LAZIO FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - LECCE FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - PARMA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - PISA FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - SASSUOLO FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - TORINO FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - UDINESE FHD tidak cocok id epg
--  **[KS]** UK┃ SERIE A - VERONA FHD tidak cocok id epg
--  **[KS]** UK┃ ☰☰☰☰ ┃UK┃ HUB PREMIER PPV ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 2 4K UHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 1 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 2 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 3 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 4 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 5 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 6 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 7 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 8 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 9 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 10 FHD tidak cocok id epg
--  **[KS]** UK┃ HUB PREMIER 11 FHD tidak cocok id epg
--  **[KS]** UEFA - 20 Brann vs Sporting Braga 5:45 PM tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ SKY SPORTS F1 ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 UHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 FHD 50FPS tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HEVC FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HEVC HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 FHD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 HD tidak cocok id epg
--  **[KS]** UK┃ SKY SPORTS F1 tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ F1 TV PRO ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ F1 LIVE FHD tidak cocok id epg
--  **[KS]** UK┃ F1 TV PRO INTERNATIONAL tidak cocok id epg
--  **[KS]** UK┃ F1 TV PRO INTERNATIONAL [FX ONLY] tidak cocok id epg
--  **[KS]** ☰☰☰☰ UK┃ TNT SPORTS BOX OFFICE ☰☰☰☰ tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS BOX OFFICE FHD | tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS BOX OFFICE HD | tidak cocok id epg
--  **[KS]** UK┃ TNT SPORTS BOX OFFICE | tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 1 8K tidak cocok id epg
--  **[KS]** UK┃ PREMIER SPORTS 2 8K tidak cocok id epg
--  **[KS]** UK┃ LA LIGA TV 8K tidak cocok id epg
--  **[KS]** UKR┃ SETANTA SPORTS HD tidak cocok id epg
--  **[KS]** UKR┃ SETANTA SPORTS+ HD tidak cocok id epg
--  **[KS]** MOTOGP┃ FOX SPORTS 1 HD tidak cocok id epg
--  **[KS]** MOTOGP┃ FOX SPORTS 506 HD tidak cocok id epg
--  **[KS]** F1 TV┃ RUS RUSSELL ┃ MERCEDES tidak cocok id epg
--  **[KS]** DE┃ SPORT DIGITAL FUSSBALL HD tidak cocok id epg
--  **[KS]** DE┃ SPORT DIGITAL FUSSBALL 4K tidak cocok id epg
--  **[KS]** DE┃ SPORT DIGITAL FUSSBALL FHD tidak cocok id epg
--  **[KS]** DE┃ SPORT DIGITAL FUSSBALL HD tidak cocok id epg
--  **[KS]** DE┃ SERVUS TV MOTORSPORT FHD tidak cocok id epg
--  **[KS]** DE┃ SERVUS TV MOTORSPORT HD tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | RUS RUSSELL | MERCEDES tidak cocok id epg
--  **[KS]** FR┃ TF1 PLUS 1 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 1 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 2 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 3 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 4 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 5 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 6 FHD tidak cocok id epg
--  **[KS]** AT┃ SKY SPORT AUSTRIA 7 FHD tidak cocok id epg
--  **[KS]** GR┃ SPORT PLUS HD tidak cocok id epg
--  **[KS]** IT┃ SPORT ITALIA PLUS HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTS 1 HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTS 2 HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTSNET LA HD tidak cocok id epg
--  **[KS]** USA┃ FOX SPORTS 1 HD tidak cocok id epg
--  **[KS]** USA┃ FOX SPORTS 2 HD tidak cocok id epg
--  **[KS]** USA┃ FOX SPORTS RACING tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS HD [ESPANOL] tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS LA LIGA HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS XTRA HD tidak cocok id epg
--  **[KS]** USA┃ CBS SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ FUBO SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ MONUMENTAL SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ ELEVEN SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ NBA TV HD tidak cocok id epg
--  **[KS]** USA┃ NBA BET HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL 2 HD tidak cocok id epg
--  **[KS]** USA┃ ALTITUDE SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS ARIZONA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS ARIZONA EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS DETROIT HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS DETROIT PLUS HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS DETROIT EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS INDIANA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS INDIANA EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS MIDWEST HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS MIDWEST PLUS HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS OHIO HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS OHIO EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS OKLAHOMA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS OKLAHOMA PLUS tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH WEST DALLAS HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTHWEST DALLAS EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS NORTH EXTRA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS FLORIDA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS CAROLINA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS CINCINNATI HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS GREAT LAKES HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH EAST GEORGIA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH EAST NORTH CAROLINA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOUTH WEST HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS KANSAS CITY HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS NEW ORLEANS HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS NORTH HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SAN DIEGO HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SOCAL HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS SUN NORTH FLORIDA HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS TENNESSEE HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS WEST HD tidak cocok id epg
--  **[KS]** USA┃ BALLY SPORTS WISCONSIN HD tidak cocok id epg
--  **[KS]** USA┃ AT&T SPORTSNET PITTSBURGH HD tidak cocok id epg
--  **[KS]** USA┃ AT&T SPORTSNET ROCKY MOUNTAIN HD tidak cocok id epg
--  **[KS]** USA┃ AT&T SPORTSNET ROCKY MOUNTAIN PLUS HD tidak cocok id epg
--  **[KS]** USA┃ AT&T SPORTSNET ROCKY MOUNTAIN WEST HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS 4 HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS 5 HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS 6 HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS 7 HD tidak cocok id epg
--  **[KS]** USA┃ BEIN SPORTS 8 HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS PEACOCK HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS BAY AREA HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS BAY AREA PLUS HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS BOSTON HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS CALIFORNIA HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS CALIFORNIA PLUS HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS CHICAGO HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS CHICAGO PLUS HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS NORTH WEST HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS PHILADELPHIA HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS PHILADELPHIA PLUS HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS WASHINGTON HD tidak cocok id epg
--  **[KS]** USA┃ NBC SPORTS WASHINGTON PLUS HD tidak cocok id epg
--  **[KS]** USA┃ ROOT SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ ROOT SPORTS NORTH WEST PLUS HD tidak cocok id epg
--  **[KS]** USA┃ ROOT SPORTS PLUS HD tidak cocok id epg
--  **[KS]** USA┃ ROOT SPORTS PLUS 2 HD tidak cocok id epg
--  **[KS]** USA┃ SPORTSNET NEW YORK HD tidak cocok id epg
--  **[KS]** USA┃ SPORTSNET NEW YORK SNY HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTSNET LA DODGERS HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTSNET LAKERS HD tidak cocok id epg
--  **[KS]** USA┃ SPECTRUM SPORTSNET LAKERS ALTERNATE HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 1 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 2 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 3 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 4 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 5 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 6 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 7 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 8 HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 9 HD tidak cocok id epg
--  **[KS]** USA┃ SNY SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ BARSTOOL SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ FNTSY SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ MARQUEE SPORTS NETWORK HD tidak cocok id epg
--  **[KS]** USA┃ PX SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ SPORTSGRID HD tidak cocok id epg
--  **[KS]** USA┃ SPORTSMAN HD tidak cocok id epg
--  **[KS]** USA┃ TCN SPORTS PHILADELFIA HD tidak cocok id epg
--  **[KS]** USA┃ TYC SPORTS HD tidak cocok id epg
--  **[KS]** USA┃ LATIN BEIN SPORTS CONNECT LALIGA tidak cocok id epg
--  **[KS]** USA┃ SPORTING KANSAS CITY tidak cocok id epg
--  **[KS]** USA┃ TENNIS TV FHD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL HD tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 1 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 2 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 3 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 4 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 5 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 6 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 7 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 8 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 9 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 10 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 11 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 12 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 13 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 14 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 15 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 16 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 17 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 18 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 19 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 20 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 21 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 22 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 23 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 24 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 25 tidak cocok id epg
--  **[KS]** USA┃ TENNIS CHANNEL PLUS 26 tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 1 | CONCACAF NATIONS LEAGUE CAYMAN ISLANDS VS GUADELOUPE NOV 15 2:50 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 2 | CONCACAF NATIONS LEAGUE ST LUCIA VS GRENADA NOV 15 2:50 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 3 | CONCACAF NATIONS LEAGUE SINT MAARTEN VS HAITI NOV 15 3:50 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 4 | CONCACAF NATIONS LEAGUE BARBADOS VS GUYANA NOV 15 5:50 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 5 | CONCACAF NATIONS LEAGUE SAINT MARTIN VS CURACAO NOV 15 5:50 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 6 | CONCACAF NATIONS LEAGUE SURINAME VS CANADA NOV 15 6:20 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 8 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 9 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 10 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 11 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 12 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 19 | SERIE A GENOA VS COMO NOV 7 2:35 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 20 | UEFA CONFERENCE LEAGUE COPENHAGEN VS İSTANBUL BAŞAKŞEHIR NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 21 | UEFA CONFERENCE LEAGUE REAL BETIS VS CELJE NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 22 | UEFA EUROPA LEAGUE ATHLETIC CLUB VS SLAVIA PRAHA OCT 24 2:45 PM tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 23 | UEFA CONFERENCE LEAGUE DJURGÅRDEN VS PANATHINAIKOS NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 24 | UEFA CONFERENCE LEAGUE CHELSEA VS NOAH NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 25 | UEFA CONFERENCE LEAGUE HEART OF MIDLOTHIAN VS HEIDENHEIM NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 26 | UEFA CONFERENCE LEAGUE APOEL VS FIORENTINA NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 27 | UEFA CONFERENCE LEAGUE LARNE VS ST GALLEN NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 28 | UEFA EUROPA LEAGUE DYNAMO KYIV VS FERENCVÁROS NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 29 | UEFA EUROPA LEAGUE AJAX VS MACCABI TEL AVIV NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 30 | UEFA EUROPA LEAGUE HOFFENHEIM VS LYON NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 31 | UEFA CONFERENCE LEAGUE VITÓRIA SC VS MLADÁ BOLESLAV NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 32 | UEFA CONFERENCE LEAGUE JAGIELLONIA BIAŁYSTOK VS MOLDE NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 33 | UEFA EUROPA LEAGUE RFS VS ANDERLECHT NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 34 | UEFA EUROPA LEAGUE AZ ALKMAAR VS FENERBAHÇE NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 35 | UEFA EUROPA LEAGUE VIKTORIA PLZEŇ VS REAL SOCIEDAD NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 36 | UEFA EUROPA LEAGUE LAZIO VS PORTO NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 37 | UEFA EUROPA LEAGUE MAN UNITED VS PAOK NOV 7 2:45 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 38 | ENGLISH FOOTBALL LEAGUE WEST BROMWICH ALBION VS BURNLEY NOV 7 2:50 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 39 | ARGENTINA LIGA VÉLEZ SARSFIELD VS TIGRE NOV 7 6:50 PM ET tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 40 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 41 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 42 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 43 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 44 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 45 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 46 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 47 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 48 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 49 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 50 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 51 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 52 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 53 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 54 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 55 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 56 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 57 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 58 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 59 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 60 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 61 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 62 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 63 | tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 64 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 65 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 66 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 67 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 68 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 69 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 70 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 71 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 72 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 73 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 74 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 75 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 76 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 77 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 78 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 79 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 80 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 81 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 82 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 83 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 84 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 85 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 86 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 87 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 88 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 89 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 90 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 91 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 92 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 93 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 94 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 95 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 96 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 97 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 98 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 99 | NO EVENT tidak cocok id epg
--  **[KS]** USA┃ PARAMOUNT+ SPORT 100 | NO EVENT tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 501 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 502 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 503 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 504 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 505 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 506 HD tidak cocok id epg
--  **[KS]** AU┃ FOX SPORTS 507 HD tidak cocok id epg
--  **[KS]** AU┃ BEIN SPORTS 1 HD tidak cocok id epg
--  **[KS]** AU┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** AU┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** SA┃ SABC SPORTS HD tidak cocok id epg
--  **[KS]** RU┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** RU┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** IL┃ YES SPORT 5 PLUS HD tidak cocok id epg
--  **[KS]** BR┃ FOX SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ ESPN SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ FOX SPORTS 1 HD tidak cocok id epg
--  **[KS]** ARG┃ FOX SPORTS 2 HD tidak cocok id epg
--  **[KS]** ARG┃ FOX SPORTS 3 HD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS PLUS OPC.2 FHD tidak cocok id epg
--  **[KS]** COL┃ FOX SPORTS 2 HD tidak cocok id epg
--  **[KS]** COL┃ FOX SPORTS 3 HD tidak cocok id epg
--  **[KS]** MX┃ FOX SPORTS 2 HD tidak cocok id epg
--  **[KS]** MX┃ FOX SPORTS 3 HD tidak cocok id epg
--  **[KS]** MX┃ FOX SPORTS PREMIUM tidak cocok id epg
--  **[KS]** MX┃ FOX SPORTS DEPORTES HD tidak cocok id epg
--  **[KS]** MX┃ FOX SPORTS DEPORTES HD tidak cocok id epg
--  **[KS]** CHL┃ FOX SPORTS 1 HD tidak cocok id epg
--  **[KS]** CHL┃ FOX SPORTS 2 HD tidak cocok id epg
--  **[KS]** CHL┃ FOX SPORTS 3 HD tidak cocok id epg
--  **[KS]** F1 TV┃ SAI SAINZ ┃ WILLIAMS tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | SAI SAINZ | WILLIAMS tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT SELECT HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 1 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 2 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 3 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 4 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 5 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 6 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 7 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT 9 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT POP-UP 1 HD tidak cocok id epg
--  **[KS]** NZ┃ SKY SPORT POP-UP 2 HD tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 1 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 2 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 3 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 4 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 5 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ ZIGGO SPORT 6 HD [NL] tidak cocok id epg
--  **[KS]** UCL┃ BEIN SPORTS 1 HD [AR] tidak cocok id epg
--  **[KS]** UCL┃ BEIN SPORTS 2 HD [AR] tidak cocok id epg
--  **[KS]** UCL┃ BEIN SPORTS 3 HD [AR] tidak cocok id epg
--  **[KS]** UCL┃ CANAL+ SPORT HD [FR] tidak cocok id epg
--  **[KS]** UCL┃ SKY SPORT UNO HD [IT] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 1 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 2 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 3 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 4 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 5 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 6 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 7 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 8 HD [AL] tidak cocok id epg
--  **[KS]** UCL┃ TRING SPORT 9 HD [AL] tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 1 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 2 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 3 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 5 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 6 HD tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 1 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 2 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 3 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 5 4K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 6 4K tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 1 4K tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 2 4K tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 1 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 2 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 3 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 4 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 5 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 6 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 7 tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 8 tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 9 tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY PREMIER LEAGUE 10 tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 1 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 3 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 4 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 5 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 6 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 7 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 8 | tidak cocok id epg
--  **[KS]** NL┃ VIAPLAY BUNDESLIGA 9 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 1 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 2 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 3 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 4 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 5 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 6 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 7 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 8 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 9 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 10 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 11 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 12 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 13 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 14 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 15 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 16 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 17 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 18 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 19 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 20 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 21 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 22 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 23 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 24 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 25 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 26 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 27 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 28 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 29 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 30 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 31 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 32 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 33 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 34 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 36 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 37 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 38 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 39 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 40 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 41 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 42 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 43 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 44 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 45 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 46 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 47 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 48 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 49 | tidak cocok id epg
--  **[KS]** NL┃ HBO MAX SPORT 50 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 1 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 2 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 3 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 4 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 5 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 6 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 7 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 8 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 9 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 10 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 11 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 12 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 13 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 14 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 15 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 16 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 17 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 18 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 19 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 20 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 21 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 22 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 23 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 24 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 25| tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 26 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 27 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 28 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 29 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 30 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 31 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 32 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 33 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 34 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 35 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 36 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 37 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 38 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 39 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 40 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 41 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 42 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 43 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 44 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 45 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 46 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 47 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 48 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 49 | tidak cocok id epg
--  **[KS]** NL┃ PRIME VIDEO SPORT 50 | tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 1 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 2 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 3 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 4 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 5 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 6 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 7 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 8 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 9 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 10 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 11 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 12 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 13 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 14 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 15 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 16 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 17 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 18 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 19 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 20 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 21 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 22 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 23 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 24 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 25 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 26 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 27 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 28 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 29 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 30 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 31 HD tidak cocok id epg
--  **[KS]** NL┃ DISNEY+ SPORT 32 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 1 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 2 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 3 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 5 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 6 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ EURO SPORT 1 FHD 50FPS tidak cocok id epg
--  **[KS]** NL┃ EURO SPORT 2 FHD 50FPS tidak cocok id epg
--  **[KS]** CANAL+┃ ZIGGO SPORT 1 HD tidak cocok id epg
--  **[KS]** CANAL+┃ ZIGGO SPORT 2 HD tidak cocok id epg
--  **[KS]** CANAL+┃ ZIGGO SPORT 6 HD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 1 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 2 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 3 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 5 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 6 8K tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 1 8K tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 2 8K tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 8K+ UHD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 3 8K+ UHD tidak cocok id epg
--  **[KS]** NL┃ ZIGGO SPORT 4 8K+ UHD tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 1 8K+ UHD tidak cocok id epg
--  **[KS]** NL┃ EUROSPORT 2 8K+ UHD tidak cocok id epg
--  **[KS]** NL┃ EUROVISION SPORT tidak cocok id epg
--  **[KS]** NL┃ TENNIS TV tidak cocok id epg
--  **[KS]** NL┃ TENNIS+ tidak cocok id epg
--  **[KS]** NL┃ WORLD OF FREESPORTS tidak cocok id epg
--  **[KS]** NL┃ SPORTS FIRST TV tidak cocok id epg
--  **[KS]** NL┃ FREE LIVE SPORTS tidak cocok id epg
--  **[KS]** EN┃ TNT SPORTS BOX OFFICE FHD HEVC tidak cocok id epg
--  **[KS]** EN┃ TNT SPORTS BOX OFFICE FHD tidak cocok id epg
--  **[KS]** EN┃ TNT SPORTS BOX OFFICE HD tidak cocok id epg
--  **[KS]** MOTOGP┃ TNT SPORTS 2 FHD HEVC tidak cocok id epg
--  **[KS]** MOTOGP┃ TNT SPORT 2 FHD tidak cocok id epg
--  **[KS]** MOTOGP┃ TNT SPORT 2 HD tidak cocok id epg
--  **[KS]** MOTOGP┃ TNT SPORT 2 tidak cocok id epg
--  **[KS]** PPV┃ TENNIS TV FHD tidak cocok id epg
--  **[KS]** PPV┃ TENNIS CHANNEL FHD tidak cocok id epg
--  **[KS]** :Tennis  07 tidak cocok id epg
--  **[KS]** :Tennis  08 tidak cocok id epg
--  **[KS]** :Tennis  09 tidak cocok id epg
--  **[KS]** :Tennis  10 tidak cocok id epg
--  **[KS]** :Tennis  11 tidak cocok id epg
--  **[KS]** :Tennis  12 tidak cocok id epg
--  **[KS]** :Tennis  13 tidak cocok id epg
--  **[KS]** :Tennis  14 tidak cocok id epg
--  **[KS]** :Tennis  15 tidak cocok id epg
--  **[KS]** :Tennis  16 tidak cocok id epg
--  **[KS]** :Tennis  17 tidak cocok id epg
--  **[KS]** :Tennis  18 tidak cocok id epg
--  **[KS]** :Tennis  19 tidak cocok id epg
--  **[KS]** :Tennis  20 tidak cocok id epg
--  **[KS]** :Tennis  21 tidak cocok id epg
--  **[KS]** :Tennis  22 tidak cocok id epg
--  **[KS]** :Tennis  23 tidak cocok id epg
--  **[KS]** :Tennis  24 tidak cocok id epg
--  **[KS]** :Tennis  25 tidak cocok id epg
--  **[KS]** :Tennis  26 tidak cocok id epg
--  **[KS]** :Tennis  27 tidak cocok id epg
--  **[KS]** :Tennis  28 tidak cocok id epg
--  **[KS]** :Tennis  29 tidak cocok id epg
--  **[KS]** :Tennis  30 tidak cocok id epg
--  **[KS]** :Tennis  32 tidak cocok id epg
--  **[KS]** :Tennis  33 tidak cocok id epg
--  **[KS]** :Tennis  34 tidak cocok id epg
--  **[KS]** :Tennis  35 tidak cocok id epg
--  **[KS]** :Tennis  36 tidak cocok id epg
--  **[KS]** :Tennis  37 tidak cocok id epg
--  **[KS]** :Tennis  38 tidak cocok id epg
--  **[KS]** :Tennis  39 tidak cocok id epg
--  **[KS]** :Tennis  40 tidak cocok id epg
--  **[KS]** :Tennis  41 tidak cocok id epg
--  **[KS]** :Tennis  42 tidak cocok id epg
--  **[KS]** :Tennis  43 tidak cocok id epg
--  **[KS]** :Tennis  44 tidak cocok id epg
--  **[KS]** :Tennis  45 tidak cocok id epg
--  **[KS]** :Tennis  46 tidak cocok id epg
--  **[KS]** :Tennis  47 tidak cocok id epg
--  **[KS]** :Tennis  48 tidak cocok id epg
--  **[KS]** :Tennis  49 tidak cocok id epg
--  **[KS]** :Tennis  50 tidak cocok id epg
--  **[KS]** ☰☰☰☰ FORMULA 1 | MOTOGP ☰☰☰☰ tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO HD [OLAV MOL] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO LIVE HD tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO INT HD tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [NL] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [DE] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [FR] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [ES] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [PT] tidak cocok id epg
--  **[KS]** F1 TV┃ F1 TV PRO [FX] tidak cocok id epg
--  **[KS]** F1 TV┃ DATA CHANNEL tidak cocok id epg
--  **[KS]** F1 TV┃ MAP TRACKER tidak cocok id epg
--  **[KS]** F1 TV┃ VER VERSTAPPEN ┃ RED BULL RACING tidak cocok id epg
--  **[KS]** F1 TV┃ LAW LAWSON ┃ RED BULL RACING tidak cocok id epg
--  **[KS]** F1 TV┃ ANT KIMI ANTONELLI ┃ MERCEDES tidak cocok id epg
--  **[KS]** F1 TV┃ LEC LECLERC ┃ FERRARI tidak cocok id epg
--  **[KS]** F1 TV┃ HAM HAMILTON ┃ FERRARI tidak cocok id epg
--  **[KS]** F1 TV┃ NOR NORRIS ┃ MCLAREN tidak cocok id epg
--  **[KS]** F1 TV┃ OSC PIASTRY ┃ MCLAREN tidak cocok id epg
--  **[KS]** F1 TV┃ STR STROLL ┃ ASTON MARTIN tidak cocok id epg
--  **[KS]** F1 TV┃ GAS GASLY ┃ ALPINE tidak cocok id epg
--  **[KS]** F1 TV┃ TSU TSUNODA ┃ ALPHA TAURI tidak cocok id epg
--  **[KS]** F1 TV┃ ALO ALONSO ┃ ASTON MARTIN tidak cocok id epg
--  **[KS]** F1 TV┃ DOO DOOHAN ┃ ALPINE tidak cocok id epg
--  **[KS]** F1 TV┃ HUL HULKENBERG ┃ SAUBER / AUDI tidak cocok id epg
--  **[KS]** F1 TV┃ BOR BORTOLETO┃ SAUBER / AUDI tidak cocok id epg
--  **[KS]** F1 TV┃ OCO OCON ┃ HAASTEAM tidak cocok id epg
--  **[KS]** F1 TV┃ BEA BEARMAN ┃ HAASTEAM tidak cocok id epg
--  **[KS]** F1 TV┃ ALB ALBON ┃ WILLIAMS tidak cocok id epg
--  **[KS]** BE┃ SPORT 10 HD tidak cocok id epg
--  **[KS]** BE┃ SPORT 10 4K tidak cocok id epg
--  **[KS]** BE┃ EUROSPORT 1 8K tidak cocok id epg
--  **[KS]** BE┃ EUROSPORT 2 8K tidak cocok id epg
--  **[KS]** BE┃ SPORT 10 8K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 1 8K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 2 8K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 3 8K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 4 4K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 5 4K tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS GOLF 8K tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 1 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 2 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 3 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 4 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 5 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 6 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 7 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 8 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 9 HD tidak cocok id epg
--  **[KS]** BE┃ PICKX+ SPORT 10 HD tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 1 4K (FR) tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 1 HD (FR) tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 2 4K (FR) tidak cocok id epg
--  **[KS]** BE┃ PLAY SPORTS 2 HD (FR) tidak cocok id epg
--  **[KS]** BE┃ VOO SPORT WORLD 1 4K (FR) tidak cocok id epg
--  **[KS]** BE┃ VOO SPORT WORLD 2 4K (FR) tidak cocok id epg
--  **[KS]** BE┃ VOO SPORT WORLD 3 4K (FR) tidak cocok id epg
--  **[KS]** BE┃ AUTOMOTO SPORT 4K (FR) tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 4K UHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 4K UHD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** DE┃ SPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ SPORT 1+ HD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL EDGE HD tidak cocok id epg
--  **[KS]** DE┃ ESPORTS1 HD tidak cocok id epg
--  **[KS]** DE┃ AUTO MOTOR SPORT CHANNEL HD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 1 4K tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 2 4K tidak cocok id epg
--  **[KS]** DE┃ SPORT 1 4K tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL EDGE 4K tidak cocok id epg
--  **[KS]** DE┃ ESPORTS 4K tidak cocok id epg
--  **[KS]** DE┃ DF1 FHD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** DE┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL FHD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL HD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL +1 FHD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGIAL +1 HD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL EDGE FHD tidak cocok id epg
--  **[KS]** DE┃ SPORTDIGITAL EDGE HD tidak cocok id epg
--  **[KS]** DE┃ MS SPORT FHD tidak cocok id epg
--  **[KS]** DE┃ MS SPORT HD tidak cocok id epg
--  **[KS]** DE┃ SPORT 1 FHD tidak cocok id epg
--  **[KS]** DE┃ SPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ AUTO MOTOR SPORT CHANNEL FHD tidak cocok id epg
--  **[KS]** DE┃ AUTO MOTOR UND SPORT HD tidak cocok id epg
--  **[KS]** DE┃ MORE THAN SPORTS FHD tidak cocok id epg
--  **[KS]** DE┃ MORE THAN SPORTS HD tidak cocok id epg
--  **[KS]** DE┃ ESPORTS 1 FHD tidak cocok id epg
--  **[KS]** ☰☰☰☰ SKY SPORT F1┃ ☰☰☰☰ tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 HEVC tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 FHD DOLBY 5.1 tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ F1 TV PRO┃ ☰☰☰☰ tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO INT HD tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO HD (DE) tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | DATA CHANNEL HD tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | TRACKER HD tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | ALB ALBON | WILLIAMS tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | STR STROLL | ASTON MARTIN tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | HUL HULKENBERG | KICK SAUBER tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | GAS GASLY | ALPINE tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | KIMI ANTONELLI | MERCEDES tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | OCO OCON | HAAS TEAM tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | LEC LECLERC | FERRARI tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | BEA BEARMAN | HAAS TEAM tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | NOR NORRIS | MCLAREN tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | DOO DOOHAN | ALPINE tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | PIA PIASTRI | MCLAREN tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | LAW LAWSON | RED BULL RACING tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | TSU TSUNODA | RACING BULLS tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | HAM HAMILTON | FERRARI tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | ALO ALONSO | ASTON MARTIN tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | HAD HADJAR | RACING BULLS tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | VER VERSTAPPEN | RED BULL RACING tidak cocok id epg
--  **[KS]** DE┃ F1 TV PRO | BOR BORTOLETO | KICK SAUBER tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 1 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 3 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 4 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 5 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 6 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 7 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 8 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 9 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 10 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 1 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 3 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 4 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 5 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 6 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 7 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 8 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 9 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 10 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 1 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 3 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 4 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 5 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 6 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 7 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 8 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 9 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT BUNDESLIGA 10 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TOP EVENT RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT PREMIER LEAGUE RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT MIX RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TENNIS RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT GOLF RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 1 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 2 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 3 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 4 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 5 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 6 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 7 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 8 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 9 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 10 RAW tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TOP EVENT FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT PREMIER LEAGUE FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT MIX FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TENNIS FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT GOLF FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 1 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 2 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 3 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 4 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 5 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 6 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 7 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 8 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 9 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 10 FHD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TOP EVENT HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT F1 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT MIX HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT TENNIS HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT GOLF HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 2 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 3 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 4 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 5 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 6 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 7 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 8 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 9 HD tidak cocok id epg
--  **[KS]** DE┃ SKY SPORT 10 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 1 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 2 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 3 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 4 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 5 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 6 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 7 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 8 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 9 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 10 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 11 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 12 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 13 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 14 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 15 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 16 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 17 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 18 FHD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 2 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 3 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 4 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 5 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 6 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 7 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 8 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 9 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 10 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 11 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 12 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 13 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 14 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 15 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 16 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 17 HD tidak cocok id epg
--  **[KS]** DE┃ MAGENTA SPORT 18 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT MIX HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 1 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 2 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 3 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 4 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 5 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 6 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 7 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 8 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 9 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 10 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 11 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 12 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 13 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 14 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 15 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 16 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 17 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 18 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 19 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 20 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 21 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 22 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 23 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 24 HD tidak cocok id epg
--  **[KS]** DE┃ DYN SPORT 25 HD tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 1 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 2 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 3 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 4 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 5 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 6 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 7 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 8 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 9 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 10 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 11 tidak cocok id epg
--  **[KS]** DE┃ RTL+ SPORT EVENT 12 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 1 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 2 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 3 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 4 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 5 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 6 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 7 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 8 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 9 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 10 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 11 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 12 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 13 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 14 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 15 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 16 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 17 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 18 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 19 tidak cocok id epg
--  **[KS]** DE┃ SPORT EUROPE TV | EVENT 20 tidak cocok id epg
--  **[KS]** FR┃ TF1 FHD tidak cocok id epg
--  **[KS]** FR┃ TF1 HD tidak cocok id epg
--  **[KS]** FR┃ TF1 tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 1 tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** FR┃ INFO SPORT FHD tidak cocok id epg
--  **[KS]** FR┃ INFO SPORT+ HD tidak cocok id epg
--  **[KS]** FR┃ INFO SPORT tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 360 1 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 360 2 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 360 3 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 360 4 HD tidak cocok id epg
--  **[KS]** FR┃ EUROSPORT 360 5 HD tidak cocok id epg
--  **[KS]** FR┃ TRACE SPORT STARS FHD tidak cocok id epg
--  **[KS]** FR┃ TRACE SPORT STARS HD tidak cocok id epg
--  **[KS]** FR┃ TRACE SPORT STARS tidak cocok id epg
--  **[KS]** FR┃ CANAL + SPORT FHD tidak cocok id epg
--  **[KS]** FR┃ CANAL + SPORT HD tidak cocok id epg
--  **[KS]** FR┃ CANAL + SPORT tidak cocok id epg
--  **[KS]** FR┃ CANAL+ PREMIER LEAGUE FHD tidak cocok id epg
--  **[KS]** FR┃ CANAL+ PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** FR┃ CANAL+ PREMIER LEAGUE tidak cocok id epg
--  **[KS]** FR┃ CANAl+ CHAMPIONS LEAGUE FHD tidak cocok id epg
--  **[KS]** FR┃ CANAl+ CHAMPIONS LEAGUE HD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT UHD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT 1 FHD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT 1 HD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT 2 FHD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT 2 HD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT LIVE 3 FHD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT LIVE 3 HD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT LIVE 4 FHD tidak cocok id epg
--  **[KS]** FR┃ RMC SPORT LIVE 4 HD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 1 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 1 tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 2 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 2 tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 3 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS 3 tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 4 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 5 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 6 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 7 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 8 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 9 FHD tidak cocok id epg
--  **[KS]** FR┃ BEIN SPORTS MAX 10 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 1 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 3 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 4 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 5 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 6 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 7 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 8 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 9 FHD tidak cocok id epg
--  **[KS]** FR┃ DAZN LALIGA 10 FHD tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 1 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 2 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 3 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 4 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 5 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 6 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 7 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 8 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 9 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS 10 HD (DE) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 1 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 2 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 3 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 4 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 5 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 6 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 7 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 8 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 9 (FR) tidak cocok id epg
--  **[KS]** CH┃ MY SPORTS HD 10 (FR) tidak cocok id epg
--  **[KS]** CH┃ SKY SPORT SERIE A 1 HD (IT) tidak cocok id epg
--  **[KS]** CH┃ SKY SPORT SERIE A 2 HD (IT) tidak cocok id epg
--  **[KS]** CH┃ SKY SPORT SERIE A 3 HD (IT) tidak cocok id epg
--  **[KS]** CH┃ SKY SPORT SERIE A 4 HD (IT) tidak cocok id epg
--  **[KS]** CH┃ SKY SPORT SERIE A 5 HD (IT) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 1 D HD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 2 D HD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 1 UHD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 2 UHD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 3 UHD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 4 UHD (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 1 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 2 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 3 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 4 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 5 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 6 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 7 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 8 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 9 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 10 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 11 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 12 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 13 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 14 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 15 HD LIVE (DE) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 1 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 2 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 3 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 4 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 5 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 6 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 7 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 8 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 9 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 10 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 11 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 12 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 13 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 14 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 15 DIRECT (FR) tidak cocok id epg
--  **[KS]** CH┃ BLUE SPORT 16 DIRECT (FR) tidak cocok id epg
--  **[KS]** AT┃ ORF SPORT+ HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 1 HEVC tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 1 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 1 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 2 HEVC tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 2 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 2 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 3 HEVC tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 3 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 3 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 4 HEVC tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 4 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 4 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 5 HEVC tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 5 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 6 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 6 HD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 7 FHD tidak cocok id epg
--  **[KS]** AL┃ TRING SPORT 7 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 1 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 1 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 2 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 2 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 3 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 3 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 4 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 4 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 5 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 5 HD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 6 FHD tidak cocok id epg
--  **[KS]** AL┃ ART SPORT 6 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS PRIME FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS START FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS START HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS LEAGUE 1 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS LEAGUE 2 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS PREMIER LEAGUE FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 1 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 1 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 2 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 2 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 3 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 3 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 4 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 4 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 5 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 5 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 6 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS 6 HD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS EXTRA 1 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS EXTRA 2 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS EXTRA 3 FHD tidak cocok id epg
--  **[KS]** GR┃ NOVA SPORTS EXTRA 4 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 4K tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT LEAGUE 1 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT LEAGUE 2 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT LEAGUE 3 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT LEAGUE 4 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT HIGHLIGHTS FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT HIGHLIGHTS HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 1 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 1 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 2 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 2 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 3 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 3 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 4 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 4 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 5 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 5 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 6 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 7 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 7 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 8 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 8 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 9 FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT 9 HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PASS PANATHINAIKOS FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PANATHINAIKOS PASS HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PASS OLYMPIAKOS FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PASS OLYMPIAKOS HD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PASS AEK FHD tidak cocok id epg
--  **[KS]** GR┃ MAGENTA SPORT SL PASS AEK HD tidak cocok id epg
--  **[KS]** GR┃ SPORT FM TV 1 HD tidak cocok id epg
--  **[KS]** GR┃ SPORT FM TV 2 HD tidak cocok id epg
--  **[KS]** GR┃ SPORT FM TV 3 HD tidak cocok id epg
--  **[KS]** GR┃ SPORT FM TV 4 HD tidak cocok id epg
--  **[KS]** GR┃ SPORT FM TV 5 HD tidak cocok id epg
--  **[KS]** GR┃ ANT1+ SPORTS 1 FHD tidak cocok id epg
--  **[KS]** GR┃ ANT1+ SPORTS 2 FHD tidak cocok id epg
--  **[KS]** GR┃ ANT1+ SPORTS 3 FHD tidak cocok id epg
--  **[KS]** GR┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** GR┃ EPT SPORTS 1 FHD tidak cocok id epg
--  **[KS]** GR┃ EPT SPORTS 2 FHD tidak cocok id epg
--  **[KS]** GR┃ EPT SPORTS 3 FHD tidak cocok id epg
--  **[KS]** GR┃ ERT SPORTS 4 FHD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT PREMIERE LEAGUE HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 1 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 1 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 2 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 2 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 3 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 3 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 4 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 4 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 5 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 5 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 6 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 6 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 7 4K tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 7 HD tidak cocok id epg
--  **[KS]** CY┃ CYTAVISION SPORT 8 HD tidak cocok id epg
--  **[KS]** CY┃ CABELNET SPORT 1 4K tidak cocok id epg
--  **[KS]** CY┃ CABELNET SPORT 1 HD tidak cocok id epg
--  **[KS]** CY┃ CABELNET SPORT 2 4K tidak cocok id epg
--  **[KS]** CY┃ CABELNET SPORT 2 HD tidak cocok id epg
--  **[KS]** CY┃ CABELNET SPORT 3 HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ IT┃ SPORT PACCHETTO HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT UNO HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT 24 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT GOLF HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT ARENA HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MAX HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT F1 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MOTOGP HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT NBA HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 251 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 252 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 253 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 254 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 255 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 256 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 257 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 258 HD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO 259 HD tidak cocok id epg
--  **[KS]** IT┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** IT┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** IT┃ RAI SPORT+ HD tidak cocok id epg
--  **[KS]** IT┃ SPORT ITALIA HD tidak cocok id epg
--  **[KS]** IT┃ SPORT ITALIA LIVE24 HD tidak cocok id epg
--  **[KS]** IT┃ SPORT ITALIA SOLO CALCIO HD tidak cocok id epg
--  **[KS]** IT┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** IT┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** IT┃ SUPER TENNIS 4K tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT UNO HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT UNO FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT 24 HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT 24 FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT CALCIO FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT GOLF HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT ARENA HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT ARENA FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MAX HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MAX FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT F1 HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT F1 FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MOTOGP HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT MOTOGP FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT TENNIS HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT TENNIS FHD tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT NBA HEVC tidak cocok id epg
--  **[KS]** IT┃ SKY SPORT NBA FHD tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 1 FHD tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 2 FHD tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 3 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 4 FHD tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 5 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 6 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 7 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 8 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 9 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 10 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 11 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 12 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 13 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 14 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 15 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 16 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 17 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 18 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 19 tidak cocok id epg
--  **[KS]** IT┃ DAZN SERIE A 20 tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 1 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 2 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 3 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 4 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 5 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 6 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 7 FHD tidak cocok id epg
--  **[KS]** IT┃ MY SPORTS 8 FHD tidak cocok id epg
--  **[KS]** IT┃ ZONA DAZN SERIE A 1 4K tidak cocok id epg
--  **[KS]** IT┃ ZONA DAZN SERIE A 1 HD tidak cocok id epg
--  **[KS]** IT┃ ZONA DAZN SERIE A 1 tidak cocok id epg
--  **[KS]** IT┃ DAZN DIRETTA GOL SERIE A 4K tidak cocok id epg
--  **[KS]** IT┃ DAZN DIRETTA GOL SERIE A HD tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA 4K UHD tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA FHD HEVC tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA FHD tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA 1 HD tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA 1 tidak cocok id epg
--  **[KS]** ES┃ M+ LA LIGA TV 3 FHD tidak cocok id epg
--  **[KS]** ES┃ LA LIGA HYPERMOTION TV 1 FHD tidak cocok id epg
--  **[KS]** ES┃ LA LIGA HYPERMOTION TV 1 HD tidak cocok id epg
--  **[KS]** ES┃ LA LIGA HYPERMOTION TV 1 tidak cocok id epg
--  **[KS]** ES┃ LA LIGA TV HYPERMOTION 2 FHD tidak cocok id epg
--  **[KS]** ES┃ LA LIGA TV HYPERMOTION 2 tidak cocok id epg
--  **[KS]** ES┃ La liga TV HYPERMOTION 3 FHD tidak cocok id epg
--  **[KS]** ES┃ LA LIGA TV HYPERMOTION 3 HD tidak cocok id epg
--  **[KS]** ES┃ DAZN LA LIGA 1 FHD HEVC tidak cocok id epg
--  **[KS]** ES┃ DAZN LA LIGA 1 FHD tidak cocok id epg
--  **[KS]** ES┃ DAZN LA LIGA 1 HD tidak cocok id epg
--  **[KS]** ES┃ DAZN LA LIGA 1 tidak cocok id epg
--  **[KS]** ES┃ DAZN F1 FHD HEVC tidak cocok id epg
--  **[KS]** ES┃ DAZN F1 FHD tidak cocok id epg
--  **[KS]** ES┃ DAZN F1 HD tidak cocok id epg
--  **[KS]** ES┃ DAZN F1 tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 1 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 2 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 3 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 4 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 5 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 6 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 7 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 8 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 9 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 10 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 11 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 12 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 13 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 14 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 15 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 16 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 17 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 18 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 19 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 20 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 21 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 22 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ LA LIGA+ 23 (EVENTOS) tidak cocok id epg
--  **[KS]** ES┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** ES┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** ES┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** ES┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** ES┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** ES┃ ESPORT3 tidak cocok id epg
--  **[KS]** CA FR┃ TVA SPORTS FHD tidak cocok id epg
--  **[KS]** CA FR┃ TVA SPORTS HD tidak cocok id epg
--  **[KS]** CA FR┃ TVA SPORTS 2 HD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WORLD HD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WORLD EXTRA 1 tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WORLD EXTRA 2 tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WORLD EXTRA 3 tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WORLD EXTRA 4 tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSSNET ONE FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET EAST FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WEST FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET 360 FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET ONTARIO FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET PACIFIC FHD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET WWE HD tidak cocok id epg
--  **[KS]** CA FR┃ SPORTSNET PPV tidak cocok id epg
--  **[KS]** CA FR┃ EURO WORLD SPORT tidak cocok id epg
--  **[KS]** CA FR┃ NBA TV tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 267 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 368 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 422 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 431/476 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 432/472 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 433 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 434 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 435 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 436 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 437 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 438 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 439 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 440 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 441 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 442 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 443 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 444 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 445 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 446 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 447 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 448 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 450 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 452 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 453 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 454/477 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 455/478 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 456/479 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 457/480 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 458/481 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 459/482 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 460/483 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 461 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 462 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 463 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 464 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 465 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 466 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 467 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 468 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 469 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 470 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 471 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 473 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 474 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 475 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 476 tidak cocok id epg
--  **[KS]** CA EN┃ SUPER SPORTS CH 477 tidak cocok id epg
--  **[KS]** TR┃ SPORTS TV tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 2 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 2 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 3 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 3 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 4 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 4 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 4 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 5 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 5 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 5 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS MAX 1 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS MAX 2 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS HABER RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS HABER FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS HABER HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 RAW tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 HD LQ tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 1 tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 2 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 3 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 4 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 4 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 5 FHD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS 5 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS MAX 1 HD tidak cocok id epg
--  **[KS]** TR┃ BEIN SPORTS MAX 2 HD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 1 4K tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 1 HD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 1 tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 2 HD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 3 HD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 4 FHD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 5 FHD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 6 FHD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 7 FHD tidak cocok id epg
--  **[KS]** TR┃ EXXEN SPORTS 8 FHD tidak cocok id epg
--  **[KS]** TR┃ S SPORT 1 4K tidak cocok id epg
--  **[KS]** TR┃ S SPORT 2 4K tidak cocok id epg
--  **[KS]** TR┃ EUROSPORT 1 4K tidak cocok id epg
--  **[KS]** TR┃ EUROSPORT 2 4K tidak cocok id epg
--  **[KS]** TR┃ NBA TV 4K tidak cocok id epg
--  **[KS]** ☰☰☰☰ TR┃ PAKET S SPORTS HD ☰☰☰☰ tidak cocok id epg
--  **[KS]** TR┃ S SPORT 1 HD tidak cocok id epg
--  **[KS]** TR┃ S SPORT 2 HD tidak cocok id epg
--  **[KS]** TR┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** TR┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** TR┃ NBA TV HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ TR┃ PAKET S SPORTS+ FHD ☰☰☰☰ tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 1 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 2 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 3 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 4 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 5 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** TR┃ S SPORT+ 6 HD (MATCH TIME) tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT PREMIUM 4 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT PREMIUM 1 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT PREMIUM 5 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT PREMIUM 2 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT PREMIUM 3 HD tidak cocok id epg
--  **[KS]** ☰☰☰☰ ARENA SPORT ☰☰☰☰ tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 1 4K tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 1 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 2 4K tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 2 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 3 4K tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 3 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 4 4K tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 4 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 5 HD tidak cocok id epg
--  **[KS]** RS┃ ARENA SPORT 5 tidak cocok id epg
--  **[KS]** RS┃ NOVA SPORT HD tidak cocok id epg
--  **[KS]** RS┃ NOVA SPORT tidak cocok id epg
--  **[KS]** RS┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** RS┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** RS┃ SPORTSKA TV tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB ESPORT HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 1 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 1 HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 2 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 2 HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 3 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 3 HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 4 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 4 HD tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 5 tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB 6 tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB FIGHT 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB GOLF 4K tidak cocok id epg
--  **[KS]** RS┃ SPORT KLUB ESPORTS tidak cocok id epg
--  **[KS]** HR┃ MAX SPORT 1 4K tidak cocok id epg
--  **[KS]** HR┃ MAX SPORT 1 HD tidak cocok id epg
--  **[KS]** HR┃ MAX SPORT 2 4K tidak cocok id epg
--  **[KS]** HR┃ MAX SPORT 2 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 1 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 2 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 3 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 4 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 5 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 6 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 7 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 8 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 9 HD tidak cocok id epg
--  **[KS]** HR┃ ARENA SPORT 10 4K tidak cocok id epg
--  **[KS]** HR┃ ARENA E SPORT 4K tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 1 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 2 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 3 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 4 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 5 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB 6 HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB GOLF HD tidak cocok id epg
--  **[KS]** HR┃ SPORT KLUB FIGHT HD tidak cocok id epg
--  **[KS]** HR┃ SPORTSKA tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT PREMIUM 1 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT PREMIUM 2 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT PREMIUM 3 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 1 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 2 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 3 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 4 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 5 HD tidak cocok id epg
--  **[KS]** BA┃ ARENA SPORT 6 HD tidak cocok id epg
--  **[KS]** MK┃ SPORTSKA TV tidak cocok id epg
--  **[KS]** SI┃ SPORT KLUB 1 HD tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 1 HD tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 2 HD tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 3 HD tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 4 HD tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT 1 HD tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT 2 HD tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT 3 HD tidak cocok id epg
--  **[KS]** BG┃ NOVA SPORT HD tidak cocok id epg
--  **[KS]** BG┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** BG┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** BG┃ TRACE SPORTS STARS HD tidak cocok id epg
--  **[KS]** BG┃ AUTOMOTOR SPORT HD tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 1 tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 2 tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 3 tidak cocok id epg
--  **[KS]** BG┃ MAX SPORT 4 tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT 2 tidak cocok id epg
--  **[KS]** BG┃ DIEMA SPORT 3 tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 1 4K tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 1 FHD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 1 HD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 1 tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 1 FIBRA tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 2 4K tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 2 FHD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 2 HD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 2 tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 2 FIBRA tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 3 4K tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 3 FHD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 3 HD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 3 tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 3 FIBRA tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 4 4K tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 4 FHD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 4 HD tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 4 tidak cocok id epg
--  **[KS]** RO┃ DIGI SPORT 4 FIBRA tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 1 FHD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 1 HD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 1 tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 1 FIBRA tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 2 FHD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 2 tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 2 FIBRA tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 3 FHD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 3 tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 3 FIBRA tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 4 FHD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 4 HD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 4 FIBRA tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 5 FHD tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 5 tidak cocok id epg
--  **[KS]** RO┃ PRIMA SPORT 5 FIBRA tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 1 tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 1 FIBRA tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 2 FIBRA tidak cocok id epg
--  **[KS]** RO┃ EUROSPORT 4K tidak cocok id epg
--  **[KS]** RO┃ TVR SPORT HD tidak cocok id epg
--  **[KS]** RO┃ SPORT EXTRA FHD tidak cocok id epg
--  **[KS]** CZ┃ CT SPORT FHD tidak cocok id epg
--  **[KS]** CZ┃ CT SPORT HD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 1 FHD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 1 HD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 2 FHD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 2 HD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 3 FHD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 4 FHD tidak cocok id epg
--  **[KS]** CZ┃ NOVA SPORT 5 FHD tidak cocok id epg
--  **[KS]** CZ┃ CANAL+ SPORT 1 FHD tidak cocok id epg
--  **[KS]** CZ┃ CANAL+ SPORT 1 HD tidak cocok id epg
--  **[KS]** CZ┃ CANAL+ SPORT 2 FHD tidak cocok id epg
--  **[KS]** CZ┃ CANAL+ SPORT 2 HD tidak cocok id epg
--  **[KS]** CZ┃ SPORT 1 FHD tidak cocok id epg
--  **[KS]** CZ┃ SPORT 1 HD tidak cocok id epg
--  **[KS]** CZ┃ SPORT 2 FHD tidak cocok id epg
--  **[KS]** CZ┃ SPORT 2 HD tidak cocok id epg
--  **[KS]** CZ┃ SPORT 5 tidak cocok id epg
--  **[KS]** CZ┃ ARENA SPORT 1 FHD tidak cocok id epg
--  **[KS]** CZ┃ ARENA SPORT 1 HD tidak cocok id epg
--  **[KS]** CZ┃ ARENA SPORT 2 FHD tidak cocok id epg
--  **[KS]** CZ┃ JOJ SPORT HD tidak cocok id epg
--  **[KS]** CZ┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** CZ┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** CZ┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** CZ┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** CZ┃ AUTO MOTOR SPORT FHD tidak cocok id epg
--  **[KS]** HU┃ AUTO MOTOR SPORT tidak cocok id epg
--  **[KS]** HU┃ M4 SPORT HD tidak cocok id epg
--  **[KS]** HU┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** HU┃ SPORT 1 HD tidak cocok id epg
--  **[KS]** HU┃ SPORT 2 HD tidak cocok id epg
--  **[KS]** HU┃ DIGI SPORT 2 HD tidak cocok id epg
--  **[KS]** HU┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 2 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 2 HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 3 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 3 HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 4 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 4 HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 5 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 5 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 1 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 1 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 2 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 2 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 3 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT 3 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT Fight FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT FIGHT HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT PREMIUM 1 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT PREMIUM 1 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT PREMIUM 2 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT PREMIUM 2 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 1 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 1 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 2 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 2 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 3 FDH tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 3 HD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 4 FHD tidak cocok id epg
--  **[KS]** PL┃ POLSAT SPORT EXTRA 4 HD tidak cocok id epg
--  **[KS]** PL┃ TVP SPORT FHD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 3 FHD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 3 HD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 4 FHD tidak cocok id epg
--  **[KS]** PL┃ EUROSPORT 4 HD tidak cocok id epg
--  **[KS]** PL┃ SPORT KLUB FHD tidak cocok id epg
--  **[KS]** PL┃ SPORT KLUB HD tidak cocok id epg
--  **[KS]** PL┃ EXTREME SPORTS FHD tidak cocok id epg
--  **[KS]** PL┃ EXTREME SPORTS HD tidak cocok id epg
--  **[KS]** PL┃ SPORTOWA TV FHD tidak cocok id epg
--  **[KS]** PL┃ X-SPORT FHD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 1 FHD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 1 HD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 1 tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 2 FHD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 2 HD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 2 tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 3 FHD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 3 HD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 3 tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 4 FHD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 4 HD tidak cocok id epg
--  **[KS]** PL┃ ELEVEN SPORTS 4 tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 6 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 6 HD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 7 FHD tidak cocok id epg
--  **[KS]** PL┃ CANAL+ SPORT 7 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV MULTI SCREEN HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV+ FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV+ FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV+ HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV+ tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 1 4K UHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 1 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 1 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 1 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 1 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 2 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 2 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 2 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 2 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 3 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 3 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 3 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 3 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 4 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 4 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 4 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 4 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 5 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 5 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 5 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 5 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 6 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 6 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 6 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 6 tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 7 FHD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 7 HD tidak cocok id epg
--  **[KS]** PT┃ SPORT TV 7 tidak cocok id epg
--  **[KS]** PT┃ SPORTING TV FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ SPORTING TV FHD tidak cocok id epg
--  **[KS]** PT┃ SPORTING TV HD tidak cocok id epg
--  **[KS]** PT┃ SPORTING TV tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 1 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 1 FHD tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 1 tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 2 FHD HEVC tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 2 FHD tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** PT┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** PT┃ W-SPORT HD tidak cocok id epg
--  **[KS]** AR┃ MBC+ POWER SPORT 4K tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 1 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 2 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 3 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 4 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 5 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 6 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 7 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 8 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 9 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 10 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 11 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 12 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 13 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 14 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 15 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 16 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 17 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 18 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 19 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 20 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 21 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 22 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 23 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 24 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 25 tidak cocok id epg
--  **[KS]** AR┃ TOD BEIN EVENT 26 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 XTRA FHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 UHD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 HEVC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 8K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 8K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 ENGLISH RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 ENGLISH RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 FRANCE RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 FRANCE RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 FRANCE RAW tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 4K S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 4K S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 4K S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS GLOBAL HD S2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 HD S3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 HD S1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 4 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 5 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 6 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 7 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 8 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 9 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 1 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 1 HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 1 AFC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 AFC 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 AFC HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 2 AFC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 AFC 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 AFC HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS 3 AFC tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 4 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 4 HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 4 tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 5 4K tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 5 HD tidak cocok id epg
--  **[KS]** AR┃ BEIN SPORTS AFC 5 tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS 1 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS 1 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS 2 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS 2 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS PREMIUM 1 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS PREMIUM 1 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS PREMIUM 2 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS PREMIUM 2 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS ASIA 1 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS ASIA 1 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS ASIA 2 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY AD SPORTS ASIA 2 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS UFC 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS UFC HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS YAS 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS YAS HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS CRICLIFE 1 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS CRICLIFE 1 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS CRICLIFE 2 HD tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS CRICLIFE 3 4K tidak cocok id epg
--  **[KS]** AR┃ STARZPLAY SPORTS CRICLIFE 3 HD tidak cocok id epg
--  **[KS]** AE┃ DUBAI SPORT 1 HD tidak cocok id epg
--  **[KS]** AE┃ ABU DHABI SPORTS 1 HD tidak cocok id epg
--  **[KS]** AE┃ ABU DHABI SPORTS 2 HD tidak cocok id epg
--  **[KS]** AE┃ AD SPORT PREMIUM 1 HD tidak cocok id epg
--  **[KS]** AE┃ AD SPORT PREMIUM 2 HD tidak cocok id epg
--  **[KS]** AE┃ YAS SPORTS HD tidak cocok id epg
--  **[KS]** BH┃ BAHRAIN SPORT 1 FHD tidak cocok id epg
--  **[KS]** BH┃ BAHRAIN SPORT 2 FHD tidak cocok id epg
--  **[KS]** DARYA AFG┃ AF SPORTS HD tidak cocok id epg
--  **[KS]** SA┃ GINX ESPORTS TV tidak cocok id epg
--  **[KS]** SA┃ AZAM SPORTS 1 tidak cocok id epg
--  **[KS]** SA┃ AZAM SPORTS 2 tidak cocok id epg
--  **[KS]** SA┃ AZAM SPORTS 3 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT 1 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT 2 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT 3 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT 4 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT 5 tidak cocok id epg
--  **[KS]** AF┃ CANAL+ SPORT HD tidak cocok id epg
--  **[KS]** AF┃ CANAL+ PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** AF┃ BEIN SPORTS 1 tidak cocok id epg
--  **[KS]** AF┃ BEIN SPORTS 2 tidak cocok id epg
--  **[KS]** AF┃ BEIN SPORTS 3 tidak cocok id epg
--  **[KS]** AF┃ EUROSPORT 1 tidak cocok id epg
--  **[KS]** AF┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** AF┃ TF1 tidak cocok id epg
--  **[KS]** AF┃ AZAM SPORT 1 tidak cocok id epg
--  **[KS]** AF┃ AZAM SPORT 2 tidak cocok id epg
--  **[KS]** AF┃ AZAM SPORT 3 tidak cocok id epg
--  **[KS]** LT┃ SPORT 1 FHD tidak cocok id epg
--  **[KS]** LT┃ GO3 SPORT 2 FHD tidak cocok id epg
--  **[KS]** LT┃ GO3 SPORT FHD tidak cocok id epg
--  **[KS]** LV┃ FIGHT SPORTS FHD tidak cocok id epg
--  **[KS]** LV┃ GO3 SPORT OPEN FHD tidak cocok id epg
--  **[KS]** LV┃ GO3 SPORT 3 FHD tidak cocok id epg
--  **[KS]** LV┃ GO3 SPORT 2 FHD tidak cocok id epg
--  **[KS]** LV┃ GO3 SPORT FHD tidak cocok id epg
--  **[KS]** LV┃ SETANTA SPORT 1 FHD tidak cocok id epg
--  **[KS]** LV┃ BEST4SPORT TV 2 FHD tidak cocok id epg
--  **[KS]** LV┃ BEST4SPORT TV FHD tidak cocok id epg
--  **[KS]** AZE┃ CBC SPORT HD tidak cocok id epg
--  **[KS]** IL┃ EUROSPORT tidak cocok id epg
--  **[KS]** IL┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** IL┃ SPORT 1 HD tidak cocok id epg
--  **[KS]** IL┃ SPORT 2 HD tidak cocok id epg
--  **[KS]** IL┃ SPORT 3 HD tidak cocok id epg
--  **[KS]** IL┃ SPORT 4 tidak cocok id epg
--  **[KS]** IL┃ SPORT 5 tidak cocok id epg
--  **[KS]** IL┃ SPORT 5 HD tidak cocok id epg
--  **[KS]** IL┃ SPORT 5 LIVE tidak cocok id epg
--  **[KS]** IL┃ SPORT 5 LIVE HD tidak cocok id epg
--  **[KS]** IL┃ YES SPORT 5 GOLD HD tidak cocok id epg
--  **[KS]** IL┃ YES SPORT 5 STAR tidak cocok id epg
--  **[KS]** MT┃ EUROSPORT tidak cocok id epg
--  **[KS]** MT┃ EUROSPORT 2 tidak cocok id epg
--  **[KS]** MT┃ EXTREME SPORTS tidak cocok id epg
--  **[KS]** MT┃ TRACE SPORT STARS tidak cocok id epg
--  **[KS]** PK┃ A SPORTS FHD tidak cocok id epg
--  **[KS]** PK┃ A SPORTS HD tidak cocok id epg
--  **[KS]** PK┃ A SPORTS tidak cocok id epg
--  **[KS]** PK┃ PTV SPORTS HD tidak cocok id epg
--  **[KS]** PK┃ PTV SPORTS HD tidak cocok id epg
--  **[KS]** PK┃ PTV SPORTS tidak cocok id epg
--  **[KS]** PK┃ TEN SPORTS FHD tidak cocok id epg
--  **[KS]** PK┃ TEN SPORTS HD tidak cocok id epg
--  **[KS]** PK┃ TEN SPORTS tidak cocok id epg
--  **[KS]** PK┃ FAST SPORTS tidak cocok id epg
--  **[KS]** SPORTS┃ D SPORTS HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS FIRST tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS 1 HD ENGLISH tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS 2 HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS 3 tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS SELECT 1 HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS SELECT 2 HD tidak cocok id epg
--  **[KS]** SPORTS┃ SONY TEN SPORTS 1 HD tidak cocok id epg
--  **[KS]** SPORTS┃ SONY TEN SPORTS 3 HD tidak cocok id epg
--  **[KS]** SPORTS┃ SONY TEN SPORTS 5 HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS TAMIL tidak cocok id epg
--  **[KS]** SPORTS┃ EUROSPORTS HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS 1 TELUGU HD tidak cocok id epg
--  **[KS]** SPORTS┃ STAR SPORTS KANNADA tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 1 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 3 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 4 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 5 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 6 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS 7 tidak cocok id epg
--  **[KS]** HK┃ NOW SPORTS EPL 4K tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 1 tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 2 tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 3 tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 4 tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 5 tidak cocok id epg
--  **[KS]** HK┃ NOW PREMIER SPORTS 6 tidak cocok id epg
--  **[KS]** ID┃ BEIN SPORTS 1 HD tidak cocok id epg
--  **[KS]** ID┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** ID┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** ID┃ BEIN SPORTS 4 HD tidak cocok id epg
--  **[KS]** ID┃ BEIN SPORTS 5 HD tidak cocok id epg
--  **[KS]** ID┃ SPORTSTARS 2 HD tidak cocok id epg
--  **[KS]** ID┃ SPOTV 2 HD tidak cocok id epg
--  **[KS]** ID┃ SPOTV HD tidak cocok id epg
--  **[KS]** PH┃ BEIN SPORTS 1 HD tidak cocok id epg
--  **[KS]** PH┃ BEIN SPORTS 2 HD tidak cocok id epg
--  **[KS]** PH┃ BEIN SPORTS 3 HD tidak cocok id epg
--  **[KS]** PH┃ ONE SPORTS tidak cocok id epg
--  **[KS]** PH┃ ONE SPORTS+ tidak cocok id epg
--  **[KS]** PH┃ PREMIER SPORTS HD tidak cocok id epg
--  **[KS]** PH┃ TAP SPORTS tidak cocok id epg
--  **[KS]** SG┃ BEIN SPORTS tidak cocok id epg
--  **[KS]** SG┃ BEIN SPORTS 2 tidak cocok id epg
--  **[KS]** SG┃ BEIN SPORTS 3 tidak cocok id epg
--  **[KS]** SG┃ BEIN SPORTS 4 tidak cocok id epg
--  **[KS]** SG┃ PREMIER SPORTS tidak cocok id epg
--  **[KS]** SG┃ HUB SPORTS 1 tidak cocok id epg
--  **[KS]** SG┃ SPOTV2 tidak cocok id epg
--  **[KS]** SG┃ SPOTV tidak cocok id epg
--  **[KS]** MY┃ SPORTS SPO TV tidak cocok id epg
--  **[KS]** MY┃ SPOTV tidak cocok id epg
--  **[KS]** MY┃ SPOTV2 tidak cocok id epg
--  **[KS]** MY┃ EUROSPORT tidak cocok id epg
--  **[KS]** MY┃ BEIN SPORTS 3 tidak cocok id epg
--  **[KS]** MY┃ BEIN SPORTS tidak cocok id epg
--  **[KS]** MY┃ BEIN SPORTS 2 tidak cocok id epg
--  **[KS]** BR┃ All Sports HD tidak cocok id epg
--  **[KS]** BR┃ BAND SPORTS HD tidak cocok id epg
--  **[KS]** BR┃ SPORTV 2 HD tidak cocok id epg
--  **[KS]** BR┃ SPORTV 3 HD tidak cocok id epg
--  **[KS]** BR┃ SPORTV HD tidak cocok id epg
--  **[KS]** LATIN┃ FOX SPORT tidak cocok id epg
--  **[KS]** LATIN┃ FOX SPORT 2 tidak cocok id epg
--  **[KS]** LATIN┃ CLARO SPORT 2 tidak cocok id epg
--  **[KS]** LATIN┃ WINSPORTS HD tidak cocok id epg
--  **[KS]** LATIN┃ CLARO SPORT tidak cocok id epg
--  **[KS]** ARG┃ TNT SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ TYC SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ DIRECTV SPORTS+ HD tidak cocok id epg
--  **[KS]** ARG┃ DIRECTV SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ TYC SPORTS FHD tidak cocok id epg
--  **[KS]** ARG┃ TYC SPORTS HD tidak cocok id epg
--  **[KS]** ARG┃ TYC SPORTS INTERNACIONAL tidak cocok id epg
--  **[KS]** ARG┃ TNT SPORTS FHD tidak cocok id epg
--  **[KS]** ARG┃ TNT SPORTS HD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS FHD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS HD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS+ FHD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS+ HD tidak cocok id epg
--  **[KS]** COL┃ WIN SPORTS OPC.2 FHD tidak cocok id epg
--  **[KS]** COL┃ DIRECTV SPORTS HD tidak cocok id epg
--  **[KS]** MX┃ AYM SPORTS FHD tidak cocok id epg
--  **[KS]** MX┃ AYM SPORTS HD tidak cocok id epg
--  **[KS]** MX┃ BEIN SPORTS EXTRA Ñ FHD tidak cocok id epg
--  **[KS]** MX┃ BEIN SPORTS XTRA Ñ MX HD tidak cocok id epg
--  **[KS]** MX┃ VIX SPORTS (LA LIGA) tidak cocok id epg
--  **[KS]** MX┃ ADRENALINA SPORTS NETWORK FHD tidak cocok id epg
--  **[KS]** MX┃ AYM SPORTS FHD tidak cocok id epg
--  **[KS]** MX┃ CLARO SPORTS (LA LIGA) tidak cocok id epg
--  **[KS]** MX┃ CLARO SPORTS FHD tidak cocok id epg
--  **[KS]** MX┃ SKY SPORTS PREMIER HD tidak cocok id epg
--  **[KS]** CHL┃ DIRECTV SPORTS HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS PREMIUM HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS 2 HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS 3 HD tidak cocok id epg
--  **[KS]** CHL┃ TNT SPORTS HD #3 tidak cocok id epg
--  **[KS]** ECU┃ ZAPPING SPORTS HD tidak cocok id epg
--  **[KS]** RDOM┃ CDN 2 SPORTS (DEPORTES) tidak cocok id epg
--  **[KS]** PAN┃ CABLE ONDA SPORTS FC tidak cocok id epg
--  **[KS]** PAN┃ CABLE ONDA SPORTS HD tidak cocok id epg
--  **[KS]** MX┃ TV EN VIVO (LA LIGA) MX HD tidak cocok id epg
--  **[KS]** PAN┃ COS FC SPORTS HD tidak cocok id epg
--  **[KS]** SE┃ TV4 SPORTKANALEN 8K tidak cocok id epg
--  **[KS]** SE┃ TV4 SPORTKANALEN 4K tidak cocok id epg
--  **[KS]** SE┃ TV4 SPORTKANALEN HD tidak cocok id epg
--  **[KS]** SE┃ TV4 TENNIS HD tidak cocok id epg
--  **[KS]** SE┃ V SPORT 4K tidak cocok id epg
--  **[KS]** SE┃ V SPORT HD tidak cocok id epg
--  **[KS]** SE┃ V SPORT PREMIUM 8K tidak cocok id epg
--  **[KS]** SE┃ V SPORT PREMIUM 4K tidak cocok id epg
--  **[KS]** SE┃ V SPORT PREMIUM HD tidak cocok id epg
--  **[KS]** SE┃ V SPORT EXTRA 8K tidak cocok id epg
--  **[KS]** SE┃ V SPORT EXTRA 4K tidak cocok id epg
--  **[KS]** SE┃ V SPORT EXTRA HD tidak cocok id epg
--  **[KS]** SE┃ V SPORT ULTRA 4K tidak cocok id epg
--  **[KS]** SE┃ V SPORT ULTRA 4K tidak cocok id epg
--  **[KS]** SE┃ V SPORT ULTRA HD tidak cocok id epg
--  **[KS]** SE┃ VIAPLAY SPORT ULTRA 4K tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 1 8K tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 1 4K tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 2 8K tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 2 4K tidak cocok id epg
--  **[KS]** SE┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 1 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 2 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 3 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 4 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 5 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 6 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 7 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 8 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 9 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 10 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 11 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 12 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 13 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 14 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 15 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 16 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 17 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 18 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 19 HD tidak cocok id epg
--  **[KS]** SE┃ HANDBOLLSLIGAN PPV 20 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 1 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 2 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 3 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 4 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 5 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 6 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 7 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 8 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 9 HD tidak cocok id epg
--  **[KS]** SE┃ SVENSKBIL SPORT TV PPV 10 HD tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT 8K tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT 4K tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT HD tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT X 8K tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT X 4K tidak cocok id epg
--  **[KS]** DK┃ TV2 SPORT X HD tidak cocok id epg
--  **[KS]** DK┃ TV3 SPORT 4K tidak cocok id epg
--  **[KS]** DK┃ TV3 SPORT HD tidak cocok id epg
--  **[KS]** DK┃ V SPORT HD tidak cocok id epg
--  **[KS]** DK┃ V SPORT ULTRA 4K tidak cocok id epg
--  **[KS]** DK┃ V SPORT ULTRA HD tidak cocok id epg
--  **[KS]** DK┃ EUROSPORT 1 4K tidak cocok id epg
--  **[KS]** DK┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** DK┃ EUROSPORT 2 4K tidak cocok id epg
--  **[KS]** DK┃ EUROSPORT 2 HD tidak cocok id epg
--  **[KS]** DK┃ SPORT LIVE 4K tidak cocok id epg
--  **[KS]** DK┃ SPORT LIVE HD tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT 1 8K tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT 1 HD tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT 2 8K tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT 2 HD tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT PREMIUM 8K tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT PREMIUM HD tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT PREMIUM 2 8K tidak cocok id epg
--  **[KS]** NO┃ TV2 SPORT PREMIUM 2 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT 8K tidak cocok id epg
--  **[KS]** NO┃ V SPORT+ HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT 1 4K tidak cocok id epg
--  **[KS]** NO┃ V SPORT 1 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT 2 4K tidak cocok id epg
--  **[KS]** NO┃ V SPORT 2 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT 3 4K tidak cocok id epg
--  **[KS]** NO┃ V SPORT 3 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT PREMIER LEAGUE HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT PREMIER LEAGUE 1 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT PREMIER LEAGUE 2 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT PREMIER LEAGUE 3 HD tidak cocok id epg
--  **[KS]** NO┃ V SPORT PREMIER LEAGUE 4 HD tidak cocok id epg
--  **[KS]** NO┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** NO┃ EUROSPORT NORGE HD tidak cocok id epg
--  **[KS]** NO┃ LALIGA TV 8K tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 1 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 2 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 3 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 4 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 5 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 6 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 7 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 8 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 9 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 10 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 11 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 12 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 13 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 14 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 15 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 16 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 17 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 18 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 19 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 20 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 21 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 22 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 23 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 24 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 25 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 26 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 27 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 28 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 29 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 30 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 31 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 32 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 33 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 34 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 35 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 36 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 37 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 38 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 39 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 40 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 41 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 42 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 43 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 44 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 45 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 46 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 47 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 48 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 49 HD tidak cocok id epg
--  **[KS]** NO┃ DIREKTE SPORT PPV 50 HD tidak cocok id epg
--  **[KS]** FI┃ EUROSPORT 1 HD tidak cocok id epg
--  **[KS]** FI┃ C MORE SPORT 1 FHD tidak cocok id epg
--  **[KS]** FI┃ C MORE SPORT 2 FHD tidak cocok id epg
--  **[KS]** FI┃ VIASAT SPORT PREMIUM HD tidak cocok id epg
--  **[KS]** FI┃ VIASAT SPORT JALKAPALLO tidak cocok id epg
--  **[KS]** FI┃ V SPORT URHEILU HD tidak cocok id epg
--  **[KS]** FI┃ V SPORT FOOTBALL HD tidak cocok id epg
--  **[KS]** FI┃ V SPORT 1 HD tidak cocok id epg
--  **[KS]** FI┃ EUROSPORT 2 HD tidak cocok id epg
+### 📁 LIVE1.M3U
+-  **[KS]** ⚠️SCTV⚠️ tidak cocok id epg
+-  **[KS]** ⚠️RCTI⚠️ tidak cocok id epg
+-  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok id epg
+-  **[KS]** ⚠️MNC TV⚠️ tidak cocok id epg
+- ⚠️ **[EXACT]** ⚠️TVRI SPORT⚠️ cocok (TVRI.id)
+- ⚠️ **[EVENT]** ∆[LIVE] CAPITAL CITY GO-GO VS GREENSBORO COLONY * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[LIVE] CLEVELAND CHARGE VS MOTOR CITY CRUISE * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[LIVE] LAKELAND MAGIC VS RIO GRANDE VALLEY VIPERS * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[LIVE] WISCONSIN HERD VS FORT WAYNE MAD ANTS * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EXACT]** ∆TVRI SPORT [VIP TES]∆ cocok (TVRI.id)
+- ⚠️ **[EXACT]** ∆TVRI SPORT∆ cocok (TVRI.id)
+- ⚠️ **[EXACT]** ∆TVRI SPORT∆ cocok (TVRI.id)
+- ⚠️ **[BASI]** ∆CARTAGENA VS SEVILLA [SPANYOL: COPA DEL REY] [04:04 WIB] [480P]∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL BOTAFOGO VS AMIL [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL BOTAFOGO VS AMIL [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL OHIO STATE VS STONY BROOK [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL OHIO STATE VS STONY BROOK [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - FLORIDA ATLANTIC WOMEN VS CENTRAL FLORIDA WOMEN VS FLORIDA ATLANTIC WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - CINCINNATI WOMEN VS XAVIER WOMEN VS CINCINNATI WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HOCKEY - DARTMOUTH BIG GREEN VS HOLY CROSS CRUSADERS VS DARTMOUTH BIG GREEN [06:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASEBALL - EISA VS LEGUIOS: PLAYOFFS VS EISA [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PITTSBURGH PENGUINS VS TAMPA BAY LIGHTNING - 01/12/2026 07:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NEW JERSEY DEVILS VS NEW YORK RANGERS - 01/12/2026 07:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆COLUMBUS BLUE JACKETS VS CAROLINA HURRICANES - 01/12/2026 07:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BUFFALO SABRES VS CALGARY FLAMES - 01/12/2026 07:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOSTON BRUINS VS FLORIDA PANTHERS - 01/12/2026 07:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS - 01/12/2026 07:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DETROIT RED WINGS VS LOS ANGELES KINGS - 01/12/2026 07:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 1 - 01/12/2026 08:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 2 - 01/12/2026 08:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ST LOUIS BLUES VS WINNIPEG JETS - 01/12/2026 08:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NASHVILLE PREDATORS VS SEATTLE KRAKEN - 01/12/2026 08:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MINNESOTA WILD VS TORONTO MAPLE LEAFS - 01/12/2026 08:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NORTH TEXAS VS BUFFALO - 01/12/2026 09:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆UTAH MAMMOTH VS NEW YORK ISLANDERS - 01/12/2026 09:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DALLAS STARS VS WASHINGTON CAPITALS - 01/12/2026 09:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PORTLAND TRAIL BLAZERS VS DENVER NUGGETS --- CH 2 - 01/12/2026 11:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TULSA VS KENNESAW STATE - 02/12/2026 05:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AL-AHLI VS AL ITTIFAQ - 15/12/2026 16:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ZAMORA VS REAL BETIS - 15/12/2026 17:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆COLCHESTER UNITED VS PORT VALE - 15/12/2026 18:45∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DONCASTER ROVERS VS OXFORD - 15/12/2026 18:45∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLORIDA PANTHERS VS BOSTON BRUINS - 15/12/2026 23:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CALGARY FLAMES VS BUFFALO SABRES - 15/12/2026 23:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NEW YORK RANGERS VS NEW JERSEY DEVILS - 15/12/2026 23:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TAMPA BAY LIGHTNING VS PITTSBURGH PENGUINS - 15/12/2026 23:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CAROLINA HURRICANES VS COLUMBUS BLUE JACKETS - 15/12/2026 23:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LOS ANGELES KINGS VS DETROIT RED WINGS - 15/12/2026 23:30∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WINNIPEG JETS VS ST. LOUIS BLUES - 16/12/2026 00:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WWE NXT - 16/12/2026 00:00∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 1 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 2 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 3 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 4 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 5 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 6 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 7 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 8 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 9 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 10 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 11 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 12 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 13 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 14 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 15 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 16 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 17 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 18 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆F1 CHANNEL 10 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DASH | LIVE | SNOOKER HOME NATIONS SERIES SCOTTISH OPEN [HD] | 16-12-2026 02:00 WIB∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆DASH | LIVE | SIENA VS MONMOUTH [HD] | 16-12-2026 05:00 WIB∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆DASH | LIVE | STONY BROOK VS OHIO STATE [HD] | 16-12-2026 06:00 WIB∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DASH | LIVE | BOSTON BRUINS VS FLORIDA PANTHERS [HD] | 16-12-2026 07:00 WIB∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PROMOSI SPOTBET [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KOMANDA VS THOR/LEO SE WINNER [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PARIS VS OLYMPIACOS PIRAEUS B.C. [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RED JOHN VS V [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆REAL MADRID VS BAYERN MUNCHEN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SPORTING CP U23 VS FAMALICAO U23 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANALISIS SEPAK BOLA DAN PREDIKSI TARUHAN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[16-12-2026] (15:30 WIB) PERSIJA VS MADURA UNITED FC - BRI SUPER LEAGUE∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[PAST] HSG BLOMBERG-LIPPE VS. BVB 09 DORTMUND [00:45 WIB 17-12-2026]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[PAST] HSG EIDER HARDE VS. VFL OLDENBURG II [02:15 WIB 19-12-2026]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 3 [00:00 - 01:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [00:00 - 00:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: MEX VS CMR [00:00 - 02:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOSAI: SCIENCE THAT CAN SAVE... [00:10 - 00:25]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [00:25 - 00:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KABUKI KOOL [00:30 - 01:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [01:00 - 01:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [01:00 - 01:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [01:10 - 02:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 28 [01:30 - 02:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 2 [02:00 - 03:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [02:00 - 02:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: HOB VS COL [02:00 - 04:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BROADCASTERS' EYE [02:10 - 03:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA TONIGHT [03:00 - 03:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [03:00 - 03:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆BIZ STREAM [03:10 - 03:40]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆EP 6 [03:30 - 04:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆ROCKIE AND HER FRIENDS [03:40 - 03:50]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆TAKE TECH [03:50 - 04:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆UNDERCOVER ASIA S13: BIG CATS [04:00 - 05:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆NHK NEWSLINE [04:00 - 04:10]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆LANGKAH NYATA [04:00 - 04:30]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆CYCLE AROUND TAIWAN [04:10 - 05:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆SERAMBI ISLAMI [04:30 - 06:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆SINGAPORE TONIGHT [05:00 - 05:30]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆NHK NEWSLINE [05:00 - 05:10]∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆SAMURAI WISDOM [05:10 - 05:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [05:30 - 06:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TIME-LAPSE JOURNEY [05:40 - 06:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [06:00 - 06:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [06:00 - 06:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SECRET CHEF SEASON 2 [06:00 - 06:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OFFICE HOUR [06:00 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BATTLEPLAY HONOR OF KINGS [06:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BERITA PAGI [06:00 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOSAI: SCIENCE THAT CAN SAVE... [06:10 - 06:25]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [06:25 - 06:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 28 [06:30 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KABUKI KOOL [06:30 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TASTE GOOD [06:30 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [07:00 - 07:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [07:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PUEDESS PUOLL! [07:00 - 07:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [07:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JENDELA NEGERI [07:00 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 6 [07:30 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PECAH RASA [07:30 - 08:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [08:00 - 08:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [08:00 - 08:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MEAT AND GREAT [08:00 - 09:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [08:00 - 09:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MAIN RASA [08:00 - 08:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LANGKAH NYATA [08:00 - 08:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [08:10 - 08:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 28 [08:30 - 09:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ESPORTS PLAY & PRO [08:30 - 09:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MISA MINGGU [08:30 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [08:55 - 09:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [09:00 - 09:02]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [09:00 - 09:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GANDHENG REMBANG [09:00 - 09:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆100% WARGA KONOHA [09:00 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GAMING ROOM [09:00 - 09:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [09:02 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆J-MELO [09:10 - 09:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ICIP SKUY [09:30 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GAME MAKER [09:30 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [09:40 - 09:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [09:50 - 09:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [09:55 - 10:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [10:00 - 10:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [10:00 - 10:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LIVE COOKING (RECORDED) [10:00 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [10:00 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INFO TERKINI [10:00 - 10:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JURNAL WORLD CUP U-17 [10:03 - 10:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [10:10 - 10:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [10:30 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DI BALIK KARYA GATRA KENCANA [10:30 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [10:40 - 10:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [10:50 - 11:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [11:00 - 11:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [11:00 - 11:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OFFICE HOUR - ALL PERFORMANCE [11:00 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [11:00 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INFO TERKINI [11:00 - 11:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANAK INDONESIA [11:03 - 11:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [11:30 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LANGKAH NYATA [11:30 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [12:00 - 12:02]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [12:00 - 12:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HUNGRY MAN KITCHEN [12:00 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MORA SHOW BY RUANG CINEMA [12:00 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CANTIK-CANTIK GAMERS [12:00 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BERITA SIANG [12:00 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 50 [12:02 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [12:10 - 12:25]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CORE KYOTO [12:25 - 12:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [12:30 - 12:45]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [12:45 - 13:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [13:00 - 13:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [13:00 - 13:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PITMASTER X [13:00 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PODCAST CURIGA [13:00 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DPM : DEWAN PERWAKILAN MOBILE LEGENDS [13:00 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: CRO VS URU [13:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [13:10 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 6 [13:30 - 14:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [14:00 - 14:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [14:00 - 14:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆POPCORN TIME [14:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JUSTINS COLLECTION [14:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [14:10 - 14:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 28 [14:30 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [14:55 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [15:00 - 15:02]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [15:00 - 15:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PROCESSED FOODS AROUND THE WORLD [15:00 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [15:00 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TENZ VALORANT [15:00 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INFO TERKINI [15:00 - 15:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [15:02 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KABAYAN MILENIAL [15:03 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [16:00 - 16:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [16:00 - 16:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MILLION REZEPIE [16:00 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OFFICE HOUR [16:00 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [16:00 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INFO TERKINI [16:00 - 16:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SPOT CHECK [16:03 - 16:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [11:10 - 12:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [16:10 - 16:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [16:30 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CINTA SELALU PULANG [16:30 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [16:40 - 16:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [16:50 - 17:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA NOW [17:00 - 17:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [17:00 - 17:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NYASAR (NYICIP ASIK ALA RAKYAT) [17:00 - 17:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [17:00 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MAIN RASA [17:00 - 17:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INFO TERKINI [17:00 - 17:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INSPIRASI INDONESIA: JATIM [17:03 - 17:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆J-MELO [17:10 - 17:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 28 [17:30 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SECRET CHEF SEASON 2 [17:30 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GAME MAKER [17:30 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BERITA PETANG [17:30 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [17:40 - 17:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [17:50 - 17:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [17:55 - 18:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [18:00 - 18:02]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [18:00 - 18:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PECAH RASA [18:00 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [18:00 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GAMING ROOM [18:00 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [18:02 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [18:10 - 18:25]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CORE KYOTO [18:25 - 18:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [18:30 - 18:45]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ESCAPE [18:30 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PRE MATCH [18:30 - 19:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [18:45 - 19:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ASIA TONIGHT [19:00 - 19:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [19:00 - 19:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FOOD STREET FESTIVAL [14:00 - 15:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆KOSAN MBG [19:00 - 19:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HILANG JEJAK [19:00 - 19:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [19:00 - 20:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [19:10 - 20:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 2 [19:30 - 20:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SPECIALTY COFFEE [19:30 - 20:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆POINT OF VIEW [19:30 - 20:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: 3RD PLACE [19:30 - 21:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [20:00 - 20:02]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [20:00 - 20:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PEOPLE VS FOOD [20:00 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PETAKA [20:00 - 20:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PLAYHUB BY QUEENUTS [20:00 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [20:02 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [15:10 - 16:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [20:10 - 20:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [20:30 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [20:55 - 21:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [21:00 - 21:30]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [21:00 - 21:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆5 AM 5 DAYS [21:00 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CONVIDENS [21:00 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [21:10 - 21:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 29 [21:30 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆POST MATCH [21:30 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [21:40 - 21:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [21:50 - 22:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [22:00 - 22:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [22:00 - 22:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HISTORICAL COOKING TECHNIC [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆POPCORN TIME [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TENZ VALORANT [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PRE MATCH [22:00 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [22:03 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆J-MELO [22:10 - 22:40]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [22:40 - 22:50]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [22:50 - 22:55]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [22:55 - 23:00]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [23:00 - 23:03]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [23:00 - 23:10]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOGU-MOGU FOOD [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:00 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [23:03 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆EP 1 [23:59 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:59 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:10 - 23:59]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:59 - 23:59]∆ otomatis masuk jadwal
+-  **[KS]** ∆SCTV FHD 1∆ tidak cocok id epg
+-  **[KS]** ∆SCTV FHD 2∆ tidak cocok id epg
+-  **[KS]** ∆SCTV V+∆ tidak cocok id epg
+-  **[KS]** ∆SCTV HD∆ tidak cocok id epg
+-  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (V+B)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (R+B)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI FHD 1∆ tidak cocok id epg
+-  **[KS]** ∆RCTI FHD 2∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR V+∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (1)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR FHD∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR HD∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆MNCTV - FHD∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV (V+)∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV (R+B)∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok id epg
+-  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok id epg
+-  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok id epg
+-  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok id epg
+-  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok id epg
+-  **[KS]** ∆WELLBEING TV∆ tidak cocok id epg
+-  **[KS]** ∆SPORT FISHING TV∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV∆ tidak cocok id epg
+-  **[KS]** ∆BEINSPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆BEINSPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 2∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok id epg
+-  **[KS]** ∆T SPORTS 7∆ tidak cocok id epg
+-  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok id epg
+-  **[KS]** ∆FIGHT SPORTS∆ tidak cocok id epg
+-  **[KS]** ∆TNT SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok id epg
+-  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok id epg
+-  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok id epg
+-  **[KS]** ∆F1 TV∆ tidak cocok id epg
+-  **[KS]** ∆TNT SPORT 2∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 2∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 3∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 1∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 1∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
+-  **[KS]** ∆GLOBAL TV (RCTI+)∆ tidak cocok id epg
+-  **[KS]** ∆MNC ENTERTAINMENT∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 2 (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok id epg
+-  **[KS]** ∆SCTV∆ tidak cocok id epg
+-  **[KS]** ∆SCTV∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI∆ tidak cocok id epg
+-  **[KS]** ∆RCTI∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (V+)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV (R+)∆ tidak cocok id epg
+-  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok id epg
+-  **[KS]** ∆MNCTV∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok id epg
+-  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok id epg
+-  **[KS]** ∆MOTOGP∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆SPOTV (VISION+)∆ tidak cocok id epg
+-  **[KS]** ∆MOTOGP CHANNEL∆ tidak cocok id epg
+-  **[KS]** ∆TENNIS 2 FHD∆ tidak cocok id epg
+-  **[KS]** ∆NBA TV∆ tidak cocok id epg
+-  **[KS]** ∆FOX SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆FOX SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆FOX SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆FOX SPORTS PREMIUM∆ tidak cocok id epg
+-  **[KS]** ∆TSN SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆TSN SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆TSN SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆TSN SPORTS 4∆ tidak cocok id epg
+-  **[KS]** ∆TNT SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆TNT SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆TNT SPORTS 4∆ tidak cocok id epg
+-  **[KS]** ∆TSN SPORTS 5∆ tidak cocok id epg
+-  **[KS]** ∆EUROSPORT 1∆ tidak cocok id epg
+-  **[KS]** ∆EUROSPORT 2∆ tidak cocok id epg
+-  **[KS]** ∆TRACE SPORT STARS (AUSTRALIA) (1080P)∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok id epg
+-  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok id epg
+-  **[KS]** ∆NFL CHANNEL∆ tidak cocok id epg
+-  **[KS]** ∆WEDOSPORTS∆ tidak cocok id epg
+-  **[KS]** ∆ONE SPORTS∆ tidak cocok id epg
+-  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok id epg
+-  **[KS]** ∆MNCTV (R+)∆ tidak cocok id epg
+-  **[KS]** ∆SCTV (VS)∆ tidak cocok id epg
+-  **[KS]** ∆SCTV (V1)∆ tidak cocok id epg
+-  **[KS]** ∆SCTV (V2)∆ tidak cocok id epg
+-  **[KS]** ∆SCTV (OXY)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (VS)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok id epg
+-  **[KS]** ∆RCTI WORLD∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok id epg
+-  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LI ZONG WEI JING DIAN ZHUAN CHANG ∆ tidak cocok id epg
+-  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok id epg
+-  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 5 SESSION 2 [VIP TES]∆ tidak cocok id epg
+-  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok id epg
+-  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok id epg
+-  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok id epg
+-  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok id epg
+-  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok id epg
+-  **[KS]** ∆ANTARA PANIK... ATAU INFLUENCER SEJATI∆ tidak cocok id epg
 
 ---
 
