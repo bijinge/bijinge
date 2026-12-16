@@ -1,19 +1,12 @@
 # LAPORAN
-**Diperbarui pada:** 16-12-2026 07:09 WIB
+**Diperbarui pada:** 16-12-2026 07:25 WIB
 
 ### 📁 LIVE1.M3U
--  **[KS]** ⚠️SCTV⚠️ tidak cocok id epg
--  **[KS]** ⚠️RCTI⚠️ tidak cocok id epg
--  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok id epg
--  **[KS]** ⚠️MNC TV⚠️ tidak cocok id epg
-- ⚠️ **[EXACT]** ⚠️TVRI SPORT⚠️ cocok (TVRI.id)
-- ⚠️ **[EVENT]** ∆[LIVE] CAPITAL CITY GO-GO VS GREENSBORO COLONY * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[LIVE] CLEVELAND CHARGE VS MOTOR CITY CRUISE * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[LIVE] LAKELAND MAGIC VS RIO GRANDE VALLEY VIPERS * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[LIVE] WISCONSIN HERD VS FORT WAYNE MAD ANTS * LIGA G NBA (07:00 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EXACT]** ∆TVRI SPORT [VIP TES]∆ cocok (TVRI.id)
-- ⚠️ **[EXACT]** ∆TVRI SPORT∆ cocok (TVRI.id)
-- ⚠️ **[EXACT]** ∆TVRI SPORT∆ cocok (TVRI.id)
+-  **[KS]** ⚠️SCTV⚠️ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ⚠️RCTI⚠️ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ⚠️MNC TV⚠️ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok (tim tidak ditemukan)
 - ⚠️ **[BASI]** ∆CARTAGENA VS SEVILLA [SPANYOL: COPA DEL REY] [04:04 WIB] [480P]∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
@@ -23,14 +16,20 @@
 - ⚠️ **[EVENT]** ∆BASKETBALL OHIO STATE VS STONY BROOK [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL - FLORIDA ATLANTIC WOMEN VS CENTRAL FLORIDA WOMEN VS FLORIDA ATLANTIC WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL - CINCINNATI WOMEN VS XAVIER WOMEN VS CINCINNATI WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆HOCKEY - DARTMOUTH BIG GREEN VS HOLY CROSS CRUSADERS VS DARTMOUTH BIG GREEN [06:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASEBALL - EISA VS LEGUIOS: PLAYOFFS VS EISA [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
@@ -75,94 +74,81 @@
 - ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆WINNIPEG JETS VS ST. LOUIS BLUES - 16/12/2026 00:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆WWE NXT - 16/12/2026 00:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 1 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 2 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 3 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 4 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 5 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 6 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 7 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 8 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 9 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 10 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 11 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 12 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 13 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 14 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 15 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 16 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 17 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 18 [16/12 06:09 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆F1 CHANNEL 10 [16/12 06:09 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 1 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 2 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 3 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 4 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 5 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 6 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 7 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 8 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 9 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 10 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 11 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 12 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 13 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 14 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 15 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 16 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 17 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 18 [16/12 07:14 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆F1 CHANNEL 10 [16/12 07:14 WIB]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆DASH | LIVE | SNOOKER HOME NATIONS SERIES SCOTTISH OPEN [HD] | 16-12-2026 02:00 WIB∆ otomatis masuk jadwal
 - ⚠️ **[BASI]** ∆DASH | LIVE | SIENA VS MONMOUTH [HD] | 16-12-2026 05:00 WIB∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆DASH | LIVE | STONY BROOK VS OHIO STATE [HD] | 16-12-2026 06:00 WIB∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆DASH | LIVE | BOSTON BRUINS VS FLORIDA PANTHERS [HD] | 16-12-2026 07:00 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PROMOSI SPOTBET [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KOMANDA VS THOR/LEO SE WINNER [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PARIS VS OLYMPIACOS PIRAEUS B.C. [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RED JOHN VS V [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆REAL MADRID VS BAYERN MUNCHEN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SPORTING CP U23 VS FAMALICAO U23 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANALISIS SEPAK BOLA DAN PREDIKSI TARUHAN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD CITY [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆REAL ZARAGOZA VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:06 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DASH | UPCOMING | DETROIT RED WINGS VS LOS ANGELES KINGS [HD] | 16-12-2026 07:30 WIB∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆UCONN HUSKIES VS DELAWARE STATE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DUKE BLUE DEVILS VS CAMPBELL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NORTH CAROLINA VS NORTH CAROLINA STATE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANALISIS SEPAK BOLA DAN PREDIKSI TARUHAN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INDONESIA WOMEN'S LEAGUE 1 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[16-12-2026] (15:30 WIB) PERSIJA VS MADURA UNITED FC - BRI SUPER LEAGUE∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[PAST] HSG BLOMBERG-LIPPE VS. BVB 09 DORTMUND [00:45 WIB 17-12-2026]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[PAST] HSG EIDER HARDE VS. VFL OLDENBURG II [02:15 WIB 19-12-2026]∆ otomatis masuk jadwal
@@ -192,7 +178,7 @@
 - ⚠️ **[EVENT]** ∆ASIA TONIGHT [03:00 - 03:30]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆NHK NEWSLINE [03:00 - 03:10]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆BIZ STREAM [03:10 - 03:40]∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆BIZ STREAM [03:10 - 03:40]∆ otomatis masuk jadwal
 - ⚠️ **[BASI]** ∆EP 6 [03:30 - 04:00]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆ROCKIE AND HER FRIENDS [03:40 - 03:50]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆TAKE TECH [03:50 - 04:00]∆ diblokir (KADALUARSA)
@@ -205,7 +191,7 @@
 - ⚠️ **[BASI]** ∆SERAMBI ISLAMI [04:30 - 06:00]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆SINGAPORE TONIGHT [05:00 - 05:30]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆NHK NEWSLINE [05:00 - 05:10]∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆SAMURAI WISDOM [05:10 - 05:40]∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆SAMURAI WISDOM [05:10 - 05:40]∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆EP 1 [05:30 - 06:00]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
@@ -436,179 +422,154 @@
 - ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:59 - 23:59]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:10 - 23:59]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:59 - 23:59]∆ otomatis masuk jadwal
--  **[KS]** ∆SCTV FHD 1∆ tidak cocok id epg
--  **[KS]** ∆SCTV FHD 2∆ tidak cocok id epg
--  **[KS]** ∆SCTV V+∆ tidak cocok id epg
--  **[KS]** ∆SCTV HD∆ tidak cocok id epg
--  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆RCTI (V+B)∆ tidak cocok id epg
--  **[KS]** ∆RCTI (R+B)∆ tidak cocok id epg
--  **[KS]** ∆RCTI FHD 1∆ tidak cocok id epg
--  **[KS]** ∆RCTI FHD 2∆ tidak cocok id epg
--  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok id epg
--  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR V+∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (1)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR FHD∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR HD∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆MNCTV - FHD∆ tidak cocok id epg
--  **[KS]** ∆MNC TV (V+)∆ tidak cocok id epg
--  **[KS]** ∆MNC TV (R+B)∆ tidak cocok id epg
--  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok id epg
--  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok id epg
--  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok id epg
--  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok id epg
--  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok id epg
--  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok id epg
--  **[KS]** ∆WELLBEING TV∆ tidak cocok id epg
--  **[KS]** ∆SPORT FISHING TV∆ tidak cocok id epg
--  **[KS]** ∆SPOTV∆ tidak cocok id epg
--  **[KS]** ∆BEINSPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆BEINSPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 2∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok id epg
--  **[KS]** ∆T SPORTS 7∆ tidak cocok id epg
--  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok id epg
--  **[KS]** ∆FIGHT SPORTS∆ tidak cocok id epg
--  **[KS]** ∆TNT SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok id epg
--  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok id epg
--  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok id epg
--  **[KS]** ∆F1 TV∆ tidak cocok id epg
--  **[KS]** ∆TNT SPORT 2∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 2∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 3∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 1∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 1∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS∆ tidak cocok id epg
--  **[KS]** ∆GLOBAL TV (RCTI+)∆ tidak cocok id epg
--  **[KS]** ∆MNC ENTERTAINMENT∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 2 (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok id epg
--  **[KS]** ∆SCTV∆ tidak cocok id epg
--  **[KS]** ∆SCTV∆ tidak cocok id epg
--  **[KS]** ∆RCTI (R+)∆ tidak cocok id epg
--  **[KS]** ∆RCTI∆ tidak cocok id epg
--  **[KS]** ∆RCTI∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (V+)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR∆ tidak cocok id epg
--  **[KS]** ∆MNC TV (R+)∆ tidak cocok id epg
--  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok id epg
--  **[KS]** ∆MNCTV∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok id epg
--  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok id epg
--  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok id epg
--  **[KS]** ∆MOTOGP∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆SPOTV (VISION+)∆ tidak cocok id epg
--  **[KS]** ∆MOTOGP CHANNEL∆ tidak cocok id epg
--  **[KS]** ∆TENNIS 2 FHD∆ tidak cocok id epg
--  **[KS]** ∆NBA TV∆ tidak cocok id epg
--  **[KS]** ∆FOX SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆FOX SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆FOX SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆FOX SPORTS PREMIUM∆ tidak cocok id epg
--  **[KS]** ∆TSN SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆TSN SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆TSN SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆TSN SPORTS 4∆ tidak cocok id epg
--  **[KS]** ∆TNT SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆TNT SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆TNT SPORTS 4∆ tidak cocok id epg
--  **[KS]** ∆TSN SPORTS 5∆ tidak cocok id epg
--  **[KS]** ∆EUROSPORT 1∆ tidak cocok id epg
--  **[KS]** ∆EUROSPORT 2∆ tidak cocok id epg
--  **[KS]** ∆TRACE SPORT STARS (AUSTRALIA) (1080P)∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok id epg
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok id epg
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok id epg
--  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok id epg
--  **[KS]** ∆NFL CHANNEL∆ tidak cocok id epg
--  **[KS]** ∆WEDOSPORTS∆ tidak cocok id epg
--  **[KS]** ∆ONE SPORTS∆ tidak cocok id epg
--  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok id epg
--  **[KS]** ∆MNCTV (R+)∆ tidak cocok id epg
--  **[KS]** ∆SCTV (VS)∆ tidak cocok id epg
--  **[KS]** ∆SCTV (V1)∆ tidak cocok id epg
--  **[KS]** ∆SCTV (V2)∆ tidak cocok id epg
--  **[KS]** ∆SCTV (OXY)∆ tidak cocok id epg
--  **[KS]** ∆RCTI (VS)∆ tidak cocok id epg
--  **[KS]** ∆RCTI (R+)∆ tidak cocok id epg
--  **[KS]** ∆RCTI WORLD∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok id epg
--  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LI ZONG WEI JING DIAN ZHUAN CHANG ∆ tidak cocok id epg
--  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok id epg
--  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 5 SESSION 2 [VIP TES]∆ tidak cocok id epg
--  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok id epg
--  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok id epg
--  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok id epg
--  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok id epg
--  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok id epg
--  **[KS]** ∆ANTARA PANIK... ATAU INFLUENCER SEJATI∆ tidak cocok id epg
+-  **[KS]** ∆SCTV FHD 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV FHD 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV V+∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV HD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (V+B)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (R+B)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI FHD 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI FHD 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR V+∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (1)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR FHD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR HD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNCTV - FHD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV (R+B)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TVRI SPORT [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆WELLBEING TV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORT FISHING TV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEINSPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEINSPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆T SPORTS 7∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FIGHT SPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TNT SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆F1 TV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TNT SPORT 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆GLOBAL TV (RCTI+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC ENTERTAINMENT∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV (R+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNCTV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TVRI SPORT∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MOTOGP∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPOTV (VISION+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MOTOGP CHANNEL∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TENNIS 2 FHD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆NBA TV∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FOX SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FOX SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FOX SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆FOX SPORTS PREMIUM∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TSN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TSN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TSN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TSN SPORTS 4∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TNT SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TNT SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TNT SPORTS 4∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TSN SPORTS 5∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆EUROSPORT 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆EUROSPORT 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TRACE SPORT STARS (AUSTRALIA) (1080P)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆NFL CHANNEL∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆WEDOSPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ONE SPORTS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MNCTV (R+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV (VS)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV (V1)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV (V2)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆SCTV (OXY)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (VS)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆RCTI WORLD∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆TVRI SPORT∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 5 SESSION 2 [VIP TES]∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** ∆ANTARA PANIK... ATAU INFLUENCER SEJATI∆ tidak cocok (tim tidak ditemukan)
+- ❌ Error: hour must be in 0..23
 
 ---
 

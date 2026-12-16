@@ -1,10 +1,6 @@
 #EXTM3U name="bhns0"
 #EXTINF:-1 tvg-logo="https://oyey.int.yt/0.php" group-title="🛡️SIARAN LANGSUNG🛡️",⚠️ DONASI https://trakteer.id/mybhianesse0
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️  05:10-07:10 WIB - 05:40]∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod2p.m3u8?code=h23&starttime=1797113400&endtime=1797115200
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://a.espncdn.com/i/teamlogos/ncaa/500/338.png", ⚠️  05:30-07:30 WIB - 16/12/26]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
@@ -28,11 +24,11 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod2p.m3u8?code=h23&starttime
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png", ⚠️  06:00-08:00 WIB - ] ∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783907_1.m3u8?auth_key=1797465874-0-0-956196e3c75945262cc5954b4ecab2e4
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783907_1.m3u8?auth_key=1797466874-0-0-0e26be973acbef27874e21b211141691
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://oss.yalla-shoot-admin.com/league/2014b0f2f7f6c850ce6b67b3bb8875fd20a.png", ⚠️  06:00-08:00 WIB - ] ∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
-https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783907_1.flv?auth_key=1797465874-0-0-3d09f7e6f83e9694933280aad6ad35cd
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5783907_1.flv?auth_key=1797466874-0-0-39eea06a0cd889600737b4408a18a7c6
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796970340_tvchannels_v1.jpg", ⚠️  06:00-08:00 WIB - 06:30]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -57,14 +53,6 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s11&starttime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=s101p&starttime=1797116400&endtime=1797123600
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://resources.motogp.pulselive.com/photo-resources/2026/04/29/e44bf345-1f5a-424c-8988-a4286433c27f/MGP26_Launch-copy.jpg?width=850&height=850", ⚠️  06:09-08:09 WIB - ]∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://esp32.nontonx.com/
-https://master3.hdtvs1.top/hls/stream.m3u8
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://resources.motogp.pulselive.com/photo-resources/2026/04/29/e44bf345-1f5a-424c-8988-a4286433c27f/MGP26_Launch-copy.jpg?width=850&height=850", ⚠️  06:09-08:09 WIB - ]∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://esp32.nontonx.com/
-https://master3.hdtvs2.top/hls/stream.m3u8
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️  06:10-08:10 WIB - 06:25]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -89,34 +77,22 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h170&starttim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797118200&endtime=1797120000
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Fc2cd1b0995cb14973c5cdac0ba062d10.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F789ebadd3b2b2f28dda7ee9854f82807.png", ⚠️  07:00-09:00 WIB - * 16/12/2026) - BG∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://bandeltv.xyz/2026/rbtvBandel2026/live/2302610.m3u8?sport=2
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://bandeltv.xyz/logo/vs3.php?home=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2F8794c2f091768c83fb9493e604d321b3.png&away=https%3A%2F%2Flogos1.tcrbg61levl.cfd%2Faelogo%2Fbasketball%2Fteam%2Ffc13ae4523cc94e1b89422275851ea34.png", ⚠️  07:00-09:00 WIB - * 16/12/2026) - BG∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://bandeltv.xyz/2026/rbtvBandel2026/live/2302611.m3u8?sport=2
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="", ⚠️  07:00-09:00 WIB - 16/12/26]∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
-https://exsample.d-n-s.name/proxy.m3u8?id=rbtvm-2305001-4&ch=0
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png", ⚠️  07:00-09:00 WIB - ] ∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963399_1.m3u8?auth_key=1797466874-0-0-911c8b1a21510e07e0d7a3c9a58267b2
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://oss.yalla-shoot-admin.com/league/201bc2a89bfc1615c1f592323b3895b0ce9.png", ⚠️  07:00-09:00 WIB - ] ∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
+https://yallavoide.yalla-shoot-zhubo.com/sport/201_5963399_1.flv?auth_key=1797466874-0-0-b9bf17494c253cfc0a17a996ba9f3cb3
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://img.cltvap.cc/basketball/team/5fa77c841ffdc657b103b1c13229d86c.png!w80", ⚠️  07:00-09:00 WIB - 16/12/26]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream.rakettv.win/
 https://exsample.d-n-s.name/proxy.m3u8?id=cola-duke-vs-campbell-luc-0700-ngay-16-12-2026-xvkjvsz46vmh8k9&ch=0
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg", ⚠️  07:00-09:00 WIB - ∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f53467ef-5ff3-47c0-a2be-c855236e742a/master.m3u8
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg", ⚠️  07:00-09:00 WIB - ∆
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/936f58d5-aec9-4578-8668-2c4b1e201ed6/master.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://img.cltvap.cc/basketball/team/5fa77c841ffdc657b103b1c13229d86c.png!w80", ⚠️  07:00-09:00 WIB - 16/12/26]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=cola-duke-vs-campbell-luc-0700-ngay-16-12-2026-xvkjvsz46vmh8k9&ch=1
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796970340_tvchannels_v1.jpg", ⚠️  07:00-09:00 WIB - 08:00]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -133,20 +109,46 @@ https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h221&starttime=1797120000&endtime=1797121800
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-07-20/1649497c06ec16dd4efa51362c487757.jpg?imageMogr2/format/webp", ⚠️  07:06-09:06 WIB - 16-12-2026 WIB]∆
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://resources.motogp.pulselive.com/photo-resources/2026/04/29/e44bf345-1f5a-424c-8988-a4286433c27f/MGP26_Launch-copy.jpg?width=850&height=850", ⚠️  07:14-09:14 WIB - ]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://esp32.nontonx.com/
+https://master3.hdtvs1.top/hls/stream.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://resources.motogp.pulselive.com/photo-resources/2026/04/29/e44bf345-1f5a-424c-8988-a4286433c27f/MGP26_Launch-copy.jpg?width=850&height=850", ⚠️  07:14-09:14 WIB - ]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://esp32.nontonx.com/
+https://master3.hdtvs2.top/hls/stream.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://jalacos.kmjianli.cn/syscm/2026-07-20/1649497c06ec16dd4efa51362c487757.jpg?imageMogr2/format/webp", ⚠️  07:24-09:24 WIB - 16-12-2026 WIB]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
 https://play.hystreamer.com/live/5011145_F5hd01.m3u8?expire=1797392364&sign=2eeadbf4e69287bd58280c47b9865d7a&authkey=cGMsNTM=
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://jalacos.kmjianli.cn/bing/2026-12-10/42973865f909409711c3bb6b4d9ec976.jpg", ⚠️  07:06-09:06 WIB - 16-12-2026 WIB]∆
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="http://bflives-1322123569.cos.ap-hongkong.myqcloud.com/2026-12-16/sd-2-3951985-screenshot-08-17-23-1493x840.jpg", ⚠️  07:24-09:24 WIB - 16-12-2026 WIB]∆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://jlbfpc.jlbfyh.com/
-https://fflive-be8d4d98ee044272b9643bb241fd0e3d.tos-s3-ap-southeast-1.bytepluses.com/record/record/push.hystreaming.com-609/live/5005878/1796914280_1796914468.m3u8
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://sta.vnres.co/file/common/20261214/87529e0112df2d306466d055d579bca4.png", ⚠️ ⏳ 07:30-09:30 WIB - 16/12/26]∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=161226_1797406200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg", ⚠️ ⏳ 07:30-09:30 WIB - ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=_1797406200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg", ⚠️ ⏳ 07:30-09:30 WIB - 08:00]∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0800_1797406200.0
+https://bf.shandongjncz.com/live/sd-2-3951985_hd01.m3u8?txSecret=c9890287334154171a6885c45db64c6c&txTime=6b21d3c3
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://sta.vnres.co/file/common/20261214/87529e0112df2d306466d055d579bca4.png", ⚠️  07:30-09:30 WIB - 16/12/26]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-327159&ch=6
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://sta.vnres.co/file/common/20261214/87529e0112df2d306466d055d579bca4.png", ⚠️  07:30-09:30 WIB - 16/12/26]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream.rakettv.win/
+https://exsample.d-n-s.name/proxy.m3u8?id=soco-327159&ch=7
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/1741738883782500353/WefLAabU_400x400.jpg", ⚠️  07:30-09:30 WIB - ∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/SSSSA.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg", ⚠️  07:30-09:30 WIB - ∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ca37b123-8af3-49b4-8812-c14ba692f515/master.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg", ⚠️  07:30-09:30 WIB - 08:00]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h29&starttime=1797121800&endtime=1797123600
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg", ⚠️  07:30-09:30 WIB - 08:00]∆
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-flashcon-digdayacatchup-2.dens.tv/tvod/tvod8p.m3u8?code=h221&starttime=1797121800&endtime=1797123600
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg", ⚠️ ⏳ 08:00-10:00 WIB - ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=_1797408000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501653_tvchannels_v1.jpg", ⚠️ ⏳ 08:00-10:00 WIB - 09:30]∆
@@ -237,8 +239,6 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1230_179742
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1245_1797424200.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 12:45-14:45 WIB - 13:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1300_1797425100.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLSm75uUXEv7lK_uF9ud4R3M7i43j-j2mpLxXaZv_v4nF0cVRo1RB_MiY&s=10", ⚠️ ⏳ 13:00-14:57 WIB - Piala Dunia U-17: SEN Vs FRA
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=pialaduniau17senfra_1797426000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503403_tvchannels_v1.jpg", ⚠️ ⏳ 13:00-15:00 WIB - 13:30]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1330_1797426000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 13:00-15:00 WIB - 13:10]∆
@@ -415,8 +415,6 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=2359_179746
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=2359_1797462600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 23:59-01:59 WIB - 23:59]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=2359_1797465540.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLSm75uUXEv7lK_uF9ud4R3M7i43j-j2mpLxXaZv_v4nF0cVRo1RB_MiY&s=10", ⚠️ ⏳ 00:00-02:00 WIB - Piala Dunia U-17: SRB Vs FRA
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=pialaduniau17srbfra_1797465600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501653_tvchannels_v1.jpg", ⚠️ ⏳ 00:00-02:00 WIB - 01:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0100_1797465600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 00:00-02:00 WIB - 00:10]∆
@@ -439,8 +437,6 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0110_179746
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0200_1797469800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501653_tvchannels_v1.jpg", ⚠️ ⏳ 01:30-03:30 WIB - 02:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0200_1797471000.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLSm75uUXEv7lK_uF9ud4R3M7i43j-j2mpLxXaZv_v4nF0cVRo1RB_MiY&s=10", ⚠️ ⏳ 02:00-04:00 WIB - Piala Dunia U-17: SPA Vs ARG
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=pialaduniau17spaarg_1797472800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501653_tvchannels_v1.jpg", ⚠️ ⏳ 02:00-04:00 WIB - 03:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0300_1797472800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 02:00-04:00 WIB - 02:10]∆
@@ -457,3 +453,5 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0430_179747
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0330_1797476400.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 03:00-05:00 WIB - 03:10]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0310_1797476400.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503409_tvchannels_v1.jpg", ⚠️ ⏳ 03:10-05:10 WIB - 03:40]∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0340_1797477000.0
