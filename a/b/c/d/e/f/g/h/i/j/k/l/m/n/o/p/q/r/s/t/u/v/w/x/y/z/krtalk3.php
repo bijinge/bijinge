@@ -1,169 +1,157 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="http://viiip.kitashinsaku.com/0.php" group-title="ADA MY PACAR LIVE",🐇ayok donasi server playlist IPTV agar server tetap aktif🐇
 https://bhns.bhns.workers.dev/?url=http://tvq.tvx.org:80/CC///CC.php
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2dd4b203c46dc27132e12a6345f12224499e8979a6ff9535077f9a516e572ce6_square_s.png?v=1797027185" group-title="ADA MY PACAR LIVE",🐇[LIVE 1m | 🎧きまぐれなっちっち💛 | 👁 4]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ef3b142f2fb0325f1e7b7d8e46f0ca59e7364fb85065a2fd98207b31cbfdc2ac_square_s.png?v=1797256698" group-title="ADA MY PACAR LIVE",🐇[LIVE 55s | 🐱ガチ納め🔥目標1位‼️30万PT💞iito【えりるーむ】💟 | 👁 2]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_34f17d064ca26d92c0b8e08f230e6357d315db71e532a2f1_561138_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b2626f1f7b30680c1e167c66116315e02d725a22a0a8720a385eb603fda3f10e_square_s.png?v=1797183064" group-title="ADA MY PACAR LIVE",🐇[LIVE 1m | 高雄 さやか（STU48 2期生） | 👁 501]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2186b6c992b89ab61ac1a78713db6d08a9cdae5dc2b2f6e4_270186_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/147fe3971178e3794d1152ebb55514a36e190f480166ed4a1847f1b75c1de0f9_square_s.jpeg?v=1797346872" group-title="ADA MY PACAR LIVE",🐇[LIVE 2m | あおさんルーム‼︎🌨️（아오이） | 👁 14]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_efce26fd1273dbfb1fa180bb3a0119e8ad224ea40ad3191e_536136_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5903b4e4c6b0e895fe2d7f0e11547fbc417cf2cd7c6c46191f57f557854482eb_square_s.png?v=1797264615" group-title="ADA MY PACAR LIVE",🐇[LIVE 3m | 茉莉果【YUM!-TUK!】 | 👁 194]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_be64318037e2fd5208a470d15af62dab0fa60b3538b000a1_459894_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/1aefacf65e4b8128f9b3b9a6825d577d520a92f2b2e69f1d84a258a771a48f99_square_s.png?v=1797303799" group-title="ADA MY PACAR LIVE",🐇[LIVE 4m | 寿アキオ配信者の雑談、カラオケ、トレーニングイベ参加中 | 👁 8]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0086bbdbfd785d0ee3558d4ca0137e05850e8441dc996b43_444939_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2a8d5bc0c538cc56cbfc0df3eefba5f92279ca5dec378dc451a8731b713625f2_square_s.jpeg?v=1796040978" group-title="ADA MY PACAR LIVE",🐇[LIVE 4m | 🫘朝食はきな粉パン🍞 | 👁 15]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e200da2172bc29596ba8fd4962f8ae6b697e2c8b98f6ae12_510336_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/81068c01fa87dffbee6786a926975a3a28b08a03b6384434a933287b7f082686_square_s.jpeg?v=1796568403" group-title="ADA MY PACAR LIVE",🐇[LIVE 4m | 寿音(ことね)の演奏ルーム🎻🎶 | 👁 54]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c0efedb7354f55d633da94435ef243ddab0e3d96e15c8de8_571904_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/d76154d22bad799641249741ee41fb3a440d247f38d0221404c428b800f19b00_square_s.png?v=1797382138" group-title="ADA MY PACAR LIVE",🐇[LIVE 4m | みんと민트💚🤎は韓国に夢中💝  FM310 | 👁 38]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0108c6dadd21ce7fec7ad5194873413080fb3ce30f982fad_390029_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2ec43050a7671aeb055e65242d6630b0f907169d2f5492d6be7be5d6a4731c74_square_s.jpeg?v=1790259660" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | ひびきゅんるーむ🍅 | 👁 55]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_351efc72fe1a8615ef834972443783f927b1191fb41220e8_149412_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/51585b4886033fe1fd5d1b290d6202058bc66328ee836afef82c95a225734b60_square_s.jpeg?v=1791602581" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | 毎日午前10時配信中【公式】弾き語り高一劇場　帝京魂 | 👁 26]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_8f401d18a9c27896c06fe95629711188abaae91d006c456b_139864_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/53614ab66b932aab3e8a4e21e42bf1dd62fc6991908c80a7636a5722d7379431_square_s.jpeg?v=1797335268" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | アップカミング！秋野かほり♎️🐸 | 👁 100]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7f408c5850887abc455272cbd0def0d8dae4f365d3732276_185059_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/7b74d61f7f89ebb4188e639eed256f9e74683e9ae7cd2d62ef5e69fdf8d3f6d8_square_s.png?v=1797239351" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | いつもあなたのそばに🤍 🌳みなみのおうち🌸 ‎ | 👁 90]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_78f0ddf11c84d099231711b3c4520475e4c2c10fe487a0d1_387067_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/9695feaab5601af700f16a077ea8bca52efae4187cb42452fdc5012445c22366_square_s.jpeg?v=1797250663" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | 忘年会🎉昭和おもちゃランド🎠マサキマン | 👁 14]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_267d94114b35f89a7d9b61a6d9ece5bbb797e70483601aa1_387666_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 6m | メンタル弱者ルーム | 👁 9]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_aa11a395c34bea26ab14b6055cb6a077f7721fa21fcc486b_556494_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/335a2c7f50dcc38283cf569dc62821dd36fdc918e508edd5d3a951d69ec563b6_square_s.jpeg?v=1794118399" group-title="ADA MY PACAR LIVE",🐇[LIVE 6m | うーしーのアトリエ | 👁 16]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d471b6813975ff088b6110387f34ed8183fb7f36f1f7d568_543659_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/63915a109390e5a015346edce525e8ff3c7a04413a382a0c3900ac9793a272a1_square_s.png?v=1797279682" group-title="ADA MY PACAR LIVE",🐇[LIVE 8m | いちの部屋🌟☝🏻‪‪ | 👁 44]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_616a2dc727b93ae8937895672e2eeef6fbde2f2d8c182719_582133_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2fdb5b7e2af84c0f18cc498f153d84a7a69323f55ba28848f6eb8b504accc8e8_square_s.jpeg?v=1787580031" group-title="ADA MY PACAR LIVE",🐇[LIVE 8m | なべちゃんルーム | 👁 39]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_99534787e930ff884031dc6a7f6a84c1797bccc50f0ce092_507948_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/4562360c905f56889845caa8ddbcabaf316eb82b742371fd99bc50468f901280_square_s.png?v=1791253540" group-title="ADA MY PACAR LIVE",🐇[LIVE 9m | 爽桃大人女子lovely🎀🐰🩷room | 👁 85]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_11eef1fa8027f89c7d62accc365f822c57a44317973159bf_520174_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/8a1f8bac6794137db835e4a680f08d9fceb46b5b12c2ca06d9a89832488307c0_square_s.jpeg?v=1792580246" group-title="ADA MY PACAR LIVE",🐇[LIVE 10m | 🎀もか㌠のお部屋🎀 | 👁 92]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_dec24f0312497383288c40a2757e0e19d1371f7636c2d18d_264467_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5c450e7317fce2ce1d233956342731686c9a132db75a277fccc752563e7da47d_square_s.jpeg?v=1797332645" group-title="ADA MY PACAR LIVE",🐇[LIVE 11m | りえきちルーム❄️⋆.˚ | 👁 7]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_893a9e081a6c9e181241e17cc16d4699359e4394e4f2fe66_440899_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/581754ed1474a700897414a3b587117088ca2a0139aa0274eb71fbb9fc26902b_square_s.png?v=1797071086" group-title="ADA MY PACAR LIVE",🐇[LIVE 11m | おうたの好きなパン屋 そなぱん🍞 | 👁 68]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6a44ac0e011baec952b3666097cb5fc6e028b70ea02181ef_565432_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2d4de9f53edf0396143dc46978b6ebccaf5f413f5b630a37d52793d662b999d5_square_s.jpeg?v=1792248182" group-title="ADA MY PACAR LIVE",🐇[LIVE 12m | 🔥🌻あかねんの部屋🌻🔥　 | 👁 49]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_4c979fb1fcaa2f2c22f2c6bc4bfd0937d68d48dcc99e95c8_371511_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/fc9b649714638c8f402b7a1c8729167c9951a1ec161fa141b7bd7634755972b4_square_s.jpeg?v=1777826474" group-title="ADA MY PACAR LIVE",🐇[LIVE 12m | みるくの歌部屋🐹🍓 / miru. | 👁 428]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_fa9032be603ac1dec5c9d22ea004c873fafc56276bfb0b36_467869_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/6f8f0c9a5961016acc04fb63254a61ee406dc16160d8a306e9a01d0a79481b69_square_s.jpeg?v=1796695683" group-title="ADA MY PACAR LIVE",🐇[LIVE 13m | 犬小屋シンガーAsuka🍻🐶🎤 INUs | 👁 38]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c95fb3e796d5d4c72119ad1a166d5631ca02f7c9ed472224_502540_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/160d95e1fe6c71fde7989789424d68e4ef415a3b990c08e5a5f48c93f5379545_square_s.png?v=1795199972" group-title="ADA MY PACAR LIVE",🐇[LIVE 14m | 〜霧の向こうに広がるほしの蒼空〜 | 👁 15]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_ac7d39f71d752fe4ac54b79e5b392e1a0171dd70958ca71a_465396_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 15m | MILAと魅羅緒のキミに耳フェチ❤ | 👁 24]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6082a1d25ae15e212f01d52e6e824fb5546f39be0546a401_246649_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2ccd9f38d49fb044f991300a8ad0bbc6407e7c821ddb1c9c4b50ec59ad10cf36_square_s.jpeg?v=1797351379" group-title="ADA MY PACAR LIVE",🐇[LIVE 16m | 今日もまったりす。 | 👁 405]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_beb766e3a4ace7ff5f069081ce96492840b9a05a192e4221_584513_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/8ba164ef10bfdaddb4030c186563c721a03a89b0f8af56e4a25085ca6cc1a93c_square_s.jpeg?v=1797301411" group-title="ADA MY PACAR LIVE",🐇[LIVE 17m | ●みすゞん家● | 👁 14]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6465a880f594bbb79085cf7f6025808cf5301ba8afa9373b_468449_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b587453ca0cc94e3e489fee237000a085dd3fd691e49882737ceaf27831eb5db_square_s.jpeg?v=1796445169" group-title="ADA MY PACAR LIVE",🐇[LIVE 19m | MILOの部屋 | 👁 169]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_a16c5a28dfdc349f9bee525fae51d28381aae41cf882e901_582868_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/fe257cf0de8a623f7d9e4ec8418e7e7f46f501a34bc423b865770fcf449e2b5b_square_s.jpeg?v=1678888073" group-title="ADA MY PACAR LIVE",🐇[LIVE 20m | 愛知北FM“THE FACE” | 👁 25]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d0ff39a32bc5348663073da3059d1441ab5bedb6bcaf0ba9_389262_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 20m | 。 | 👁 113]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b49e157d242dd9b10d2dccc2738d106362909d5bc91f4d0a_161632_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/786d614aa6577258cef062f5dedecc565a9c45b6d1b903a74383407e5a84b7fc_square_s.png?v=1797334103" group-title="ADA MY PACAR LIVE",🐇[LIVE 22m | 京都のちゅん🦄🏰℃ | 👁 113]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c35495d1b42967729de890bde40a8d69e9f1b8513e3b0d6b_576666_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/e7f37ff080a6ad8da5bf22aee0f2a2b5e3f6ae3d17f668ce0cfdab8beab5863f_square_s.jpeg?v=1791124177" group-title="ADA MY PACAR LIVE",🐇[LIVE 23m | ナタリー♂ℝ𝕠𝕠𝕞  | 👁 231]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_18557c311c5fee5a4e0aa6979b7366970a361858abd34f6d_432197_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/94cdd0b4997035d425dd3fcc2886f263ef65865e197cee86aa92f6aed8625d60_square_s.png?v=1797263161" group-title="ADA MY PACAR LIVE",🐇[LIVE 23m | ガチ🔥12/17誕生日！すぐりん🎤💙🌈 | 👁 190]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d077a25b777d4c8b49fb01dd71299eacdf817ec05d4758cb_539519_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 25m | うみみん | 👁 238]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_676e0dfc8f643728fbaadb9e9cdd94a269454e254525f149_573536_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 28m | ななみんルーム | 👁 33]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7c17d87ed34f8e4a83fa8f32b450d99f2e8e50fdf9c8baa4_77237_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b1d128c6ac771eab83bfa46bd3138055a786b79ffc4fd68af68320a2f9a66a64_square_s.jpeg?v=1797255868" group-title="ADA MY PACAR LIVE",🐇[LIVE 28m | いぐちゃんにぞっこん❕🎀 | 👁 153]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b7c3d31510f4f38ab1e827bba6eb3aaa5b73d20849654236_569742_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/67f8bf315a692c64a06281f0f94f6c503fbab092d28b764ea13942efd8be5034_square_s.jpeg?v=1796957867" group-title="ADA MY PACAR LIVE",🐇[LIVE 29m | 虹美🌈🌻 | 👁 250]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_4f93edfdb16788c1070a1b9a5d83e0abc5fa31d86bd0c0bf_522704_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 33m | 秀哉ルーム | 👁 23]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_75fb02e60671342fa0f00c1e602e6c032f4d4ba5418b9b6e_579260_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/438496bbc9b110896bc22f6aa84e6492b77157cf80998e14a5ff0b4629d66f31_square_s.jpeg?v=1797379793" group-title="ADA MY PACAR LIVE",🐇[LIVE 34m | 🍀兎方に暮れる🍀  | 👁 97]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_8d507c5284853673f819e54dc3bb29bebbd023b462d4d287_440588_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/4742a08afe59247177a71c9608c74a713244dc49e60e06db6b1bb4c68fb8a53f_square_s.jpeg?v=1797348825" group-title="ADA MY PACAR LIVE",🐇[LIVE 34m | れもん🍋💛来年CanCamリベンジ🔥 | 👁 904]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_92afb48b72bb8274e4421f31cb7bf9ada9f8d07113b89977_560333_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 34m | 三咲じゅな🐷💎#参女 | 👁 384]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6fe9f371434dfa9940e732352ecff45004232c0112a373a1_265395_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f007111bf229a733c7c46c47ac5a030979603b0362bd2cb66b25ccb3f82ea72d_square_s.png?v=1797218324" group-title="ADA MY PACAR LIVE",🐇[LIVE 34m | 【応援大大感謝💛】アップカミング🔥ひーちゃん🐣‪🪽‪ | 👁 341]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_5f21ca3274cf20f40706dba64e53b91d75a06edc63f8266c_578040_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/6afae4140f51ad5183db738462054d1638928c2d6cc97d872590d42c1943a3e3_square_s.jpeg?v=1797266102" group-title="ADA MY PACAR LIVE",🐇[LIVE 35m | しゃっきり、みほ🐈🌼🎂 | 👁 320]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_575971dd068f34d39b9ac38354d2d6898d94c24b075cfe90_503956_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 36m | あん | 👁 19]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_33b40874700250656c842996c12554ef517802ecd3b827fa_520847_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b0846dce27dfa57a1a4223d2ed4ce1b09d765ee8430fb7da4e0e55672a8f5aa1_square_s.png?v=1797221741" group-title="ADA MY PACAR LIVE",🐇[LIVE 47m | 未知との | 👁 64]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_8aaaea2ebd555c71b22bbb8e089689b4ad1b33c269c72d4f_581794_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/7d703c778ca11466d4f034348202e082a3cbb3999b04a365cda2c7aa2f740389_square_s.png?v=1797197688" group-title="ADA MY PACAR LIVE",🐇[LIVE 47m | ⛩️ムウ♈️♉️♊️♋️♌️♍️♎️♏️♐️♑️♒️♓️🌻 | 👁 55]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_56756505ff232a0a438a0ca4d9f089f26ce7830b703c0e83_220922_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/68fc76184c5087e2b3502ee7c1f900027c7e4e0db6d09508e6bdf538de11e257_square_s.jpeg?v=1721199191" group-title="ADA MY PACAR LIVE",🐇[LIVE 52m | 中井 りか | 👁 1500]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_3cf3248d01e311af61a958f64d486414d782f9f7a4c8a477_61720_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/bd758b1d5bf6acc756f03a688a9a885a084132b5856df4e0041bc3550003f444_square_s.png?v=1796990495" group-title="ADA MY PACAR LIVE",🐇[LIVE 54m | 小鳥遊天音(LUNA×SOL)【1/29デビュー@秋葉原】 | 👁 333]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_bf79e74643f79bafa0d8e8caa2588f34daadc893ca8cc4ae_562286_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/53354910c14753df492d9477d602e7557f5a4d672c1af8a641b3f1318cf418cf_square_s.jpeg?v=1796679631" group-title="ADA MY PACAR LIVE",🐇[LIVE 55m | 🎧🍊natsukiの弾き語り | 👁 1265]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_59489d42d3fca0f2aa8c5b6613d6918e668a5899f5b78454_581715_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/9f59eafd38ec5069506a003b270dc1eeb56f7576071060b360f62771f8337ca7_square_s.jpeg?v=1792155218" group-title="ADA MY PACAR LIVE",🐇[LIVE 58m | 有賀さや花の毎週歌謡日♪  | 👁 280]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7c084c5a03bb83b49dd86da42acb4b64ef2bb98faf16cf55_261885_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2e53df28aa6a121d7ded016936c032493893521be060a9acca5dcc7a73c22cb8_square_s.png?v=1797378851" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | るのせ 🌙 | 👁 646]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_73a49440062a83149e504987962ebf0b0ca48fccc305ce0d_581674_main_ll.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | みこ/終幕劇場 | 👁 605]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d2a839ddff31924f081a56b103b9d83b2443a66242cb1fe5_515838_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/7fe3a04c311ccb8cdcbea749702f9bed056db3005627e59cc038cfbba6c3d130_square_s.jpeg?v=1797323288" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 今週も新アバ配布中🙌🏻💕いちごやパンダるーむ🍓🐼 | 👁 470]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c7f794d360828c497f9456d8c6c2b54a74a526783e23d6f5_332136_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/1cdcf2c158e583a9d069cb7ee9695c81f7163a95ee40e17897c6e8bb151aa90a_square_s.png?v=1797324756" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | なかじまルーム🎤　イベント参加！ | 👁 76]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_ca521e31f9f2be6b81656f2291c60d1da556897c93d49924_404600_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/cd06f6f126bff396706397e3e26497525efb8d84380d136bc2a3be191120d00d_square_s.png?v=1797287472" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 【誕生日ガチイベ！】十六夜のおまけの人生 | 👁 528]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_cf7e0abd93626da537749c7df5e51bc95595b9c5c0b70c92_312763_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/af572476361991de6e48664065db0c0142c4da9024839840f2a46f05e5015cd1_square_s.png?v=1797242849" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | アップカミング正念場👑✨‼️なほなん癒しのお部屋🧸🌷🌺 | 👁 648]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c66caabe612474d65648bcda64396b27d7df128e66c0eb6a_474739_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/011f7c7c3fad4ac35f445bf9ac93b2ad2a7ac51df5426cd7c1a2b22265208432_square_s.jpeg?v=1788592847" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 愛知ペコ　〜stay gold〜(仮)💚👓 | 👁 152]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b2ae35a1f70a7396d02b76294123fe3873f9ef25c53a7e78_380979_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2dd4b203c46dc27132e12a6345f12224499e8979a6ff9535077f9a516e572ce6_square_s.png?v=1797027185" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 🎧きまぐれなっちっち💛 | 👁 1237]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0ffbd3b650ca2d65d6f029c0f3e4a5512ffcdca11da9be0e_576420_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/835e130fcc740580fbad67cf2dff5c585c7094634e7998256164ab511bff50ee_square_s.jpeg?v=1796386837" group-title="ADA MY PACAR LIVE",🐇[LIVE 2m | 有栖雪桜(ありすゆら)@Charlotte(しゃるろって) | 👁 14]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_3e7a8a0d6e5fb5ad1ccce0a0eab5ec343e62566e81882b49_536780_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/1a6499e3d457db931635da69eacd8f973fdaeb1ca8ef11766fd73350f9651979_square_s.png?v=1797195889" group-title="ADA MY PACAR LIVE",🐇[LIVE 2m | 『今夜からガチイベ💪た〜さんの昭和歌謡🎹🎸🎤400日へ』 | 👁 4]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_a28a2a6b21e2c661dc5444b062dd6feb6ceafc4114b0e62b_501811_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/3b548421954259594f91a43867eabf0594ac1c50f3e67e67533671934ad75085_square_s.jpeg?v=1797157716" group-title="ADA MY PACAR LIVE",🐇[LIVE 3m | マナミーク・ベルベット🥀🖤【iPoCu】 | 👁 12]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/3b548421954259594f91a43867eabf0594ac1c50f3e67e67533671934ad75085_square_s.jpeg?v=1797157716" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | マナミーク・ベルベット🥀🖤【iPoCu】 | 👁 420]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_07f0982de27c05f8b001040ca7c870dff9c31ceb2ae999e1_582566_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/8e3a193b6a1f0702dda8f36d929b6bf443913b3ef2daae989369ec99ce350d0a_square_s.jpeg?v=1785942476" group-title="ADA MY PACAR LIVE",🐇[LIVE 3m | じっくりことこと | 👁 4]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_17d32df058d88e31911c639d56c4e4b2cb277ae894f3b69e_572612_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f3c4e100338191a49647f57dc8288c3f49812417bf7d65306b227111a419f204_square_s.jpeg?v=1750002215" group-title="ADA MY PACAR LIVE",🐇[LIVE 5m | 「たけ」の方の小部屋 | 👁 3]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e37724f8a6de2b4a87f595c8c8b5b5896cc102927cd2fcaa_280900_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/39d434309308633cf294e2bea772ebb21604816e13a026b74ff95751b05b0630_square_s.jpeg?v=1792091504" group-title="ADA MY PACAR LIVE",🐇[LIVE 6m | ノンレム睡眠『レン』の配信Room🎷🌌💐 | 👁 28]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/39d434309308633cf294e2bea772ebb21604816e13a026b74ff95751b05b0630_square_s.jpeg?v=1792091504" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | ノンレム睡眠『レン』の配信Room🎷🌌💐 | 👁 231]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b660b003d329f98d7c30875c1834f351ae406e3e52e5d401_576548_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2986b3a20d2191191ad1354206c10aa4e0405811b66fe83172cb8b0266d8aa99_square_s.png?v=1796785619" group-title="ADA MY PACAR LIVE",🐇[LIVE 8m | 🍓🐈‍⬛声優に憧れる苺ジャム🫧🍓🐈‍⬛ | 👁 47]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_5e698a7db0dea0725affbdfbba0f4636eb5f41672780fa34_493116_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/05d1854a5b9756571088556830ce5c6b4ee1a69847ec936e9db609b6ffa884c0_square_s.jpeg?v=1788178815" group-title="ADA MY PACAR LIVE",🐇[LIVE 9m | はまーちゃんルーム | 👁 5]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/05d1854a5b9756571088556830ce5c6b4ee1a69847ec936e9db609b6ffa884c0_square_s.jpeg?v=1788178815" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | はまーちゃんルーム | 👁 67]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e13ce99a29a99e5a68c2dfda4d981abaab3ee1056bc61d33_556200_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5cb0c213a481116c6ac96267672e15d6402959c5a0a7f3da0eae442c356dd257_square_s.jpeg?v=1797307623" group-title="ADA MY PACAR LIVE",🐇[LIVE 12m | 【乾杯ｷﾞﾌﾄ🍻】春茶🌱趣味を語る〜む | 👁 116]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_aa98b373b03c3485b5516fe418de98e4a2ac741010970b59_557715_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/be3cb3503a5685d3859f1651bebab25a54e9359018ffaac51311afd205fbc6c3_square_s.jpeg?v=1796798630" group-title="ADA MY PACAR LIVE",🐇[LIVE 13m | 珠理のはなうた🌸 | 👁 38]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_3b32fa09f16a41f05dc02be5c679cda3aed06a8cb74a24a3_582428_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/be856226e7cb6ac55bbac0ce7b59c56aae6859e338a8c8d0da6a6ce09b20f017_square_s.png?v=1797378373" group-title="ADA MY PACAR LIVE",🐇[LIVE 13m | [小松崎郁]ぶりっ子かおるちゃんによるワンマンショールーム | 👁 24]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6654f8f9858dda0c767867701f07101dbee7f85bfa2819d4_73742_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 14m | 佐伯茉菜美のまいまなみんルーム👘 | 👁 179]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0e46a87ee9425a375c2951f46810f8cff0c70d62b97dde33_538393_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/e0bee4724a65e50f9f1054f5e47e03cbf4b7ec215322955537f8914718dea7f1_square_s.jpeg?v=1770737595" group-title="ADA MY PACAR LIVE",🐇[LIVE 15m | テンテン/空士ヒマリ | 👁 360]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_17f453c335823c1aa0cbdde62276ce2f04ab12c8037313cb_286214_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ae2f0adec4cc7025f1f9e6b8b2984e93d8008b57c913ec1e74cb05676eb355cb_square_s.png?v=1795836631" group-title="ADA MY PACAR LIVE",🐇[LIVE 15m | 🐽ぽ🍱☃️*⌇🧸𖤐⡱🤧ˎˊ˗ | 👁 170]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_adb72af5f3d22298cdc6136f42032e0d115fd84b99571445_583041_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 16m | La  Belle  Equipe | 👁 6]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_3a6b576be589bce46e05d5ff52099abb8a24108231c48623_142668_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/07333ff9cd45814c34ae514d268a02a43eee56c3966374ed5cc854b62f167af2_square_s.jpeg?v=1797361695" group-title="ADA MY PACAR LIVE",🐇[LIVE 18m | Award超絶ガチ🔥2位内歌唱CD制作❤️‍🔥彩月🎙💕🌕 | 👁 176]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ae2f0adec4cc7025f1f9e6b8b2984e93d8008b57c913ec1e74cb05676eb355cb_square_s.png?v=1795836631" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 🐽ぽ🍱☃️*⌇🧸𖤐⡱🤧ˎˊ˗ | 👁 717]🐇
+https://shard902-cdn.showroom-txlive.com/live/20007330_sr_479ec7841aec265740f2c86e36c03c86a0d497b221fb5bcb_583041_main_ll.m3u8
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/07333ff9cd45814c34ae514d268a02a43eee56c3966374ed5cc854b62f167af2_square_s.jpeg?v=1797361695" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | Award超絶ガチ🔥2位内歌唱CD制作❤️‍🔥彩月🎙💕🌕 | 👁 535]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0c9e9c6809ebdb3b25c3981c762edbb66008ff7b46e38dd9_522328_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/812712e664e944184ddcd0f11c8f96f963e0345e3f82202f1ebab7ce18614409_square_s.png?v=1797290359" group-title="ADA MY PACAR LIVE",🐇[LIVE 19m | 仲俣 美希（Rain Tree） | 👁 1293]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_ac67eaa200eb3f7ed8d7ddeed3c9df92cf6cbda9192d2d5f_513602_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5736a12248cbb86de77ace08c59d81d4ca4bcb482822ec4946952b064592a50a_square_s.jpeg?v=1695181122" group-title="ADA MY PACAR LIVE",🐇[LIVE 20m | たけのこ | 👁 7]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_4d62201af482da65dd496ed155a41f1662ec272a54994158_490235_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/3d8cc30cb8e6ff403c22a62abc08fc3a373a147bd55d7f20e7694bb4ac408fa2_square_s.png?v=1797241751" group-title="ADA MY PACAR LIVE",🐇[LIVE 22m | 芸人まあちゃんの部屋吉本2年目 | 👁 41]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/3d8cc30cb8e6ff403c22a62abc08fc3a373a147bd55d7f20e7694bb4ac408fa2_square_s.png?v=1797241751" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 芸人まあちゃんの部屋吉本2年目 | 👁 122]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7ec06fa522277b9e1628bdc9abf77af889fad95967502814_547983_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/d0c1a86451619cc24575e9e6ef4f6c39497576239a5a3f8c0a556b5548625a8c_square_s.png?v=1796081426" group-title="ADA MY PACAR LIVE",🐇[LIVE 23m | エンジニアの魂がいる部屋 | 👁 39]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b0eba48bb8d75c1d7f20cbc8853c75824f73c5a823739028_539717_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f5b9d9536a87f82e9900884a6001fbd780566c05859a64e1f3dca3241a9d1f53_square_s.png?v=1790850122" group-title="ADA MY PACAR LIVE",🐇[LIVE 24m | 黄昏の森 | 👁 49]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f5b9d9536a87f82e9900884a6001fbd780566c05859a64e1f3dca3241a9d1f53_square_s.png?v=1790850122" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 黄昏の森 | 👁 96]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c862fdf02eb585c092519a7900021f24f82b046318d7df23_579904_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/893081e7eb5d7d87ca2962c1055f9a6b8808842728329bb45111608e91b95111_square_s.png?v=1796979765" group-title="ADA MY PACAR LIVE",🐇[LIVE 25m | （アプカミ決勝戦）しー子の秘密基地 | 👁 33]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c67850acc32928dc794804dfff188c9790489801ee30a558_189861_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/063d75c858c1f9242c18fe034c57f3ecfc960a931d0cd76c7e00fcaa77e5a115_square_s.png?v=1797253324" group-title="ADA MY PACAR LIVE",🐇[LIVE 25m | ちひろ【CanCamモデルオーディション参加中】 | 👁 492]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/063d75c858c1f9242c18fe034c57f3ecfc960a931d0cd76c7e00fcaa77e5a115_square_s.png?v=1797253324" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | ちひろ【CanCamモデルオーディション参加中】 | 👁 1686]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_8a9caf131a76f5f11e848d260c6d158bf290359c83e13ce1_582415_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 25m | ぴえん૮ o̴̶̷᷄ ·̫ o̴̶̷̥᷅ აぴえん🦋 | 👁 197]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2293f2916c70f6e4a23e9a531bb1b84d1966f68ff7e38ec2_562548_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 26m | 藤嶋 奏羽🎶🪽【1/29デビューアイドル🌱】 | 👁 113]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_026fb2561b672b7c370b0193c6dcb8e907832a6df3d160b8_582016_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/0402da00a362d8a037c939d3f466cdebe885104a1daf66185de23528f8d38237_square_s.jpeg?v=1796802951" group-title="ADA MY PACAR LIVE",🐇[LIVE 26m | おでの日常 | 👁 76]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d4422a4b828fd82a9df0d208ce88e7451d853f65871b58a7_582523_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b0cbaf38a3bb4337f53198f206bb03f441ada5af6576c9822a7f47bda4ad27d4_square_s.jpeg?v=1789382949" group-title="ADA MY PACAR LIVE",🐇[LIVE 27m | 🌼療養中🌼LIVEスナック TAKAKO(たかぴー)🎙💕 | 👁 80]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_dcab16ad458d36bac42b49befb5cf7194cbf5d17d3adb731_493458_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/2e1282c9660f72db63f1d4eb16519dce83d1b8b6b123b2d5b07df5ef26d988e9_square_s.jpeg?v=1795386751" group-title="ADA MY PACAR LIVE",🐇[LIVE 28m | やほー  | 👁 207]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_572a79e6de2459ed25ff18bc25c885508aa44ef3cb1f1233_511574_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/68d4c9542750f95353bd7f65f7437bf3c2d4566e9e8191092a570248d96f58b0_square_s.png?v=1796772640" group-title="ADA MY PACAR LIVE",🐇[LIVE 28m | 🖊️​​今野南翔の仮面ライダーを語るイラスト作業部屋🖊️ | 👁 315]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_cb1374df46cd3b6805e1ffcdec59582dc28145598d84f230_582253_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/8bdea5b4bff41354258ca2ac6df336a492df8d09b4ee83e48072f7d0450cf51c_square_s.jpeg?v=1797165147" group-title="ADA MY PACAR LIVE",🐇[LIVE 28m | 12/27❄️🎤🩵瀬川羽衣 新人声優ﾌｫﾛﾜｰ840🤧 | 👁 429]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e611c0e8b1b3acba2dcc3b44ba47c2b6ee224e21213a5e8f_509696_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/e4149d5ba05b55a74934e71305e804680a12ee6e62d06d47503f2be958563cde_square_s.png?v=1796650886" group-title="ADA MY PACAR LIVE",🐇[LIVE 29m | Civa「日本武道館への道」 | 👁 249]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/e4149d5ba05b55a74934e71305e804680a12ee6e62d06d47503f2be958563cde_square_s.png?v=1796650886" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | Civa「日本武道館への道」 | 👁 565]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_36378d17c25266a6130f0245f1bb966218d054f94012364a_251442_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ad5e412203477f174910de31350040d2edec1770446cb30a916ec4daf1b81fb8_square_s.png?v=1795942948" group-title="ADA MY PACAR LIVE",🐇[LIVE 29m | 🍭💋まいにちひめあやや。🎙🎵 | 👁 335]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d3e2ddba43695b1ec9c0bd06dd9508bd6b5d098139ba399a_363810_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/1f471210257b1dc987e593a0d8ba79fe17e1a20423e77135317c071e4c993e0f_square_s.png?v=1796468021" group-title="ADA MY PACAR LIVE",🐇[LIVE 29m | いくらとみんなの居場所 | 👁 82]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6d04ebc53729c62cf2eb5739abe222c262e794a3b25e3853_508118_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/0aac87bff9d8da8a64e539025aa1f744744da7f73c2c557ecbe37186a9b096af_square_s.jpeg?v=1797306321" group-title="ADA MY PACAR LIVE",🐇[LIVE 29m | 【🐻イベ参加中】ゆるり、のんびりと。⚽🐴🀄☕🎧 | 👁 280]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_78ac8b4c266dd4a8d3cf8d30fb1bbc3e34f3adf6ea7d479c_546227_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b1e98736c6d580d0ebb162919237d10f430eb20e47951f6d53b4036177ca47a4_square_s.jpeg?v=1796946478" group-title="ADA MY PACAR LIVE",🐇[LIVE 30m | 瀬戸さな🌸🏹 | 👁 434]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_1d323ba822573eea02e2ac6f1dfebf12cb63b04880dc82e3_574419_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b5fee33d099655ade1181822ee582280768768b0259d5b35da0cff66c066daa4_square_s.png?v=1797118857" group-title="ADA MY PACAR LIVE",🐇[LIVE 30m | K (仮)【朝活やってます❣️】 | 👁 218]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6305ec07c3d0d2519f77ba7a118fca2ce71c3aaa13d3e932_381889_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/8c552be30d8e16e972fe28a1e981edbaf3749be2baf84e5bde8d3d254cc421df_square_s.jpeg?v=1796473279" group-title="ADA MY PACAR LIVE",🐇[LIVE 30m | りゅうじ人事部会議室🧑‍💻　株式会社 竜司くん　 | 👁 271]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2bac63786ec55936dd49c30c699b8ccb9f320b0382a483c0_582598_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/fb061c93d6b4b6cc99465ad60fff240c8d823fdf181eb73ef90d8178620dbfe2_square_s.jpeg?v=1796864108" group-title="ADA MY PACAR LIVE",🐇[LIVE 34m | 紗倉和音（さくらかずね） | 👁 254]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/fb061c93d6b4b6cc99465ad60fff240c8d823fdf181eb73ef90d8178620dbfe2_square_s.jpeg?v=1796864108" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 紗倉和音（さくらかずね） | 👁 635]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7a4fc2f9a3cdaf3de40c081afa14a1db98a569b846e97a77_579597_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/010a48cb4bc4aecfc4ceee28002548dbff854e12ef3cd7ac75092584a2b84ed9_square_s.jpeg?v=1793353060" group-title="ADA MY PACAR LIVE",🐇[LIVE 40m | パワースポット🌸へいちゃん | 👁 119]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_aac3375ee8e5e2c4035cc8208500b85c406d05256748ec79_44092_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f8cfa7a41a4793f89c8212f700f3bd33c9b18be56e446c3de0b5485f5245446a_square_s.png?v=1797168416" group-title="ADA MY PACAR LIVE",🐇[LIVE 42m | そよ風の通り道🍃　12/17誕生日の民 | 👁 833]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_68f182485aa08728af1184e83c419ae91f031289fd5bff2d_583079_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/0561cfa2f077a26e8ecb20ee12f2965889078ccd16408ed4c10a5736eb053809_square_s.png?v=1797093804" group-title="ADA MY PACAR LIVE",🐇[LIVE 42m | 🐳ぷかぷかごんちゃんりさいたる🫧 【👑アプカミ決勝🧸💎】 | 👁 613]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_074528ae406618b7a7ad38ca7f915302978d648aabf3c5be_563289_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5641cb20e192f2b2fac56046897c2695a1cbad952e1f58d45a3f76097e64cd12_square_s.jpeg?v=1783012593" group-title="ADA MY PACAR LIVE",🐇[LIVE 44m | 🐕minaのお部屋❁︎ | 👁 241]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_ad4731ea1a1eaa4cef566974852eb6af8ddb00d2d1539244_481229_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b077eaecc5a4c6792816196ab42d8bdac1dee3816f7b60e7ae51a0e134da41fb_square_s.png?v=1786780182" group-title="ADA MY PACAR LIVE",🐇[LIVE 45m | 雪梛うたかの夢旅配信🎤🕊️ | 👁 129]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_81e1c04cba9933733f3ba2e175ddfa424685c8695bb05534_542537_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5175fce14141249551835dceded9db4cf21c87f9c997577b0820505c3278bea6_square_s.png?v=1796563131" group-title="ADA MY PACAR LIVE",🐇[LIVE 53m | 【PinKids】最年少🍑６歳💓カナのはじめて🌈🐰💓【新アバ | 👁 497]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_167fdbdc4f4b3b1dc490570941e8c629d76fcfbdfd251545_439736_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/64a29338125facd63b3432a6d6ef560fb36eb1a4012d300a38efc62151f5b98b_square_s.png?v=1797216266" group-title="ADA MY PACAR LIVE",🐇[LIVE 53m | 🔥超絶ガチ🔥【笑えば福きたる🧡】もぷの秘密基地🐰🧋 | 👁 860]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_a90e5bf0f00b7158c615d36e2d0b060446a11b7209ba8985_472309_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5c7847c064e1501a75965bfcf3cb5e5b562eed094013cbcb074f1b9e84c4c71f_square_s.png?v=1797028073" group-title="ADA MY PACAR LIVE",🐇[LIVE 56m | おじさん | 👁 435]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5c7847c064e1501a75965bfcf3cb5e5b562eed094013cbcb074f1b9e84c4c71f_square_s.png?v=1797028073" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | おじさん | 👁 875]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_a07542d51a2939ac9d3145d6374ef6a87287eef03dc67130_584352_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/c3f59792021d67b0d12a13c4697f96dd595c31b880eee18113fe789e08fe5f60_square_s.jpeg?v=1796947775" group-title="ADA MY PACAR LIVE",🐇[LIVE 57m | おにいのカラオケルーム🎤アバ権感謝✨ | 👁 397]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_22fcba795eca71d2311d4f7d98b4f85f8f597a4d8e536142_531632_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/e16e20fb7750fb2ad40a6f37a4ea62f4fdbbed85104cbfbfe90eee3e12f260fc_square_s.jpeg?v=1784855071" group-title="ADA MY PACAR LIVE",🐇[LIVE 58m | 【こっそりｹﾞﾘﾗ配信】🦴まろちぃのごじゃっ部屋♨️ | 👁 89]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_587be1d5da58371cc43ea85c4b77a66312205c66ae6cf3ca_348187_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/cf883f38dbcb07eb45561370723424922cad81efc8db3bfc62f89497a14f37a7_square_s.jpeg?v=1795525391" group-title="ADA MY PACAR LIVE",🐇[LIVE 58m | わぎ。‬のゲームが如く🎮🌱‬‪ | 👁 158]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/cf883f38dbcb07eb45561370723424922cad81efc8db3bfc62f89497a14f37a7_square_s.jpeg?v=1795525391" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | わぎ。‬のゲームが如く🎮🌱‬‪ | 👁 392]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_dd6b77e7f0e0a26af021ef8c30639ad1ce4df76da05a100d_331049_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/4411de5218b8d185a3dd41c154a8aa281b350c376c70b46ceb16be2a71a9a3ae_square_s.png?v=1797319376" group-title="ADA MY PACAR LIVE",🐇[LIVE 58m | 【次枠8:00〜】超絶ガチ❗️絶対🥇Destiny🌻🫧 | 👁 705]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e375e8868937ed1d8d84346514588c6a99fd9c7369807490_571749_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/c488e1ca1bdbb8390bced013df854a2071eb618699f33c4eeb574911965bba61_square_s.jpeg?v=1797291632" group-title="ADA MY PACAR LIVE",🐇[LIVE 58m | さく🌸 | 👁 3349]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_729ac826e2d0dea7d03236f2fb9a8ad8517c6dc0b7d43380_581346_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | 🕊️寛ぎ🎡コンドル𓂃 | 👁 25]🐇
+#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | 🕊️寛ぎ🎡コンドル𓂃 | 👁 72]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2daf611a0372a418be99ab4093130df38d51e0bdba27b9de_566086_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b3377da7eda3ff470d43f33e632a8166ce44a59b19b02725ac35f237744d5fc6_square_s.jpeg?v=1797295833" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | 怪談おじ出演したい！栄田悠真（さかえだゆうま）🐬⚾️🩵 | 👁 369]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_b0fbe534a8f044d4286b6432be350de2f8a169a3c445f69e_581740_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/33974ceea0905c9001994b6d2a2e9d1354e5ea4201a7ffb6d05831b4037b73ab_square_s.jpeg?v=1795524812" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | トーキーの大人のミュージックラボ | 👁 443]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e0c4a0be9cde41c9aeeb9f94476238dea3b106c58ebb91bb_439755_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | ガチイベ☀️ようこそHARUKAの秘密基地へ！ | 👁 1892]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7d977680202a8986ecfe49fbd980a8711c8b869916c0010e_572453_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/680b0e2cdb1f14b3a6501a17277ddc41eec487305b9e9825af5d7a0de14b8d51_square_s.jpeg?v=1797373460" group-title="ADA MY PACAR LIVE",🐇[LIVE 59m | ❤️‍🔥ガチイベ👻🕯のえるーむ🎀🫧 | 👁 1267]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_8d1a57320003003a2fac98c4b79bfd994269ecdf929968b0_572710_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ed58a8e658ca94c96fb2d20b3a95b4ad0a01579cf82c52a12640aa3e7318c592_square_s.jpeg?v=1797343621" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 魅惑のひかりroom🦋💫 まき | 👁 1365]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e424f5ae623738222c8371eb3e113ea8e97582c797f9d484_523926_main_ll.m3u8
-#EXTINF:-1 tvg-logo="" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | ガチイベ中せいん⭐🎶　アイドル目指してます！ | 👁 255]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e2c1d39910004041f409cd1af6f75fc6cc740ae59e11aab9_581254_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f68ebcdc0df08df5af147d1cb63920fb224b1c0f119af268a393f28ec9e3e92e_square_s.png?v=1796952316" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 🧩パズルイベ🧩山本 杏莉🐷💉01/09TGC静岡 | 👁 455]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_dc975a507da77f91df8d198e5ccf4d6d1c92c6b4b80cf019_572290_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/14b8f608ada7b7bc5751ffb89c9ddad47cbd8dd0da69fc9a9b9ddfefab9d318a_square_s.jpeg?v=1797348073" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | Hira room🍎 | 👁 117]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2f49b701fc1bd4af414a10edaae4dc38938d10d789812bd1_316286_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/a9d8c37ab027777860a7142a5b7f98fd571fa55c40effbf5e0c062cbea6fd129_square_s.png?v=1796943243" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | ❤️‍🔥アワード超超全力ガチ❤️‍🔥伝輝うなき⚡️🫧 | 👁 970]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/a9d8c37ab027777860a7142a5b7f98fd571fa55c40effbf5e0c062cbea6fd129_square_s.png?v=1796943243" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | ❤️‍🔥アワード超超全力ガチ❤️‍🔥伝輝うなき⚡️🫧 | 👁 1512]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_d8eb606cdd45515603c73ca0504e71f7ad224822e7edc802_429729_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/b0846dce27dfa57a1a4223d2ed4ce1b09d765ee8430fb7da4e0e55672a8f5aa1_square_s.png?v=1797221741" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 未知との | 👁 101]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_0754a079c8371c115dcb97bca7ee938c097851e0f8bdeab4_581794_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/a8d046a0183a13af7fa7e12f9e32f46d74005dc7fc6174cdcdd28aa9c30bceeb_square_s.jpeg?v=1726330220" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 🔰 | 👁 195]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_672da25cf0727a7723005df6acc2b6fdbb386d89afc2cd70_529605_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ffd81413c75c5a08cc681ab898ee5fdf48dd761905685b99165b5218f41b1a18_square_s.jpeg?v=1758724504" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | アサヒ🍺スーパードライ | 👁 55]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_24184cf4930d20a5ff654038c5ad7a6b034f5d7ae97590bb_556482_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/6a58b7a4f55f16f913999c1b5335ce6e987780101d937bf1ed7c14e45e1fe28f_square_s.png?v=1797173282" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | りくぅのお部屋‎🐶🌸🐶🌸🐶🌸 | 👁 256]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_dac21629f8bba87346c477fb7ab75758ac118dcac83cee99_350128_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5dba689854dae5382000afe5d4cd50382953186762114752eef3d40550f447b4_square_s.jpeg?v=1797373887" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 《忘年会イベ》🍊あまいさんち🏠わんだふるDAYS🍀︎ | 👁 569]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/5dba689854dae5382000afe5d4cd50382953186762114752eef3d40550f447b4_square_s.jpeg?v=1797373887" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | 《忘年会イベ》🍊あまいさんち🏠わんだふるDAYS🍀︎ | 👁 992]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_e11d945eb8843d0e84576798391d4117a5a7c13393868b47_303895_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/0ab624c4276e36654b6d31bc7a67460f65b9efdee32fb2ebb8f94988bee82e4b_square_s.png?v=1797249480" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | iitoガチイベ中❤️‍🔥三芳叶香（みよしきょうか）☕️🍰 | 👁 818]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_96afcb5199c631f220a5e03813bb1b42b089800f872d456d_579598_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/96619970534a38a0e5869a09ea2b6bdd065d047266d7ea47c0b30e3e7c0dde36_square_s.png?v=1797339375" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | めぃみ🧡withキャラメル&バロン　 | 👁 277]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_6d6ea1e8dbf728576986765a08597cdb838278bb1927c16b_406918_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/d381b3627a3339ea75a38999dffc15486be34bc83939587a2e6c1fecd14a600e_square_s.png?v=1797374227" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | (決勝応援🙏)♪あまねのおうた＆ざつだんるーむ | 👁 303]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_40e9de6f46e89560d6cdf856eeccb7449521a282ffca636a_415096_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/382a8c9310ea832b9d9f3462aef37753e47c37c2d8cf622fae3936961c8d9f34_square_s.png?v=1797316705" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | アスキルーム | 👁 648]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_05a7872674b8166d2fe44272f12911aac60c3f14ebe0e65a_401038_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/95195fc86b9b3aaa88205b33577c0e3f6c8ffbbdd7a7db51f899a8109df7607c_square_s.jpeg?v=1797373132" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 🟪スナックたえこ🎤歌＆ウクレレ  | 👁 1279]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_592aba735430e9a4baaf2eaf65105d7e844f7e4ca0d6fa8d_322075_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/74885b28e3796f25d52e1e87f15a66ae11358bbeee834479f2080d39ce1967c1_square_s.jpeg?v=1797227042" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 12/14からガチイベ🔥車椅子(布ちゃん)と話そう！ | 👁 405]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2016b744857328e977a9318cb7bee42126940cd34d909f1e_564376_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/948029aaf0c790eddf6130f1a8b13146169062ff7ccb193a847bf42e921609db_square_s.jpeg?v=1797080761" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 12/14~bis超絶ガチ🔥山下愛加のまちゃルーム🐈‍⬛🎀 | 👁 4175]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_c5f6008ec1be672e87212c9fef62bf40135004889f05210e_565007_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ebfd8f02e28fadda3c346bc3ddd1b7342150b41ea61215b7ff3390f8e9ec8df0_square_s.png?v=1796555184" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 奏姫~🎷ソウキ👸~のカラオケBOX | 👁 72]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_2e8f230d7e8643eb549d65708ca5dac666caa4d57755a8b5_553459_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/c47ff42eee3ad371847df068bd4f03b8e19f0cf34964946ad4f07e37cec5421c_square_s.jpeg?v=1791773997" group-title="ADA MY PACAR LIVE",🐇[LIVE 1h | 池田夏海【IWI!】 | 👁 2915]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/c47ff42eee3ad371847df068bd4f03b8e19f0cf34964946ad4f07e37cec5421c_square_s.jpeg?v=1791773997" group-title="ADA MY PACAR LIVE",🐇[LIVE 3h | 池田夏海【IWI!】 | 👁 4155]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7acfec75d5856ce09b3fbcea37c05b87eda2129eddfdcc7f_487002_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/f0ff3b7fe223c512e1b6ad1e585b56fe9bc2cb842e04bca2b1b325c224cdbaac_square_s.png?v=1797338455" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | みれい日和☕️🍃iito 12/14~ｶﾞﾁｲﾍﾞ❤️‍🔥 | 👁 225]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_25226d82864994506a53f98a43bedd5bb499f60247998bb9_572522_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/516baa5246613c31e12b2bd53f0a710eabb5e0014d330ace48d2005f7fa00fab_square_s.png?v=1796633937" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | さくら🌸🐻学習室 | 👁 770]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_9f38e7afbdc146fb4c82252f0e1c109de4bf2316dc015d63_531388_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/594ccf4190791fdd915902d8476d6490929e122dc86f4a249a6485fb78ff85a9_square_s.png?v=1797320240" group-title="ADA MY PACAR LIVE",🐇[LIVE 2h | きたさん//バラエティルーム | 👁 1548]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_18be2295030bee0786e9cd0294689bceac00b69071ae108e_460252_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/25066fbfd5c37199d1e0e9f213143b33f75ef555a0f8697391657a619f2364fc_square_s.jpeg?v=1797121133" group-title="ADA MY PACAR LIVE",🐇[LIVE 4h | 🦠さゆりの部屋🦠数秘22の波乱万丈人生🌈と歌🎤 | 👁 2744]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_7ea8831cec320cbcf795e63662d93b42a1903aaf3395e005_521662_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/da5bf1a73dee17c9ced73effcc234f4642ae84e82c2db8662ef12f5b4ed5b123_square_s.png?v=1796312837" group-title="ADA MY PACAR LIVE",🐇[LIVE 4h | ごん&おかか【AI】 | 👁 4860]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/da5bf1a73dee17c9ced73effcc234f4642ae84e82c2db8662ef12f5b4ed5b123_square_s.png?v=1796312837" group-title="ADA MY PACAR LIVE",🐇[LIVE 5h | ごん&おかか【AI】 | 👁 5623]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_484b1b14cfe8ba92ea1dbff0f033181b48d81cc41949e2e2_583117_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ed5972159497fe261f421b55a5dc5cb7c64a1585d24572657dbe1c52f5989d0e_square_s.png?v=1797314584" group-title="ADA MY PACAR LIVE",🐇[LIVE 5h | 🎀Lv10募集中🔰初見様歓迎💗みゅうにゃ♥えみり | 👁 4849]🐇
+#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/ed5972159497fe261f421b55a5dc5cb7c64a1585d24572657dbe1c52f5989d0e_square_s.png?v=1797314584" group-title="ADA MY PACAR LIVE",🐇[LIVE 6h | 🎀Lv10募集中🔰初見様歓迎💗みゅうにゃ♥えみり | 👁 5432]🐇
 https://shard902-cdn.showroom-txlive.com/live/20007330_sr_ffab6ade6cf5dbe093e97e92ed855dd51b1b41b53ef78525_354607_main_ll.m3u8
-#EXTINF:-1 tvg-logo="https://static.showroom-live.com/image/room/cover/9695feaab5601af700f16a077ea8bca52efae4187cb42452fdc5012445c22366_square_s.jpeg?v=1797250663" group-title="ADA MY PACAR LIVE",🐇[LIVE 6h | 忘年会🎉昭和おもちゃランド🎠マサキマン | 👁 1292]🐇
-https://shard902-cdn.showroom-txlive.com/live/20007330_sr_465cbf8e7e40d57cfc28a9b9ff315fb2ef80a4008c011bbf_387666_main_ll.m3u8
