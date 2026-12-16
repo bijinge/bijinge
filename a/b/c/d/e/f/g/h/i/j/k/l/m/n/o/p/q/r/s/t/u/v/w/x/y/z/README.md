@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui pada:** 16-12-2026 07:25 WIB
+**Diperbarui pada:** 16-12-2026 07:35 WIB
 
 ### 📁 LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok (tim tidak ditemukan)
@@ -7,7 +7,9 @@
 -  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ⚠️MNC TV⚠️ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok (tim tidak ditemukan)
-- ⚠️ **[BASI]** ∆CARTAGENA VS SEVILLA [SPANYOL: COPA DEL REY] [04:04 WIB] [480P]∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆[LIVE] IOWA WOLVES VS SIOUX FALLS SKYFORCE * LIGA G NBA (07:30 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆[LIVE] BIRMINGHAM SQUADRON VS OKLAHOMA CITY BLUE * LIGA G NBA (07:30 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS [KOLOMBIA: COPA KOLOMBIA] [07:29 WIB] [480P]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL BOTAFOGO VS AMIL [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
@@ -22,7 +24,7 @@
 - ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆BASKETBALL - FLORIDA ATLANTIC WOMEN VS CENTRAL FLORIDA WOMEN VS FLORIDA ATLANTIC WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BASKETBALL - CINCINNATI WOMEN VS XAVIER WOMEN VS CINCINNATI WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆HOCKEY - DARTMOUTH BIG GREEN VS HOLY CROSS CRUSADERS VS DARTMOUTH BIG GREEN [06:30 16/12/26]∆ otomatis masuk jadwal
@@ -33,6 +35,10 @@
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆PITTSBURGH PENGUINS VS TAMPA BAY LIGHTNING - 01/12/2026 07:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆NEW JERSEY DEVILS VS NEW YORK RANGERS - 01/12/2026 07:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆COLUMBUS BLUE JACKETS VS CAROLINA HURRICANES - 01/12/2026 07:00∆ otomatis masuk jadwal
@@ -49,7 +55,7 @@
 - ⚠️ **[EVENT]** ∆UTAH MAMMOTH VS NEW YORK ISLANDERS - 01/12/2026 09:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆DALLAS STARS VS WASHINGTON CAPITALS - 01/12/2026 09:30∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆PORTLAND TRAIL BLAZERS VS DENVER NUGGETS --- CH 2 - 01/12/2026 11:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TULSA VS KENNESAW STATE - 02/12/2026 05:30∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆TULSA VS KENNESAW STATE - 02/12/2026 05:30∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆AL-AHLI VS AL ITTIFAQ - 15/12/2026 16:00∆ otomatis masuk jadwal
@@ -97,58 +103,57 @@
 - ⚠️ **[BASI]** ∆DASH | LIVE | SIENA VS MONMOUTH [HD] | 16-12-2026 05:00 WIB∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆DASH | LIVE | STONY BROOK VS OHIO STATE [HD] | 16-12-2026 06:00 WIB∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆DASH | LIVE | BOSTON BRUINS VS FLORIDA PANTHERS [HD] | 16-12-2026 07:00 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DASH | UPCOMING | DETROIT RED WINGS VS LOS ANGELES KINGS [HD] | 16-12-2026 07:30 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆UCONN HUSKIES VS DELAWARE STATE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DUKE BLUE DEVILS VS CAMPBELL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NORTH CAROLINA VS NORTH CAROLINA STATE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANALISIS SEPAK BOLA DAN PREDIKSI TARUHAN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INDONESIA WOMEN'S LEAGUE 1 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:24 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DASH | UPCOMING | DETROIT RED WINGS VS LOS ANGELES KINGS | 16-12-2026 07:30 WIB∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NORTH CAROLINA VS NORTH CAROLINA STATE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DUKE BLUE DEVILS VS CAMPBELL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆UCONN HUSKIES VS DELAWARE STATE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INDONESIA WOMEN'S LEAGUE 1 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[16-12-2026] (15:30 WIB) PERSIJA VS MADURA UNITED FC - BRI SUPER LEAGUE∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[PAST] HSG BLOMBERG-LIPPE VS. BVB 09 DORTMUND [00:45 WIB 17-12-2026]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆[PAST] HSG EIDER HARDE VS. VFL OLDENBURG II [02:15 WIB 19-12-2026]∆ otomatis masuk jadwal
@@ -179,7 +184,7 @@
 - ⚠️ **[EVENT]** ∆NHK NEWSLINE [03:00 - 03:10]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆BIZ STREAM [03:10 - 03:40]∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆EP 6 [03:30 - 04:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[EVENT]** ∆EP 6 [03:30 - 04:00]∆ otomatis masuk jadwal
 - ⚠️ **[BASI]** ∆ROCKIE AND HER FRIENDS [03:40 - 03:50]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆TAKE TECH [03:50 - 04:00]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆UNDERCOVER ASIA S13: BIG CATS [04:00 - 05:00]∆ diblokir (KADALUARSA)
@@ -192,9 +197,9 @@
 - ⚠️ **[BASI]** ∆SINGAPORE TONIGHT [05:00 - 05:30]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆NHK NEWSLINE [05:00 - 05:10]∆ diblokir (KADALUARSA)
 - ⚠️ **[BASI]** ∆SAMURAI WISDOM [05:10 - 05:40]∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [05:30 - 06:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ otomatis masuk jadwal
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆EP 1 [05:30 - 06:00]∆ diblokir (KADALUARSA)
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ diblokir (KADALUARSA)
 - ⚠️ **[EVENT]** ∆TIME-LAPSE JOURNEY [05:40 - 06:00]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆ otomatis masuk jadwal
 - ⚠️ **[EVENT]** ∆ASIA NOW [06:00 - 06:30]∆ otomatis masuk jadwal
@@ -561,6 +566,34 @@
 -  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ∆TVRI SPORT∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆MA SHU SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 5 SESSION 2 [VIP TES]∆ tidak cocok (tim tidak ditemukan)
 -  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok (tim tidak ditemukan)
