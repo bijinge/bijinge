@@ -1,607 +1,618 @@
 # LAPORAN
-**Diperbarui pada:** 16-12-2026 07:35 WIB
+**Diperbarui:** 16-12-2026 08:11 WIB
 
-### 📁 LIVE1.M3U
--  **[KS]** ⚠️SCTV⚠️ tidak cocok (tim tidak ditemukan)
--  **[KS]** ⚠️RCTI⚠️ tidak cocok (tim tidak ditemukan)
--  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok (tim tidak ditemukan)
--  **[KS]** ⚠️MNC TV⚠️ tidak cocok (tim tidak ditemukan)
--  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok (tim tidak ditemukan)
-- ⚠️ **[EVENT]** ∆[LIVE] IOWA WOLVES VS SIOUX FALLS SKYFORCE * LIGA G NBA (07:30 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[LIVE] BIRMINGHAM SQUADRON VS OKLAHOMA CITY BLUE * LIGA G NBA (07:30 WIB * 16/12/2026) - BG∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS [KOLOMBIA: COPA KOLOMBIA] [07:29 WIB] [480P]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL BOTAFOGO VS AMIL [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL BOTAFOGO VS AMIL [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL OHIO STATE VS STONY BROOK [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL OHIO STATE VS STONY BROOK [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [SVR2] [16 DEC 2026 06:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆BASKETBALL - FLORIDA ATLANTIC WOMEN VS CENTRAL FLORIDA WOMEN VS FLORIDA ATLANTIC WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - CINCINNATI WOMEN VS XAVIER WOMEN VS CINCINNATI WOMEN [06:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HOCKEY - DARTMOUTH BIG GREEN VS HOLY CROSS CRUSADERS VS DARTMOUTH BIG GREEN [06:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASEBALL - EISA VS LEGUIOS: PLAYOFFS VS EISA [07:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PITTSBURGH PENGUINS VS TAMPA BAY LIGHTNING - 01/12/2026 07:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NEW JERSEY DEVILS VS NEW YORK RANGERS - 01/12/2026 07:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆COLUMBUS BLUE JACKETS VS CAROLINA HURRICANES - 01/12/2026 07:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BUFFALO SABRES VS CALGARY FLAMES - 01/12/2026 07:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOSTON BRUINS VS FLORIDA PANTHERS - 01/12/2026 07:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS - 01/12/2026 07:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DETROIT RED WINGS VS LOS ANGELES KINGS - 01/12/2026 07:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 1 - 01/12/2026 08:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 2 - 01/12/2026 08:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ST LOUIS BLUES VS WINNIPEG JETS - 01/12/2026 08:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NASHVILLE PREDATORS VS SEATTLE KRAKEN - 01/12/2026 08:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MINNESOTA WILD VS TORONTO MAPLE LEAFS - 01/12/2026 08:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NORTH TEXAS VS BUFFALO - 01/12/2026 09:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆UTAH MAMMOTH VS NEW YORK ISLANDERS - 01/12/2026 09:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DALLAS STARS VS WASHINGTON CAPITALS - 01/12/2026 09:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PORTLAND TRAIL BLAZERS VS DENVER NUGGETS --- CH 2 - 01/12/2026 11:00∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆TULSA VS KENNESAW STATE - 02/12/2026 05:30∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AL-AHLI VS AL ITTIFAQ - 15/12/2026 16:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ZAMORA VS REAL BETIS - 15/12/2026 17:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆COLCHESTER UNITED VS PORT VALE - 15/12/2026 18:45∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DONCASTER ROVERS VS OXFORD - 15/12/2026 18:45∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLORIDA PANTHERS VS BOSTON BRUINS - 15/12/2026 23:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CALGARY FLAMES VS BUFFALO SABRES - 15/12/2026 23:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NEW YORK RANGERS VS NEW JERSEY DEVILS - 15/12/2026 23:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TAMPA BAY LIGHTNING VS PITTSBURGH PENGUINS - 15/12/2026 23:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CAROLINA HURRICANES VS COLUMBUS BLUE JACKETS - 15/12/2026 23:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LOS ANGELES KINGS VS DETROIT RED WINGS - 15/12/2026 23:30∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WINNIPEG JETS VS ST. LOUIS BLUES - 16/12/2026 00:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WWE NXT - 16/12/2026 00:00∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 1 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 2 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 3 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 4 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 5 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 6 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 7 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 8 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 9 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 10 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 11 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 12 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 13 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 14 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 15 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 16 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 17 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 18 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆F1 CHANNEL 10 [16/12 07:14 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DASH | LIVE | SNOOKER HOME NATIONS SERIES SCOTTISH OPEN [HD] | 16-12-2026 02:00 WIB∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆DASH | LIVE | SIENA VS MONMOUTH [HD] | 16-12-2026 05:00 WIB∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆DASH | LIVE | STONY BROOK VS OHIO STATE [HD] | 16-12-2026 06:00 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DASH | LIVE | BOSTON BRUINS VS FLORIDA PANTHERS [HD] | 16-12-2026 07:00 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DASH | UPCOMING | DETROIT RED WINGS VS LOS ANGELES KINGS | 16-12-2026 07:30 WIB∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NORTH CAROLINA VS NORTH CAROLINA STATE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DUKE BLUE DEVILS VS CAMPBELL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆UCONN HUSKIES VS DELAWARE STATE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INDONESIA WOMEN'S LEAGUE 1 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [07:34 16-12-2026 WIB]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[16-12-2026] (15:30 WIB) PERSIJA VS MADURA UNITED FC - BRI SUPER LEAGUE∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[PAST] HSG BLOMBERG-LIPPE VS. BVB 09 DORTMUND [00:45 WIB 17-12-2026]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆[PAST] HSG EIDER HARDE VS. VFL OLDENBURG II [02:15 WIB 19-12-2026]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 3 [00:00 - 01:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [00:00 - 00:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: MEX VS CMR [00:00 - 02:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOSAI: SCIENCE THAT CAN SAVE... [00:10 - 00:25]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [00:25 - 00:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KABUKI KOOL [00:30 - 01:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [01:00 - 01:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [01:00 - 01:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [01:10 - 02:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 28 [01:30 - 02:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 2 [02:00 - 03:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [02:00 - 02:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: HOB VS COL [02:00 - 04:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BROADCASTERS' EYE [02:10 - 03:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA TONIGHT [03:00 - 03:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [03:00 - 03:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BIZ STREAM [03:10 - 03:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 6 [03:30 - 04:00]∆ otomatis masuk jadwal
-- ⚠️ **[BASI]** ∆ROCKIE AND HER FRIENDS [03:40 - 03:50]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆TAKE TECH [03:50 - 04:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆UNDERCOVER ASIA S13: BIG CATS [04:00 - 05:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆NHK NEWSLINE [04:00 - 04:10]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆LANGKAH NYATA [04:00 - 04:30]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆CYCLE AROUND TAIWAN [04:10 - 05:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆SERAMBI ISLAMI [04:30 - 06:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆SINGAPORE TONIGHT [05:00 - 05:30]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆NHK NEWSLINE [05:00 - 05:10]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆SAMURAI WISDOM [05:10 - 05:40]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆EP 1 [05:30 - 06:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆ diblokir (KADALUARSA)
-- ⚠️ **[EVENT]** ∆TIME-LAPSE JOURNEY [05:40 - 06:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [06:00 - 06:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [06:00 - 06:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SECRET CHEF SEASON 2 [06:00 - 06:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OFFICE HOUR [06:00 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BATTLEPLAY HONOR OF KINGS [06:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BERITA PAGI [06:00 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BOSAI: SCIENCE THAT CAN SAVE... [06:10 - 06:25]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [06:25 - 06:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 28 [06:30 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KABUKI KOOL [06:30 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TASTE GOOD [06:30 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [07:00 - 07:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [07:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PUEDESS PUOLL! [07:00 - 07:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [07:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JENDELA NEGERI [07:00 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 6 [07:30 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PECAH RASA [07:30 - 08:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [08:00 - 08:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [08:00 - 08:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MEAT AND GREAT [08:00 - 09:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [08:00 - 09:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MAIN RASA [08:00 - 08:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LANGKAH NYATA [08:00 - 08:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [08:10 - 08:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 28 [08:30 - 09:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ESPORTS PLAY & PRO [08:30 - 09:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MISA MINGGU [08:30 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [08:55 - 09:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [09:00 - 09:02]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [09:00 - 09:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GANDHENG REMBANG [09:00 - 09:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆100% WARGA KONOHA [09:00 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GAMING ROOM [09:00 - 09:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [09:02 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆J-MELO [09:10 - 09:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ICIP SKUY [09:30 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GAME MAKER [09:30 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LITTLE CHARO [09:40 - 09:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [09:50 - 09:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [09:55 - 10:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [10:00 - 10:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [10:00 - 10:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LIVE COOKING (RECORDED) [10:00 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [10:00 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INFO TERKINI [10:00 - 10:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JURNAL WORLD CUP U-17 [10:03 - 10:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [10:10 - 10:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [10:30 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DI BALIK KARYA GATRA KENCANA [10:30 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [10:40 - 10:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [10:50 - 11:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [11:00 - 11:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [11:00 - 11:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OFFICE HOUR - ALL PERFORMANCE [11:00 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [11:00 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INFO TERKINI [11:00 - 11:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ANAK INDONESIA [11:03 - 11:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [11:30 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LANGKAH NYATA [11:30 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [12:00 - 12:02]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [12:00 - 12:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HUNGRY MAN KITCHEN [12:00 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MORA SHOW BY RUANG CINEMA [12:00 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CANTIK-CANTIK GAMERS [12:00 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BERITA SIANG [12:00 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 50 [12:02 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [12:10 - 12:25]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CORE KYOTO [12:25 - 12:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [12:30 - 12:45]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [12:45 - 13:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [13:00 - 13:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [13:00 - 13:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PITMASTER X [13:00 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PODCAST CURIGA [13:00 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DPM : DEWAN PERWAKILAN MOBILE LEGENDS [13:00 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: CRO VS URU [13:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [13:10 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 6 [13:30 - 14:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [14:00 - 14:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [14:00 - 14:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆POPCORN TIME [14:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JUSTINS COLLECTION [14:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [14:10 - 14:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 28 [14:30 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [14:55 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [15:00 - 15:02]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [15:00 - 15:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PROCESSED FOODS AROUND THE WORLD [15:00 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [15:00 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TENZ VALORANT [15:00 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INFO TERKINI [15:00 - 15:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [15:02 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KABAYAN MILENIAL [15:03 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [16:00 - 16:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [16:00 - 16:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MILLION REZEPIE [16:00 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆OFFICE HOUR [16:00 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [16:00 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INFO TERKINI [16:00 - 16:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SPOT CHECK [16:03 - 16:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [11:10 - 12:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [16:10 - 16:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [16:30 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CINTA SELALU PULANG [16:30 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [16:40 - 16:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [16:50 - 17:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA NOW [17:00 - 17:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [17:00 - 17:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NYASAR (NYICIP ASIK ALA RAKYAT) [17:00 - 17:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [17:00 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MAIN RASA [17:00 - 17:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INFO TERKINI [17:00 - 17:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆INSPIRASI INDONESIA: JATIM [17:03 - 17:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆J-MELO [17:10 - 17:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 28 [17:30 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SECRET CHEF SEASON 2 [17:30 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GAME MAKER [17:30 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆BERITA PETANG [17:30 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LITTLE CHARO [17:40 - 17:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [17:50 - 17:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [17:55 - 18:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [18:00 - 18:02]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [18:00 - 18:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PECAH RASA [18:00 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [18:00 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆GAMING ROOM [18:00 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [18:02 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [18:10 - 18:25]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CORE KYOTO [18:25 - 18:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [18:30 - 18:45]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ESCAPE [18:30 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PRE MATCH [18:30 - 19:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [18:45 - 19:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ASIA TONIGHT [19:00 - 19:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [19:00 - 19:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆FOOD STREET FESTIVAL [14:00 - 15:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆KOSAN MBG [19:00 - 19:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HILANG JEJAK [19:00 - 19:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [19:00 - 20:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [19:10 - 20:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 2 [19:30 - 20:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SPECIALTY COFFEE [19:30 - 20:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆POINT OF VIEW [19:30 - 20:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: 3RD PLACE [19:30 - 21:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [20:00 - 20:02]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [20:00 - 20:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PEOPLE VS FOOD [20:00 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PETAKA [20:00 - 20:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PLAYHUB BY QUEENUTS [20:00 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [20:02 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [15:10 - 16:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [20:10 - 20:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [20:30 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [20:55 - 21:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [21:00 - 21:30]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [21:00 - 21:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆5 AM 5 DAYS [21:00 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CONVIDENS [21:00 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [21:10 - 21:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 29 [21:30 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆POST MATCH [21:30 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [21:40 - 21:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [21:50 - 22:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [22:00 - 22:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [22:00 - 22:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HISTORICAL COOKING TECHNIC [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆POPCORN TIME [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TENZ VALORANT [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PRE MATCH [22:00 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [22:03 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆J-MELO [22:10 - 22:40]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆LITTLE CHARO [22:40 - 22:50]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [22:50 - 22:55]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [22:55 - 23:00]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆HEADLINE NEWS [23:00 - 23:03]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆NHK NEWSLINE [23:00 - 23:10]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆MOGU-MOGU FOOD [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:00 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [23:03 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆EP 1 [23:59 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:59 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:10 - 23:59]∆ otomatis masuk jadwal
-- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:59 - 23:59]∆ otomatis masuk jadwal
--  **[KS]** ∆SCTV FHD 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV FHD 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV V+∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV HD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (V+B)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (R+B)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI FHD 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI FHD 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR V+∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (1)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR FHD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR HD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNCTV - FHD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV (R+B)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TVRI SPORT [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆WELLBEING TV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORT FISHING TV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEINSPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEINSPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆T SPORTS 7∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FIGHT SPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TNT SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆F1 TV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TNT SPORT 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆GLOBAL TV (RCTI+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC ENTERTAINMENT∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (R+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV (R+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNCTV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TVRI SPORT∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MOTOGP∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPOTV (VISION+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MOTOGP CHANNEL∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TENNIS 2 FHD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆NBA TV∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FOX SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FOX SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FOX SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆FOX SPORTS PREMIUM∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TSN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TSN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TSN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TSN SPORTS 4∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TNT SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TNT SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TNT SPORTS 4∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TSN SPORTS 5∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆EUROSPORT 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆EUROSPORT 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TRACE SPORT STARS (AUSTRALIA) (1080P)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆NFL CHANNEL∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆WEDOSPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ONE SPORTS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MNCTV (R+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV (VS)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV (V1)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV (V2)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆SCTV (OXY)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (VS)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI (R+)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆RCTI WORLD∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆TVRI SPORT∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆MA SHU SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 5 SESSION 2 [VIP TES]∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok (tim tidak ditemukan)
--  **[KS]** ∆ANTARA PANIK... ATAU INFLUENCER SEJATI∆ tidak cocok (tim tidak ditemukan)
+### LIVE1.M3U
+-  **[KS]** ⚠️SCTV⚠️ tidak cocok
+-  **[KS]** ⚠️RCTI⚠️ tidak cocok
+-  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok
+-  **[KS]** ⚠️MNC TV⚠️ tidak cocok
+-  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok
+- ⚠️ **[EVENT]** ∆[LIVE] CLEVELAND CAVALIERS VS SAN ANTONIO SPURS * NBA (08:00 WIB * 16/12/2026) - BG∆
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS [KOLOMBIA: COPA KOLOMBIA] [07:29 WIB] [480P]∆
+- ⚠️ **[BASI]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL FLAMENGO VS CORINTHIANS [SVR2] [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL BOTAFOGO VS AMIL [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL BOTAFOGO VS AMIL [SVR2] [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL OHIO STATE VS STONY BROOK [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL OHIO STATE VS STONY BROOK [SVR2] [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKETBALL FERRO CARRIL OESTE VS OBERA TC  [SVR2] [16 DEC 2026 06:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL UCONN HUSKIES VS DELAWARE STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL DUKE BLUE DEVILS VS CAMPBELL [SVR2] [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL NORTH CAROLINA VS NORTH CAROLINA STATE [SVR2] [16 DEC 2026 07:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [16 DEC 2026 07:30] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [SVR2] [16 DEC 2026 07:30] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL PENAROL URUGUAY VS URUNDAY UNIVERSITARIO [16 DEC 2026 07:30] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL PENAROL URUGUAY VS URUNDAY UNIVERSITARIO [SVR2] [16 DEC 2026 07:30] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [16 DEC 2026 08:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [SVR2] [16 DEC 2026 08:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [16 DEC 2026 08:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [SVR2] [16 DEC 2026 08:00] [VIP TES]∆
+- ⚠️ **[BASI]** ∆NFL - TULSA VS KENNESAW STATE VS TULSA [05:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - FLORIDA ATLANTIC WOMEN VS CENTRAL FLORIDA WOMEN VS FLORIDA ATLANTIC WOMEN [06:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆HOCKEY - DARTMOUTH BIG GREEN VS HOLY CROSS CRUSADERS VS DARTMOUTH BIG GREEN [06:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASEBALL - EISA VS LEGUIOS: PLAYOFFS VS EISA [07:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - DUKE VS CAMPBELL [07:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆FOOTBALL - COL CUP: AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [07:30 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [08:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆VOLLEYBALL - PUTRI: BINA VOLI JEMBER VS JVC JAKARTA MONAS VS PUTRI: BINA VOLI JEMBER [08:00 16/12/26]∆
+- ⚠️ **[EVENT]** ∆HOCKEY - DES MOINES BUCCANEERS VS CEDAR RAPIDS ROUGHRIDERS VS DES MOINES BUCCANEERS [08:05 16/12/26]∆
+- ⚠️ **[EVENT]** ∆PITTSBURGH PENGUINS VS TAMPA BAY LIGHTNING - 01/12/2026 07:00∆
+- ⚠️ **[EVENT]** ∆NEW JERSEY DEVILS VS NEW YORK RANGERS - 01/12/2026 07:00∆
+- ⚠️ **[EVENT]** ∆COLUMBUS BLUE JACKETS VS CAROLINA HURRICANES - 01/12/2026 07:00∆
+- ⚠️ **[EVENT]** ∆BUFFALO SABRES VS CALGARY FLAMES - 01/12/2026 07:00∆
+- ⚠️ **[EVENT]** ∆BOSTON BRUINS VS FLORIDA PANTHERS - 01/12/2026 07:00∆
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS ONCE CALDAS - 01/12/2026 07:30∆
+- ⚠️ **[EVENT]** ∆DETROIT RED WINGS VS LOS ANGELES KINGS - 01/12/2026 07:30∆
+- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 1 - 01/12/2026 08:00∆
+- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS --- CH 2 - 01/12/2026 08:00∆
+- ⚠️ **[EVENT]** ∆ST LOUIS BLUES VS WINNIPEG JETS - 01/12/2026 08:00∆
+- ⚠️ **[EVENT]** ∆NASHVILLE PREDATORS VS SEATTLE KRAKEN - 01/12/2026 08:00∆
+- ⚠️ **[EVENT]** ∆MINNESOTA WILD VS TORONTO MAPLE LEAFS - 01/12/2026 08:00∆
+- ⚠️ **[EVENT]** ∆NORTH TEXAS VS BUFFALO - 01/12/2026 09:00∆
+- ⚠️ **[EVENT]** ∆UTAH MAMMOTH VS NEW YORK ISLANDERS - 01/12/2026 09:00∆
+- ⚠️ **[EVENT]** ∆DALLAS STARS VS WASHINGTON CAPITALS - 01/12/2026 09:30∆
+- ⚠️ **[EVENT]** ∆PORTLAND TRAIL BLAZERS VS DENVER NUGGETS --- CH 2 - 01/12/2026 11:00∆
+- ⚠️ **[BASI]** ∆TULSA VS KENNESAW STATE - 02/12/2026 05:30∆
+- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆
+- ⚠️ **[EVENT]** ∆FORMULA 1 - ABU DHABI GRAND PRIX - 06/12/2026 12:00∆
+- ⚠️ **[EVENT]** ∆AL-AHLI VS AL ITTIFAQ - 15/12/2026 16:00∆
+- ⚠️ **[EVENT]** ∆ZAMORA VS REAL BETIS - 15/12/2026 17:00∆
+- ⚠️ **[EVENT]** ∆COLCHESTER UNITED VS PORT VALE - 15/12/2026 18:45∆
+- ⚠️ **[EVENT]** ∆DONCASTER ROVERS VS OXFORD - 15/12/2026 18:45∆
+- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆BARCELONA VS REAL ZARAGOZA - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆MANCHESTER CITY VS BRADFORD - 15/12/2026 19:00∆
+- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆
+- ⚠️ **[EVENT]** ∆KENNESAW STATE VS TULSA - 15/12/2026 21:30∆
+- ⚠️ **[EVENT]** ∆FLORIDA PANTHERS VS BOSTON BRUINS - 15/12/2026 23:00∆
+- ⚠️ **[EVENT]** ∆CALGARY FLAMES VS BUFFALO SABRES - 15/12/2026 23:00∆
+- ⚠️ **[EVENT]** ∆NEW YORK RANGERS VS NEW JERSEY DEVILS - 15/12/2026 23:00∆
+- ⚠️ **[EVENT]** ∆TAMPA BAY LIGHTNING VS PITTSBURGH PENGUINS - 15/12/2026 23:00∆
+- ⚠️ **[EVENT]** ∆CAROLINA HURRICANES VS COLUMBUS BLUE JACKETS - 15/12/2026 23:00∆
+- ⚠️ **[EVENT]** ∆LOS ANGELES KINGS VS DETROIT RED WINGS - 15/12/2026 23:30∆
+- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆
+- ⚠️ **[EVENT]** ∆SAN ANTONIO SPURS VS CLEVELAND CAVALIERS - 16/12/2026 00:00∆
+- ⚠️ **[EVENT]** ∆WINNIPEG JETS VS ST. LOUIS BLUES - 16/12/2026 00:00∆
+- ⚠️ **[EVENT]** ∆WWE NXT - 16/12/2026 00:00∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 1 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 2 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 3 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 4 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 5 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 6 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 7 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 8 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆WORLDSBK CHANNEL 9 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 10 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 11 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 12 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 13 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 14 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 15 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 16 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 17 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆MOTOGP CHANNEL 18 [16/12 07:14 WIB]∆
+- ⚠️ **[EVENT]** ∆F1 CHANNEL 10 [16/12 07:14 WIB]∆
+- ⚠️ **[BASI]** ∆DASH | LIVE | SIENA VS MONMOUTH [HD] | 16-12-2026 05:00 WIB∆
+- ⚠️ **[BASI]** ∆DASH | LIVE | STONY BROOK VS OHIO STATE [HD] | 16-12-2026 06:00 WIB∆
+- ⚠️ **[EVENT]** ∆DASH | LIVE | BOSTON BRUINS VS FLORIDA PANTHERS [HD] | 16-12-2026 07:00 WIB∆
+- ⚠️ **[EVENT]** ∆DASH | LIVE | DETROIT RED WINGS VS LOS ANGELES KINGS [HD] | 16-12-2026 07:30 WIB∆
+- ⚠️ **[EVENT]** ∆DASH | LIVE | MINNESOTA WILD VS TORONTO MAPLE LEAFS [HD] | 16-12-2026 08:00 WIB∆
+- ⚠️ **[EVENT]** ∆OHIO STATE VS STONY BROOK [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆TUTORIAL SPOTBET [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆NORTH CAROLINA VS NORTH CAROLINA STATE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆UCONN HUSKIES VS DELAWARE STATE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆AMERICA DE CALI VS DEPORTIVA ONCE CALDAS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆PROMOSI SPOTBET [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆DUKE BLUE DEVILS VS CAMPBELL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆CLEVELAND CAVALIERS VS SAN ANTONIO SPURS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FLAMENGO VS CORINTHIANS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆BOTAFOGO VS PAULISTANO AMIL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆SUWON KT SONICBOOM VS ULSAN MOBIS PHOEBUS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆BOLOGNA VS PALERMO [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆HAPOEL BEER SHEVA VS BNEI SAKHNIN [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆TAJIKISTAN U19 VS VIETNAM U19 [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆SYDNEY KINGS VS NEW ZEALAND BREAKERS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆ANTEQUERA CF VS VILLARREAL CF [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆ARSENAL VS LOSC LILLE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆INTER MILAN VS CLUB BRUGGE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆RYTAS VILNIUS VS SHANGHAI JIUSHI SHARKS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆ANALISIS SEPAK BOLA DAN PREDIKSI TARUHAN [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS ASTON VILLA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆BODRUM FK VS MUGLASPOR [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆OLYMPIACOS PIRAEUS VS ATROMITOS ATHENS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FK KOSICE VS SLOVAN BRATISLAVA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆CA SAN MIGUEL VS COLON DE SANTA FE [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆ANTALYASPOR VS PENDIKSPOR [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆PATRONATO PARANA VS GIMNASIA JUJUY [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆SAN MARTIN SAN JUAN VS GIMNASIA Y TIRO [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆NUEVA CHICAGO VS ATLETICO ATLANTA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆DEFENSORES DE BELGRANO VS ALMIRANTE BROWN [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆OGC NICE VS LORIENT [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆ALMAGRO VS COLEGIALES [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆PERSITA VS PERSIJA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆INDONESIA VS THAILAND [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆RAYONG FC VS SUKHOTHAI FC [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FC CARTAGENA VS SEVILLA FC [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆JUVENTUS VS SASSUOLO [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FC BEKASI CITY VS SEMEN PADANG [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆DEREN FC VS KHAAN KHUNS-ERCHIM FC [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆GALATASARAY VS FC BARCELONA [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆MELBOURNE VICTORY VS FC SEOUL [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FC DINAMO 1948 VS FC UNIVERSITATEA CLUJ [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FC CINCINNATI VS SEATTLE SOUNDERS [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆BORUSSIA DORTMUND VS FC BAYERN MUNICH [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆FC ZURICH VS FC BASEL 1893 [TES VIP] [08:10 16-12-2026 WIB]∆
+- ⚠️ **[EVENT]** ∆[16-12-2026] (15:30 WIB) PERSIJA VS MADURA UNITED FC - BRI SUPER LEAGUE∆
+- ⚠️ **[EVENT]** ∆[PAST] HSG BLOMBERG-LIPPE VS. BVB 09 DORTMUND [00:45 WIB 17-12-2026]∆
+- ⚠️ **[EVENT]** ∆[PAST] HSG EIDER HARDE VS. VFL OLDENBURG II [02:15 WIB 19-12-2026]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆
+- ⚠️ **[EVENT]** ∆EP 3 [00:00 - 01:00]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [00:00 - 00:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [00:00 - 01:00]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: MEX VS CMR [00:00 - 02:00]∆
+- ⚠️ **[EVENT]** ∆BOSAI: SCIENCE THAT CAN SAVE... [00:10 - 00:25]∆
+- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [00:25 - 00:30]∆
+- ⚠️ **[EVENT]** ∆KABUKI KOOL [00:30 - 01:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆
+- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [01:00 - 01:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [01:00 - 01:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:00 - 01:30]∆
+- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [01:10 - 02:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆
+- ⚠️ **[EVENT]** ∆EP 28 [01:30 - 02:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [01:30 - 02:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆
+- ⚠️ **[EVENT]** ∆EP 2 [02:00 - 03:00]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [02:00 - 02:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [02:00 - 03:00]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: HOB VS COL [02:00 - 04:00]∆
+- ⚠️ **[EVENT]** ∆BROADCASTERS' EYE [02:10 - 03:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆
+- ⚠️ **[EVENT]** ∆ASIA TONIGHT [03:00 - 03:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [03:00 - 03:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [03:00 - 04:30]∆
+- ⚠️ **[EVENT]** ∆BIZ STREAM [03:10 - 03:40]∆
+- ⚠️ **[EVENT]** ∆EP 6 [03:30 - 04:00]∆
+- ⚠️ **[EVENT]** ∆ROCKIE AND HER FRIENDS [03:40 - 03:50]∆
+- ⚠️ **[EVENT]** ∆TAKE TECH [03:50 - 04:00]∆
+- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [04:00 - 05:00]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [04:00 - 04:10]∆
+- ⚠️ **[EVENT]** ∆LANGKAH NYATA [04:00 - 04:30]∆
+- ⚠️ **[EVENT]** ∆CYCLE AROUND TAIWAN [04:10 - 05:00]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [04:30 - 05:30]∆
+- ⚠️ **[BASI]** ∆SERAMBI ISLAMI [04:30 - 06:00]∆
+- ⚠️ **[BASI]** ∆SINGAPORE TONIGHT [05:00 - 05:30]∆
+- ⚠️ **[BASI]** ∆NHK NEWSLINE [05:00 - 05:10]∆
+- ⚠️ **[BASI]** ∆SAMURAI WISDOM [05:10 - 05:40]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆
+- ⚠️ **[BASI]** ∆EP 1 [05:30 - 06:00]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [05:30 - 06:00]∆
+- ⚠️ **[BASI]** ∆TIME-LAPSE JOURNEY [05:40 - 06:00]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆
+- ⚠️ **[BASI]** ∆ASIA NOW [06:00 - 06:30]∆
+- ⚠️ **[BASI]** ∆NHK NEWSLINE [06:00 - 06:10]∆
+- ⚠️ **[BASI]** ∆SECRET CHEF SEASON 2 [06:00 - 06:30]∆
+- ⚠️ **[BASI]** ∆THE SCHEDULE IS NOT AVAILABLE [06:00 - 06:30]∆
+- ⚠️ **[BASI]** ∆OFFICE HOUR [06:00 - 07:00]∆
+- ⚠️ **[BASI]** ∆BATTLEPLAY HONOR OF KINGS [06:00 - 08:00]∆
+- ⚠️ **[BASI]** ∆BERITA PAGI [06:00 - 07:00]∆
+- ⚠️ **[BASI]** ∆BOSAI: SCIENCE THAT CAN SAVE... [06:10 - 06:25]∆
+- ⚠️ **[EVENT]** ∆DESIGN MUSEUM JAPAN [06:25 - 06:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆
+- ⚠️ **[EVENT]** ∆EP 28 [06:30 - 07:00]∆
+- ⚠️ **[EVENT]** ∆KABUKI KOOL [06:30 - 07:00]∆
+- ⚠️ **[EVENT]** ∆TASTE GOOD [06:30 - 07:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [06:30 - 07:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [07:00 - 07:30]∆
+- ⚠️ **[EVENT]** ∆DOCUMENTARY 360 [07:00 - 08:00]∆
+- ⚠️ **[EVENT]** ∆PUEDESS PUOLL! [07:00 - 07:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [07:00 - 08:00]∆
+- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [07:00 - 08:00]∆
+- ⚠️ **[EVENT]** ∆JENDELA NEGERI [07:00 - 08:00]∆
+- ⚠️ **[EVENT]** ∆EP 6 [07:30 - 08:00]∆
+- ⚠️ **[EVENT]** ∆PECAH RASA [07:30 - 08:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [08:00 - 08:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [08:00 - 08:10]∆
+- ⚠️ **[EVENT]** ∆MEAT AND GREAT [08:00 - 09:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [08:00 - 09:30]∆
+- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [08:00 - 09:00]∆
+- ⚠️ **[EVENT]** ∆MAIN RASA [08:00 - 08:30]∆
+- ⚠️ **[EVENT]** ∆LANGKAH NYATA [08:00 - 08:30]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [08:10 - 08:55]∆
+- ⚠️ **[EVENT]** ∆EP 28 [08:30 - 09:00]∆
+- ⚠️ **[EVENT]** ∆ESPORTS PLAY & PRO [08:30 - 09:00]∆
+- ⚠️ **[EVENT]** ∆MISA MINGGU [08:30 - 10:00]∆
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [08:55 - 09:00]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [09:00 - 09:02]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [09:00 - 09:10]∆
+- ⚠️ **[EVENT]** ∆GANDHENG REMBANG [09:00 - 09:30]∆
+- ⚠️ **[EVENT]** ∆100% WARGA KONOHA [09:00 - 10:00]∆
+- ⚠️ **[EVENT]** ∆GAMING ROOM [09:00 - 09:30]∆
+- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [09:02 - 10:00]∆
+- ⚠️ **[EVENT]** ∆J-MELO [09:10 - 09:40]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆
+- ⚠️ **[EVENT]** ∆ICIP SKUY [09:30 - 10:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [09:30 - 10:00]∆
+- ⚠️ **[EVENT]** ∆GAME MAKER [09:30 - 10:00]∆
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [09:40 - 09:50]∆
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [09:50 - 09:55]∆
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [09:55 - 10:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [10:00 - 10:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [10:00 - 10:10]∆
+- ⚠️ **[EVENT]** ∆LIVE COOKING (RECORDED) [10:00 - 12:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [10:00 - 11:00]∆
+- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [10:00 - 11:00]∆
+- ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆
+- ⚠️ **[EVENT]** ∆INFO TERKINI [10:00 - 10:03]∆
+- ⚠️ **[EVENT]** ∆JURNAL WORLD CUP U-17 [10:03 - 10:30]∆
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [10:10 - 10:40]∆
+- ⚠️ **[EVENT]** ∆EP 1 [10:30 - 11:00]∆
+- ⚠️ **[EVENT]** ∆DI BALIK KARYA GATRA KENCANA [10:30 - 11:00]∆
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [10:40 - 10:50]∆
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [10:50 - 11:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [11:00 - 11:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [11:00 - 11:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:00 - 11:30]∆
+- ⚠️ **[EVENT]** ∆OFFICE HOUR - ALL PERFORMANCE [11:00 - 12:00]∆
+- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [11:00 - 12:00]∆
+- ⚠️ **[EVENT]** ∆INFO TERKINI [11:00 - 11:03]∆
+- ⚠️ **[EVENT]** ∆ANAK INDONESIA [11:03 - 11:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆
+- ⚠️ **[EVENT]** ∆EP 1 [11:30 - 12:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [11:30 - 14:00]∆
+- ⚠️ **[EVENT]** ∆LANGKAH NYATA [11:30 - 12:00]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [12:00 - 12:02]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [12:00 - 12:10]∆
+- ⚠️ **[EVENT]** ∆HUNGRY MAN KITCHEN [12:00 - 13:00]∆
+- ⚠️ **[EVENT]** ∆MORA SHOW BY RUANG CINEMA [12:00 - 13:00]∆
+- ⚠️ **[EVENT]** ∆CANTIK-CANTIK GAMERS [12:00 - 13:00]∆
+- ⚠️ **[EVENT]** ∆BERITA SIANG [12:00 - 13:00]∆
+- ⚠️ **[EVENT]** ∆EP 50 [12:02 - 13:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [12:10 - 12:25]∆
+- ⚠️ **[EVENT]** ∆CORE KYOTO [12:25 - 12:30]∆
+- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [12:30 - 12:45]∆
+- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [12:45 - 13:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [13:00 - 13:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [13:00 - 13:10]∆
+- ⚠️ **[EVENT]** ∆PITMASTER X [13:00 - 14:00]∆
+- ⚠️ **[EVENT]** ∆PODCAST CURIGA [13:00 - 14:00]∆
+- ⚠️ **[EVENT]** ∆DPM : DEWAN PERWAKILAN MOBILE LEGENDS [13:00 - 14:00]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: CRO VS URU [13:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [13:10 - 14:00]∆
+- ⚠️ **[EVENT]** ∆EP 6 [13:30 - 14:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [14:00 - 14:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [14:00 - 14:10]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [14:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆POPCORN TIME [14:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆JUSTINS COLLECTION [14:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [14:10 - 14:55]∆
+- ⚠️ **[EVENT]** ∆EP 28 [14:30 - 15:00]∆
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [14:55 - 15:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [15:00 - 15:02]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [15:00 - 15:10]∆
+- ⚠️ **[EVENT]** ∆PROCESSED FOODS AROUND THE WORLD [15:00 - 16:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [15:00 - 16:00]∆
+- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [15:00 - 16:00]∆
+- ⚠️ **[EVENT]** ∆TENZ VALORANT [15:00 - 16:00]∆
+- ⚠️ **[EVENT]** ∆INFO TERKINI [15:00 - 15:03]∆
+- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [15:02 - 16:00]∆
+- ⚠️ **[EVENT]** ∆KABAYAN MILENIAL [15:03 - 16:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [16:00 - 16:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [16:00 - 16:10]∆
+- ⚠️ **[EVENT]** ∆MILLION REZEPIE [16:00 - 17:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [16:00 - 17:00]∆
+- ⚠️ **[EVENT]** ∆OFFICE HOUR [16:00 - 17:00]∆
+- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [16:00 - 17:00]∆
+- ⚠️ **[EVENT]** ∆INFO TERKINI [16:00 - 16:03]∆
+- ⚠️ **[EVENT]** ∆SPOT CHECK [16:03 - 16:30]∆
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [11:10 - 12:00]∆
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [16:10 - 16:40]∆
+- ⚠️ **[EVENT]** ∆EP 1 [16:30 - 17:00]∆
+- ⚠️ **[EVENT]** ∆CINTA SELALU PULANG [16:30 - 17:00]∆
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [16:40 - 16:50]∆
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [16:50 - 17:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆
+- ⚠️ **[EVENT]** ∆ASIA NOW [17:00 - 17:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [17:00 - 17:10]∆
+- ⚠️ **[EVENT]** ∆NYASAR (NYICIP ASIK ALA RAKYAT) [17:00 - 17:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [17:00 - 18:00]∆
+- ⚠️ **[EVENT]** ∆PELUIT AKHIR PODCAST [17:00 - 18:00]∆
+- ⚠️ **[EVENT]** ∆MAIN RASA [17:00 - 17:30]∆
+- ⚠️ **[EVENT]** ∆INFO TERKINI [17:00 - 17:03]∆
+- ⚠️ **[EVENT]** ∆INSPIRASI INDONESIA: JATIM [17:03 - 17:30]∆
+- ⚠️ **[EVENT]** ∆J-MELO [17:10 - 17:40]∆
+- ⚠️ **[EVENT]** ∆EP 28 [17:30 - 18:00]∆
+- ⚠️ **[EVENT]** ∆SECRET CHEF SEASON 2 [17:30 - 18:00]∆
+- ⚠️ **[EVENT]** ∆GAME MAKER [17:30 - 18:00]∆
+- ⚠️ **[EVENT]** ∆BERITA PETANG [17:30 - 18:30]∆
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [17:40 - 17:50]∆
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [17:50 - 17:55]∆
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [17:55 - 18:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [18:00 - 18:02]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [18:00 - 18:10]∆
+- ⚠️ **[EVENT]** ∆PECAH RASA [18:00 - 18:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:00 - 18:30]∆
+- ⚠️ **[EVENT]** ∆PODCASTIS SEASON 3 [18:00 - 19:00]∆
+- ⚠️ **[EVENT]** ∆GAMING ROOM [18:00 - 18:30]∆
+- ⚠️ **[EVENT]** ∆SINGAPORE HOUR [18:02 - 19:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD JAPAN SPC. PROGRAM [18:10 - 18:25]∆
+- ⚠️ **[EVENT]** ∆CORE KYOTO [18:25 - 18:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆
+- ⚠️ **[EVENT]** ∆EASY JAPANESE FOR WORK [18:30 - 18:45]∆
+- ⚠️ **[EVENT]** ∆ESCAPE [18:30 - 19:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [18:30 - 19:00]∆
+- ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆
+- ⚠️ **[EVENT]** ∆PRE MATCH [18:30 - 19:30]∆
+- ⚠️ **[EVENT]** ∆ZERO WASTE LIFE [18:45 - 19:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆
+- ⚠️ **[EVENT]** ∆ASIA TONIGHT [19:00 - 19:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [19:00 - 19:10]∆
+- ⚠️ **[EVENT]** ∆FOOD STREET FESTIVAL [14:00 - 15:00]∆
+- ⚠️ **[EVENT]** ∆KOSAN MBG [19:00 - 19:30]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [19:00 - 21:00]∆
+- ⚠️ **[EVENT]** ∆HILANG JEJAK [19:00 - 19:30]∆
+- ⚠️ **[EVENT]** ∆WARNET (WARGA NET) [19:00 - 20:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD SELECTION [19:10 - 20:00]∆
+- ⚠️ **[EVENT]** ∆EP 2 [19:30 - 20:00]∆
+- ⚠️ **[EVENT]** ∆SPECIALTY COFFEE [19:30 - 20:00]∆
+- ⚠️ **[EVENT]** ∆POINT OF VIEW [19:30 - 20:00]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: 3RD PLACE [19:30 - 21:30]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [20:00 - 20:02]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [20:00 - 20:10]∆
+- ⚠️ **[EVENT]** ∆PEOPLE VS FOOD [20:00 - 21:00]∆
+- ⚠️ **[EVENT]** ∆PETAKA [20:00 - 20:30]∆
+- ⚠️ **[EVENT]** ∆PLAYHUB BY QUEENUTS [20:00 - 22:00]∆
+- ⚠️ **[EVENT]** ∆EP 1 [20:02 - 21:00]∆
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [15:10 - 16:00]∆
+- ⚠️ **[EVENT]** ∆NHK WORLD TV SPECIAL PROGRAM [20:10 - 20:55]∆
+- ⚠️ **[EVENT]** ∆ALL EVENT LIPUTAN [20:30 - 21:00]∆
+- ⚠️ **[EVENT]** ∆NATIONAL PARKS OF JAPAN [20:55 - 21:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆
+- ⚠️ **[EVENT]** ∆SINGAPORE TONIGHT [21:00 - 21:30]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [21:00 - 21:10]∆
+- ⚠️ **[EVENT]** ∆5 AM 5 DAYS [21:00 - 22:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [21:00 - 22:00]∆
+- ⚠️ **[EVENT]** ∆CONVIDENS [21:00 - 22:00]∆
+- ⚠️ **[EVENT]** ∆CYCLE AROUND JAPAN HIGHLIGHTS [21:10 - 21:40]∆
+- ⚠️ **[EVENT]** ∆EP 29 [21:30 - 22:00]∆
+- ⚠️ **[EVENT]** ∆POST MATCH [21:30 - 22:00]∆
+- ⚠️ **[EVENT]** ∆I LOVE 'MEE' [21:40 - 21:50]∆
+- ⚠️ **[EVENT]** ∆DESIGN AH NEO: ASSEMBLE SPC. [21:50 - 22:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [22:00 - 22:03]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [22:00 - 22:10]∆
+- ⚠️ **[EVENT]** ∆HISTORICAL COOKING TECHNIC [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆POPCORN TIME [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆TENZ VALORANT [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆PRE MATCH [22:00 - 23:00]∆
+- ⚠️ **[EVENT]** ∆UNDERCOVER ASIA S13: BIG CATS [22:03 - 23:00]∆
+- ⚠️ **[EVENT]** ∆J-MELO [22:10 - 22:40]∆
+- ⚠️ **[EVENT]** ∆LITTLE CHARO [22:40 - 22:50]∆
+- ⚠️ **[EVENT]** ∆JAPANOLOGY PLUS [22:50 - 22:55]∆
+- ⚠️ **[EVENT]** ∆A CAT'S EYE VIEW OF JAPAN [22:55 - 23:00]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆HEADLINE NEWS [23:00 - 23:03]∆
+- ⚠️ **[EVENT]** ∆NHK NEWSLINE [23:00 - 23:10]∆
+- ⚠️ **[EVENT]** ∆MOGU-MOGU FOOD [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆ACTOR ON ACTOR [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆TIMTHETATMAN GAMETROUGH [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:00 - 23:59]∆
+- ⚠️ **[EVENT]** ∆EP 1 [23:03 - 23:59]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆
+- ⚠️ **[EVENT]** ∆EP 1 [23:59 - 23:59]∆
+- ⚠️ **[EVENT]** ∆THE SCHEDULE IS NOT AVAILABLE [23:59 - 23:59]∆
+- ⚠️ **[EVENT]** ∆PIALA DUNIA U-17: FINAL [23:59 - 23:59]∆
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:10 - 23:59]∆
+- ⚠️ **[EVENT]** ∆SOMEWHERE STREET [23:59 - 23:59]∆
+-  **[KS]** ∆SCTV FHD 1∆ tidak cocok
+-  **[KS]** ∆SCTV FHD 2∆ tidak cocok
+-  **[KS]** ∆SCTV V+∆ tidak cocok
+-  **[KS]** ∆SCTV HD∆ tidak cocok
+-  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok
+-  **[KS]** ∆RCTI (V+B)∆ tidak cocok
+-  **[KS]** ∆RCTI (R+B)∆ tidak cocok
+-  **[KS]** ∆RCTI FHD 1∆ tidak cocok
+-  **[KS]** ∆RCTI FHD 2∆ tidak cocok
+-  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok
+-  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR V+∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (1)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR FHD∆ tidak cocok
+-  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok
+-  **[KS]** ∆INDOSIAR HD∆ tidak cocok
+-  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok
+-  **[KS]** ∆MNCTV - FHD∆ tidak cocok
+-  **[KS]** ∆MNC TV (V+)∆ tidak cocok
+-  **[KS]** ∆MNC TV (R+B)∆ tidak cocok
+-  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok
+-  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok
+-  **[KS]** ∆TVRI SPORT [VIP TES]∆ tidak cocok
+-  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok
+-  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok
+-  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok
+-  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok
+-  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok
+-  **[KS]** ∆WELLBEING TV∆ tidak cocok
+-  **[KS]** ∆SPORT FISHING TV∆ tidak cocok
+-  **[KS]** ∆SPOTV∆ tidak cocok
+-  **[KS]** ∆BEINSPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEINSPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok
+-  **[KS]** ∆SPOTV 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok
+-  **[KS]** ∆T SPORTS 7∆ tidak cocok
+-  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok
+-  **[KS]** ∆FIGHT SPORTS∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 2∆ tidak cocok
+-  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok
+-  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok
+-  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok
+-  **[KS]** ∆F1 TV∆ tidak cocok
+-  **[KS]** ∆TNT SPORT 2∆ tidak cocok
+-  **[KS]** ∆SPOTV 2∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 3∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆SPOTV 1∆ tidak cocok
+-  **[KS]** ∆SPOTV 1∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok
+-  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok
+-  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok
+-  **[KS]** ∆GLOBAL TV (RCTI+)∆ tidak cocok
+-  **[KS]** ∆MNC ENTERTAINMENT∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 2 (VISION+)∆ tidak cocok
+-  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok
+-  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok
+-  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok
+-  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok
+-  **[KS]** ∆SCTV∆ tidak cocok
+-  **[KS]** ∆SCTV∆ tidak cocok
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok
+-  **[KS]** ∆RCTI∆ tidak cocok
+-  **[KS]** ∆RCTI∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (V+)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR∆ tidak cocok
+-  **[KS]** ∆INDOSIAR∆ tidak cocok
+-  **[KS]** ∆MNC TV (R+)∆ tidak cocok
+-  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok
+-  **[KS]** ∆MNCTV∆ tidak cocok
+-  **[KS]** ∆TVRI SPORT∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok
+-  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok
+-  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok
+-  **[KS]** ∆MOTOGP∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok
+-  **[KS]** ∆SPOTV (VISION+)∆ tidak cocok
+-  **[KS]** ∆MOTOGP CHANNEL∆ tidak cocok
+-  **[KS]** ∆TENNIS 2 FHD∆ tidak cocok
+-  **[KS]** ∆NBA TV∆ tidak cocok
+-  **[KS]** ∆FOX SPORTS 1∆ tidak cocok
+-  **[KS]** ∆FOX SPORTS 2∆ tidak cocok
+-  **[KS]** ∆FOX SPORTS 3∆ tidak cocok
+-  **[KS]** ∆FOX SPORTS PREMIUM∆ tidak cocok
+-  **[KS]** ∆TSN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆TSN SPORTS 2∆ tidak cocok
+-  **[KS]** ∆TSN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆TSN SPORTS 4∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 1∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 3∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 4∆ tidak cocok
+-  **[KS]** ∆TSN SPORTS 5∆ tidak cocok
+-  **[KS]** ∆EUROSPORT 1∆ tidak cocok
+-  **[KS]** ∆EUROSPORT 2∆ tidak cocok
+-  **[KS]** ∆TRACE SPORT STARS (AUSTRALIA) (1080P)∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS 2∆ tidak cocok
+-  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok
+-  **[KS]** ∆NFL CHANNEL∆ tidak cocok
+-  **[KS]** ∆WEDOSPORTS∆ tidak cocok
+-  **[KS]** ∆ONE SPORTS∆ tidak cocok
+-  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok
+-  **[KS]** ∆MNCTV (R+)∆ tidak cocok
+-  **[KS]** ∆SCTV (VS)∆ tidak cocok
+-  **[KS]** ∆SCTV (V1)∆ tidak cocok
+-  **[KS]** ∆SCTV (V2)∆ tidak cocok
+-  **[KS]** ∆SCTV (OXY)∆ tidak cocok
+-  **[KS]** ∆RCTI (VS)∆ tidak cocok
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok
+-  **[KS]** ∆RCTI WORLD∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok
+-  **[KS]** ∆TVRI SPORT∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆MA SHU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** ∆LIVE ALIANZA LIMA VS UNIVERSITARIO DE DEPORTES | PERU LIGA 1∆ tidak cocok
+-  **[KS]** ∆PUTRI: BINA VOLI JEMBER VS JVC JAKARTA MONAS [VIP TES]∆ tidak cocok
+-  **[KS]** ∆[LIVE] NATIONAL BASKETBALL ASSOCIATION - CLEVELAND CAVALIERS VS SAN ANTONIO SPURS∆ tidak cocok
+-  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - PORTLAND TRAIL BLAZERS VS DENVER NUGGETS∆ tidak cocok
+-  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok
+-  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok
+-  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok
+-  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok
+-  **[KS]** ∆ANTARA PANIK... ATAU INFLUENCER SEJATI∆ tidak cocok
 - ❌ Error: hour must be in 0..23
 
 ---
