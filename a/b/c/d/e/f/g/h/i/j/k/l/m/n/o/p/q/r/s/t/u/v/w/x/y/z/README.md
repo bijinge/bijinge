@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui:** 17-12-2026 21:46 WIB
+**Diperbarui:** 17-12-2026 22:27 WIB
 
 ### LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok
@@ -7,30 +7,39 @@
 -  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok
 -  **[KS]** ⚠️MNC TV⚠️ tidak cocok
 -  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok
-- ⚠️ **[EVENT]** ∆BASKETBALL NOMADS VS TRAILBLAZERS [17 DEC 2026 20:45] [VIP TES]∆
-- ⚠️ **[EVENT]** ∆BASKETBALL NOMADS VS TRAILBLAZERS [SVR2] [17 DEC 2026 20:45] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL YUGRA SURGUT VS BC KHIMKI [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL YUGRA SURGUT VS BC KHIMKI [SVR2] [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL OLIMP CHELYABINSK VS CSKA MOSCOW 2 [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL OLIMP CHELYABINSK VS CSKA MOSCOW 2 [SVR2] [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL METALLURG VS DYNAMO GROZNY [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL METALLURG VS DYNAMO GROZNY [SVR2] [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL ATLAS VS CHABEB BATROUN [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL ATLAS VS CHABEB BATROUN [SVR2] [17 DEC 2026 21:00] [VIP TES]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - UGRA UNIVERSITY VS KHIMKI MOSCOW REGION VS UGRA UNIVERSITY [21:00 17/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - OLIMP CHELYABINSK VS CSKA MOSCOW 2 VS OLIMP CHELYABINSK [21:00 17/12/26]∆
+- ⚠️ **[EVENT]** ∆BASKETBALL - METALLURG MAGNITOGORSK VS DYNAMO GROZNY VS METALLURG MAGNITOGORSK [21:00 17/12/26]∆
 - ⚠️ **[BASI]** ∆DARTS PDC WORLD CHAMPIONSHIP - 01/12/2026 19:45∆
+- ⚠️ **[EVENT]** ∆[17-12-2026] (22:55 WIB) AL AHLY SC VS SADA CRUZEIRO - FIVB MEN'S VOLLEYBALL CLUB WORLD CHAMPIONSHIP∆
 - ⚠️ **[EVENT]** ∆ESPORTS PLAY & PRO [08:30 - 09:00]∆
 - ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆
 - ⚠️ **[BASI]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆
-- ⚠️ **[BASI]** ∆PERSIB BANDUNG VS JOHOR DARUL TA'ZIM FC - ASEAN CLUB CHAMPIONSHIP SHOPEE CUP [FT] (0-0) 19:40 WIB 17-12-2026∆
+- ⚠️ **[EVENT]** ∆MARDIN 1969 SPOR VS SARIYER - TURKISH FIRST LEAGUE [FT] (1-1) 21:00 WIB 17-12-2026∆
+- ⚠️ **[EVENT]** ∆BENGALURU FC VS EAST BENGAL FC - INDIAN SUPER LEAGUE [FT] (2-3) 21:00 WIB 17-12-2026∆
+- ⚠️ **[EVENT]** ∆QARABAG VS FK KAPAZ GANCA - AZERBAIJAN PREMIER LEAGUE [UPC] (0-1) 21:30 WIB 17-12-2026∆
+- ⚠️ **[EVENT]** ∆AFC AJAX VS GETAFE [03:00 WIB 18/12/2026]∆
 - ⚠️ **[EVENT]** ∆AL SHAMAL SPORTS CLUB VS SHABAB AL AHLI [23:00 WIB 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [12:32 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [12:32 17/12/2026]∆
+- ⚠️ **[EVENT]** ∆JESSCARIO TV | 24/7 LIVESTREAM [21:24 16/12/2026]∆
 - ⚠️ **[EVENT]** ∆LAUREN BETTS LIVE REACTION | FENERBAHCE VS BOURGES | EUROLEAGUE WOMEN REPLAY WATCH PARTY [04:42 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆(ENG) EX-BUTTERFLY VS GLITCH | EUROPEAN PRO LEAGUE- SERIES 11 | @MAGISKAABBAS [08:45 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆EN/  LIVE: FNATIC VS MAGIC | UPPER BRACKET FINAL | ESL CHALLENGER LEAGUE | SEASON 52 | EUROPE FINALS [09:00 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆RECRUITING CREW MEMBERS NBA 2K27 | NEW BUILDS ON THE WAY! [11:25 17/12/2026]∆
+- ⚠️ **[EVENT]** ∆NBA REACTIONS !SOCIALS [10:15 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆LEARNING PHOSANI WITH OBLIGATOR | DOOM??| VIBES | NEED TEAMS FOR TRIO CMS/TFA/TOB/NEX [13:32 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆[(FF10)] ZANARUKANDONIGUI ROU [11:42 17/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE BOWL [11:36 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆HANBA-GA-3GE  [12:21 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆STATE ESPORT V BALKAN OUTLAW | DAY 3 | DRACULAN SEASON 8 [12:27 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆YODHA PREMIER LEAGUE | ECRICKET | LIVESTREAM | [12:36 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆KARE-FEN MAI TSUTEKURU MENBA-SHITSUPURU TSUTEKUDASAI[(ATO24REN )]  [12:48 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆KONBANHA [12:54 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆LIVE: FNATIC VS MAGIC - ESL CHALLENGER LEAGUE - SEASON 52 EU [13:35 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆EL CUARTO GRANDE DEL PAIS? ?BUCARAMANGA TUVO LA PEOR 'PECHEADA' DEL FPC? #LALIGADELALIGA [14:03 17/12/2026]∆
-- ⚠️ **[EVENT]** ∆BERSERK LEAGUE 17/12/2026 - AFTERNOON SESSION [14:12 17/12/2026]∆
 - ⚠️ **[EVENT]** ∆FNATIC VS MAGIC | ESL CHALLENGER LEAGUE | SEASON 52 | FNATIC BIASED CAST | ENG [14:13 17/12/2026]∆
 -  **[KS]** ∆LIVE PERSIB BANDUNG VS JOHOR DARUL TA'ZIM | ASEAN CLUB CHAMPIONSHIP SHOPEE CUP LIVE SCORE [TRIBUN SUMSEL] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆SIAPA LEBIH BUAS? [SPORTSTARS - MNC CHANNELS] [VIP TES]∆ tidak cocok
@@ -189,7 +198,7 @@
 -  **[KS]** ∆ABU DHABI GRAND PRIX 2026 LIVE F1 [OVERTAKE TIME] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆(WEI NI BO )TCU FLAGSHIP  F1LAN BAO SHI  [A&H STORE | QIA PAI TUAN CHAI CARD BREAKS] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆12/17 F1 26 RIVALS CUP SIJEUN 1 MAJIMAG RAUNDEU AKADEMI LAS VEGAS [KOLLY | SIMREISING] [VIP TES]∆ tidak cocok
--  **[KS]** ∆[ID] 2026 PMGC GRAND FINALS | DAY 3 | PUBG MOBILE GLOBAL CHAMPIONSHIP [BCNTOURNAMENT] [VIP TES]∆ tidak cocok
+-  **[KS]** ∆LIVE STREAMING! | NAMATIN MODE HARD DRAGONBALL Z BUDOKAI TENKAICHI 3 PORT PC #4 [KANG ZTV] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆SCTV FHD 1∆ tidak cocok
 -  **[KS]** ∆SCTV FHD 2∆ tidak cocok
 -  **[KS]** ∆SCTV V+∆ tidak cocok
@@ -331,70 +340,62 @@
 -  **[KS]** ∆TVRI SPORT∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆MA SHU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU HUN SHUANG ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆MA SHU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** ∆LIVE ATROMITOS VS AEK ATHENS | GREECE SUPER LEAGUE∆ tidak cocok
--  **[KS]** ∆LIVE ENPPI VS TALAEA EL GAISH | EGYPT PREMIER LEAGUE∆ tidak cocok
--  **[KS]** ∆LIVE AL MASRY SC VS GHAZL EL MAHALLAH | EGYPT PREMIER LEAGUE∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
 -  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 7 SESSION 1 [VIP TES]∆ tidak cocok
--  **[TIME]** ∆BASKETBALL YUGRA SURGUT VS BC KHIMKI [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL YUGRA SURGUT VS BC KHIMKI [SVR2] [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL OLIMP CHELYABINSK VS CSKA MOSCOW 2 [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL OLIMP CHELYABINSK VS CSKA MOSCOW 2 [SVR2] [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL METALLURG VS DYNAMO GROZNY [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL METALLURG VS DYNAMO GROZNY [SVR2] [17 DEC 2026 21:00] [VIP TES]∆ → Mamonty Yugry vs Sibirskie Snaipery
+-  **[TIME]** ∆BASKETBALL DOME-SPRINGS IZHEVSK VS UFIMETS UFA [17 DEC 2026 22:00] [VIP TES]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆BASKETBALL DOME-SPRINGS IZHEVSK VS UFIMETS UFA [SVR2] [17 DEC 2026 22:00] [VIP TES]∆ → Ziraat Bankasi vs Sirjan
 -  **[TIME]** ∆BASKETBALL - 3F GALAXY BY BDA VS TSUNAMI.JR VS 3F GALAXY BY BDA [20:00 17/12/26]∆ → Cacace vs Ball: Press Conference
--  **[TIME]** ∆BASKETBALL - UGRA UNIVERSITY VS KHIMKI MOSCOW REGION VS UGRA UNIVERSITY [21:00 17/12/26]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL - OLIMP CHELYABINSK VS CSKA MOSCOW 2 VS OLIMP CHELYABINSK [21:00 17/12/26]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆BASKETBALL - METALLURG MAGNITOGORSK VS DYNAMO GROZNY VS METALLURG MAGNITOGORSK [21:00 17/12/26]∆ → Mamonty Yugry vs Sibirskie Snaipery
--  **[TIME]** ∆MOTOGP CHANNEL 1 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 2 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 3 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 4 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 5 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 6 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 7 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 8 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 9 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 10 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 11 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 12 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 13 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 14 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 15 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 16 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 17 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆MOTOGP CHANNEL 18 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[TIME]** ∆F1 CHANNEL 10 [17/12 21:17 WIB]∆ → Barys Astana vs Tractor Chelyabinsk
--  **[KS]** ∆[STANDBY] SAUDI PROFESSIONAL LEAGUE - AL RIYADH VS AL ITTIHAD∆ tidak cocok
--  **[KS]** ∆NATIONAL BASKETBALL ASSOCIATION - MINNESOTA TIMBERWOLVES VS LOS ANGELES LAKERS∆ tidak cocok
+-  **[TIME]** ∆BASKETBALL - DOME SPRINGS IZHEVSK VS UFA VS DOME SPRINGS IZHEVSK [22:00 17/12/26]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 1 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 2 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 3 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 4 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 5 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 6 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 7 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 8 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 9 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 10 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 11 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 12 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 13 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 14 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 15 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 16 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 17 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆MOTOGP CHANNEL 18 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[TIME]** ∆F1 CHANNEL 10 [17/12 22:05 WIB]∆ → Ziraat Bankasi vs Sirjan
+-  **[KS]** ∆[LIVE] SAUDI PROFESSIONAL LEAGUE - AL RIYADH VS AL ITTIHAD∆ tidak cocok
+-  **[KS]** ∆[STANDBY] SAUDI PROFESSIONAL LEAGUE - AL HILAL VS ABHA∆ tidak cocok
 -  **[KS]** ∆INDONESIAN SUPER LEAGUE - PERSATUAN SEPAKBOLA MAKASSAR VS GARUDAYAKSA FC∆ tidak cocok
 -  **[KS]** format=auto,metadata=none/prod/seo/2026/409441784106835.png" group-title="♪SEPAK BOLA♪",∆ASEAN CLUB CHAMPIONSHIP SHOPEE CUP - SHAN UNITED VS PORT FC∆ tidak cocok
 -  **[KS]** format=auto,metadata=none/prod/seo/2026/409441784106835.png" group-title="♪SEPAK BOLA♪",∆ASEAN CLUB CHAMPIONSHIP SHOPEE CUP - PREAH KHAN REACH SVAY RIENG FC VS LION CITY SAILORS∆ tidak cocok
 -  **[KS]** ∆INDONESIAN SUPER LEAGUE - DEWA UNITED FC VS ISENMULANG KALTENG∆ tidak cocok
--  **[KS]** ∆LIGA NUSANTARA 2026/27 - PERSEDEN DENPASAR VS DONGGALA UNITED∆ tidak cocok
 -  **[KS]** format=auto,metadata=none/prod/seo/2026/409441784106835.png" group-title="♪SEPAK BOLA♪",∆ASEAN CLUB CHAMPIONSHIP SHOPEE CUP - PERSIB BANDUNG VS JOHOR DARUL TA'ZIM FC∆ tidak cocok
--  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [21:44 17-12-2026 WIB]∆ → Al Riyadh vs Al Ittihad
--  **[TIME]** ∆[17-12-2026] (21:55 WIB) ZIRAAT BANKKART VS FOOLAD SIRJAN IRANIAN - FIVB MEN'S VOLLEYBALL CLUB WORLD CHAMPIONSHIP∆ → Al Riyadh vs Al Ittihad
+-  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [22:23 17-12-2026 WIB]∆ → Lokomotiv Orsha vs Vitebsk
+-  **[TIME]** ∆[17-12-2026] (21:55 WIB) ZIRAAT BANKKART VS FOOLAD SIRJAN IRANIAN - FIVB MEN'S VOLLEYBALL CLUB WORLD CHAMPIONSHIP∆ → Ziraat Bankasi vs Sirjan
 -  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok
 -  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok
 -  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok
@@ -403,18 +404,18 @@
 -  **[KS]** ∆SEJARAH INDONESIA: KONFLIK SAMPIT DI KALIMATAN∆ tidak cocok
 -  **[KS]** ∆SPORTY-CAR-DREAMS-HIDDEN-COSTS!∆ tidak cocok
 -  **[KS]** ∆CHELSEA-REKRUT-PELATIH-BASKET-AIB-KURNIA_67∆ tidak cocok
+-  **[TIM]** ∆AL RIYADH VS AL ITTIHAD - SAUDI PRO LEAGUE [LIVE] (0-2) 21:45 WIB 17-12-2026∆ → al riyadh vs al ittihad
 -  **[KS]** ∆MVP_WKUS -- BESPOSHCHADNYI...MAN'IAK... KIBERSPORT∆ tidak cocok
--  **[KS]** ∆DENCHIK_SELFDESTRUCT -- SMOTRIM WILD CARD DEN' 1 | M8 WORLD CHAMPIONSHIP (RU) (SEL GOLOS)∆ tidak cocok
 -  **[KS]** ∆MISSCLICKQT∆ tidak cocok
 -  **[KS]** ∆DENNISTHERIPPER1 -- F1 CARBON! CHROME UPDATE MLB! MERLIN UCC! HOOPS NBA! DTR GROUP BREAKS & PERSONALS !SHOP !FILLER !MINI !NOFEES∆ tidak cocok
 -  **[KS]** ∆RETESPORT1042 -- NUOVO CANALE UFFICIALE| RETESPORT 104.2 FM LA RADIO DEI TIFOSI ROMANISTI IN TUTTO IL MONDO∆ tidak cocok
 -  **[KS]** ∆FREAKCOLLECTORS -- ARKOUDOSIRAS | SOCCER & NFL & NBA∆ tidak cocok
--  **[KS]** ∆AUBAINE OU FAUSSE BONNE IDEE ? ANTOINE GIBERT EST NOTRE INVITE ! KICK-OFF RUGBY∆ tidak cocok
 -  **[KS]** ∆CARDADDICTSGREECE -- DISNEY PRIZM AND EUROLEAGUE CLASSICS∆ tidak cocok
--  **[KS]** ∆MODIMARKETING -- TUTTE LE MAGLIE E GLI STEMMI DELLA PREMIER LEAGUE | VOTIAMO E COMMENTIAMO TUTTO!!! !SUB !PRIME !DISCORD∆ tidak cocok
+-  **[KS]** ∆RICKMANRIPS --  SPOTS VERFUGBAR!  GROUP BREAKS & PERSONALS LIVE W/ RICKMAN | NBA  NFL  WWE/UFC  MLB  UCC∆ tidak cocok
+-  **[KS]** ∆IAMTABAKTV -- VT BREAKS MESSI PACKS - HIGH END BREAK - F1 CARBON & MERLIN CHROME !SHOP∆ tidak cocok
 -  **[KS]** ∆ROCKETLEAGUEDROPS247∆ tidak cocok
--  **[KS]** ∆NBAZUO YOU JUN ∆ tidak cocok
 -  **[KS]** ∆FF16SHI KUANG ∆ tidak cocok
+-  **[KS]** ∆NBAHUO LONG GUO ∆ tidak cocok
 - ❌ Error: minute must be in 0..59
 
 ---
