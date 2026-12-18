@@ -1,51 +1,34 @@
 #EXTM3U name="bhns0"
 #EXTINF:-1 tvg-logo="https://oyey.int.yt/0.php" group-title="🛡️SIARAN LANGSUNG🛡️",⚠️ DONASI https://trakteer.id/mybhianesse0
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp", ⚠️  00:00-02:00 WIB - Kometa Brno vs Litvinov
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp", ⚠️  00:00-02:00 WIB - Cacace vs Ball: Weigh-In
 #EXTVLCOPT:http-referer=https://vsc-apidev.helizones.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://aspaltvpasti.top/xxx/play.m3u8?ch=dWdnY2Y6Ly9mZ25ndmJhMS10eWJvbnkucm9ucHlic3JhLmJldC91eWYvem5sbi03Mzk4MTkycTUzcDM0NTkzbjNxb3E4OHMuejNoOHxFcnNyZXJlPXVnZ2NmOi8vaWZwLW5jdnFyaS51cnl2bWJhcmYucGJ6LyZCZXZ0dmE9dWdnY2Y6Ly9pZnAtbmN2cXJpLnVyeXZtYmFyZi5wYnomSGZyZS1OdHJhZz1aYm12eXluJTJTNS4wKyUyOEp2YXFiamYrQUcrMTAuMCUzTytKdmE2NCUzTytrNjQlMjkrTmNjeXJKcm9YdmclMlM1MzcuMzYrJTI4WFVHWlklMlAreXZ4citUcnB4YiUyOStQdWVienIlMlMxMjAuMC4wLjArRm5zbmV2JTJTNTM3LjM2fDE3OTgyMjY1NjU
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp", ⚠️  00:00-02:00 WIB - Kometa Brno vs Litvinov
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/boxing.webp", ⚠️  00:00-02:00 WIB - Cacace vs Ball: Weigh-In
 #EXTVLCOPT:http-referer=https://vsc-apidev.helizones.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://aspaltvpasti.top/xxx/play.m3u8?ch=dWdnY2Y6Ly9qYXBxYXV5Zi10eWJvbnkueWJmbmVnbmF0LmJldC95dmlyL2lmcC1wdW5hYXJ5LTE5LnozaDh8RXJzcmVyZT11Z2djZjovL2lmcC1uY3ZxcmkudXJ5dm1iYXJmLnBiei8mQmV2dHZhPXVnZ2NmOi8vaWZwLW5jdnFyaS51cnl2bWJhcmYucGJ6JkhmcmUtTnRyYWc9WmJtdnl5biUyUzUuMCslMjhKdmFxYmpmK0FHKzEwLjAlM08rSnZhNjQlM08razY0JTI5K05jY3lySnJvWHZnJTJTNTM3LjM2KyUyOFhVR1pZJTJQK3l2eHIrVHJweGIlMjkrUHVlYnpyJTJTMTIwLjAuMC4wK0Zuc25ldiUyUzUzNy4zNnwxNzk4MjI2NTY1
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", 🇬🇧  00:30-02:30 WIB - 1. FC Nurnberg vs VfL Osnabruck
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/european-union.webp", 🇬🇧  00:30-02:30 WIB - Anadolu Efes vs Olimpia Milano
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://bandeltv.xyz/2026/rbtvBandel2026/live/4449393.m3u8?sport=1
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", ⚠️  00:30-02:30 WIB - 1. FC Nurnberg vs VfL Osnabruck
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/european-union.webp", ⚠️  00:30-02:30 WIB - Anadolu Efes vs Olimpia Milano
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
 #EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
 #EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
 https://bandeltv.xyz/2026/rbtvBandel2026/live/4469982.m3u8?sport=1
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", ⚠️  00:30-02:30 WIB - Energie Cottbus vs Holstein Kiel [∆ENERGIE COTTBUS VS HOLSTEIN KIEL - GERMAN BUNDESLIGA 2 FT 1-0 00:30 WIB 19-12-2026∆]
-#EXTVLCOPT:http-origin=https://www.camel1.tv
-#EXTVLCOPT:http-referrer=https://www.camel1.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://live123.bhns.workers.dev/live/sd-6MweaDixbcTqPD8bSw.m3u8?txSecret=023553df5d1774fd1d61addc825ae93d&txTime=6B2588C1&lat=9000&auth=8ba36aafa1f29937d14e58143452d8fa&d=liveplay1.camel4.live
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp", ⚠️  00:30-02:30 WIB - Frosinone vs Lazio [∆FROSINONE VS. LAZIO  | PRIME SPORTS | SVR-BHNS0∆]
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://img-cdn.do.sporteurope.tv/images/a/2/d/0/4/2/5/5/d273/40e8/9ff8/1f0efdfc27de/320x180.webp", ⚠️  00:45-02:45 WIB - 19-12-2026]∆
-https://stream.mux.com/8DkYVlAtpZnmVhiWCoj00ERM2cLPt02ccKGav3zU3Mdhg.m3u8?token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4RGtZVmxBdHBabm1WaGlXQ29qMDBFUk0yY0xQdDAyY2NLR2F2M3pVM01kaGciLCJjdXN0b20iOnsidXNlcl9pZCI6Ii0ifSwicGxheWJhY2tfcmVzdHJpY3Rpb25faWQiOiJ0SHduOUlIWkdSOVZ5OTFaREQwMnR1a3gwMGxPMXFUYU81UHhHTFp0bk5GTG8iLCJwcm9ncmFtX3N0YXJ0X3RpbWUiOjE3OTc2MTU5MDAsImF1ZCI6InYiLCJleHAiOjE3OTc2NjQ4NzAsImtpZCI6Imx0cDRXTDhpY3N2VkxQMDBlOTAwMUN2U2hFWUxDMDJWT2s5SWVMRUE5MTRJMDBvIn0.dBBeoCxIf8nwgmWfTaslj5e8wB62ee-0tT66GFN06xGpcPX2tB3DOwLW5V00NOMcQzVHbIwCAevGUGt5tbb4tWksWg9L8Xb_Tjpg62qyXb4hD-7uUlq31L7ixCOo-vexa854ave4DaUjoUUxAbf3fFFhkqKGJmGYdZeW6KvpoNPntC-h_cJgb0MmezXn2EdpE2w1qu193EUO66DBOZT607d02RBuHi6QUpJVQ-AjhRI_KYxITFU9eey0dI4oDgmOFIclsjv89KsP5k4rluIzcZ7kERR4zxSPnP7qC0N88N60cWKy6OSSiZToevfjutSC7rEk6Muo_qftE9sUNUI2HA
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", ⚠️  01:00-03:00 WIB - Viktoria Koln vs Mannheim
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/denmark.webp", ⚠️  01:00-03:00 WIB - Herlev vs Frederikshavn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5789389_1.m3u8?auth_key=1797707914-0-0-19ccc8ad03a92f3418a25d93d0937a17
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", ⚠️  01:00-03:00 WIB - Viktoria Koln vs Mannheim
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/denmark.webp", ⚠️  01:00-03:00 WIB - Herlev vs Frederikshavn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://yallavoide.yalla-shoot-zhubo.com/
 https://yallavoide.yalla-shoot-zhubo.com/sport/201_5789389_1.flv?auth_key=1797707914-0-0-7295964cf00e73073bdfbe87711aa911
-#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/france.webp", ⚠️  01:00-03:00 WIB - Nevers vs Provence Rugby [∆NEVERS VS PROVENCE RUGBY - 02/12/2026 01:00∆]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc
-http://193.47.62.44/hls/KFFFQQQQQA.m3u8
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/germany.webp", 🇬🇧  01:30-03:30 WIB - Adler Mannheim vs Frankfurt Lowen
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://www.rbtv77.com
@@ -97,22 +80,37 @@ https://live2.zktsva.app/live/300523.flv
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://live2.zktsva.app/live/300523.m3u8
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/e/e4/National_League_logo.png", ⚠️ ⏳ 02:45-04:45 WIB - ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=_1797648300.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png", ⚠️ ⏳ 02:45-04:45 WIB - 19/12/2026]  ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=19122026_1797648300.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/7ae97ac6ebc74c3790da6dcaa90f5ab1.png", 🇬🇧 ⏳ 02:45-04:45 WIB - ] -- ENGLISH FOOTBALL LEAGUE ONE ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=englishfootballleagueone_1797648300.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png", ⚠️ ⏳ 03:00-05:00 WIB - 19/12/2026]  ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=19122026_1797649200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/8663a7bedcf20394242d069637e67219.png", 🇬🇧 ⏳ 03:00-05:00 WIB - ] -- ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=englishfootballleaguechampionship_1797649200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/team/181ee8709b75f543a1cf4c943ae3304b.png!w80", ⚠️ ⏳ 03:00-05:00 WIB - :00 WIB∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=00wib_1797649200.0
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/england.webp", ⚠️  02:45-04:45 WIB - Newcastle Red Bulls vs Bath
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc
+http://193.47.62.41/hls/CEEEAA.m3u8
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/england.webp", ⚠️  02:45-04:45 WIB - Newcastle Red Bulls vs Bath
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-origin=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/england.webp", 🇬🇧  03:00-05:00 WIB - West Bromwich Albion vs Sheffield United
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-origin=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/england.webp", 🇬🇧  03:00-05:00 WIB - West Bromwich Albion vs Sheffield United
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-origin=https://gavangtv-api.adviceme.io
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80", ⚠️ ⏳ 06:00-08:00 WIB - :00 WIB∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=00wib_1797660000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501248_tvchannels_v1.jpg", ⚠️ ⏳ 08:30-10:30 WIB - 09:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=0900_1797669000.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/competition/d2fe5be131ad888084f50d6af533570c.png", ⚠️ ⏳ 09:00-11:00 WIB - 19/12/2026]  ∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=19122026_1797670800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/competition/16e09c13832d48afbb8a542a8628ed1c.png", ⚠️ ⏳ 09:00-11:00 WIB - 20/12/2026]  ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=20122026_1797670800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/527dcdb6260004a2c8f61fae9345f133.png", ⚠️ ⏳ 09:00-11:00 WIB - ] -- UNITED STATES MAJOR LEAGUE SOCCER ∆
@@ -125,12 +123,16 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=18122026_17
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=18122026_1797673860.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501248_tvchannels_v1.jpg", ⚠️ ⏳ 10:00-12:00 WIB - 11:00]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1100_1797674400.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img.cltvap.cc/football/competition/aad52ee6d650628d65f1cc2b5cda10ab.png", ⚠️ ⏳ 11:00-13:00 WIB - 19/12/2026]  ∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=19122026_1797678000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/e2473e30597b13682634eee883fc7799.png", ⚠️ ⏳ 11:00-13:00 WIB - ] -- JAPANESE FOOTBALL LEAGUE ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=japanesefootballleague_1797678000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/bd2e5251a95a8006067d443d020d64e8.png", 🇦🇺 ⏳ 11:00-13:00 WIB - ] -- AUSTRALIA A-LEAGUE ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=australiaaleague_1797678000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://files.kick.com/images/user/9224559/profile_image/conversion/66f08d52-a52c-4d5b-ba37-a33f5efdb629-medium.webp", ⚠️ ⏳ 11:35-13:35 WIB - 18/12/2026]∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=18122026_1797680100.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://www.visionplus.id/images/repository/391/837391-SNAPSHOT-m.jpg", ⚠️ ⏳ 12:00-14:00 WIB - * 19/12/2026)∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=19122026_1797681600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/32aa68e1fa3d62dad572d19b21a09353.png", ⚠️ ⏳ 12:00-14:00 WIB - ] -- JAPANESE J1 LEAGUE ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=japanesej1league_1797681600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://files.kick.com/images/user/56725150/profile_image/conversion/b3a83501-9545-4904-8493-088a663eb5e6-medium.webp", ⚠️ ⏳ 12:06-14:06 WIB - 18/12/2026]∆
@@ -187,6 +189,8 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=croatianfoo
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=thaileague1_1797706800.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/fe12e86ba67a43baed4f8aee53903743.png", 🇹🇭 ⏳ 19:00-21:00 WIB - ] -- THAI LEAGUE 2 ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=thaileague2_1797706800.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/028b628544b64ba8a37e771161c90b9a.png", 🇬🇧 ⏳ 19:30-21:30 WIB - ] -- ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP ∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=englishfootballleaguechampionship_1797708600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/c60408e26abf99cf6748a31c93d77b66.png", ⚠️ ⏳ 19:30-21:30 WIB - ] -- HUNGARY FIZZ LIGA ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=hungaryfizzliga_1797708600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/b74f26f7b473f4ec8b310c2a1dc53d31.png", 🇹🇭 ⏳ 19:30-21:30 WIB - ] -- THAI LEAGUE 2 ∆
@@ -203,6 +207,8 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=turkishfirs
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=israelpremierleague_1797710400.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/f0d939fe86baa9686d9f9f1aa34bc191.png", ⚠️ ⏳ 20:00-22:00 WIB - ] -- TURKISH SUPER LEAGUE ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=turkishsuperleague_1797710400.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://pbs.twimg.com/profile_images/1788917844987596800/smSNUUNt_400x400.jpg", ⚠️ ⏳ 20:30-22:30 WIB - ∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=_1797712200.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/5abed6fc9ff0484fed2e54762eb4c73f.png", ⚠️ ⏳ 21:00-23:00 WIB - ] -- CROATIAN FOOTBALL LEAGUE ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=croatianfootballleague_1797714000.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/a568766c6a9883fa021d0469ec813dc2.png", ⚠️ ⏳ 21:00-23:00 WIB - ] -- ROMANIAN SUPER LIGA ∆
@@ -211,6 +217,8 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=romaniansup
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=21122026_1797716400.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/12657f205241bc10dffe368aa05fc734.png", ⚠️ ⏳ 22:00-00:00 WIB - ] -- SCOTTISH PREMIERSHIP ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=scottishpremiership_1797717600.0
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/6ee72ef6dd0d994c0fd5fb7d82d5acc9.png", 🇬🇧 ⏳ 22:00-00:00 WIB - ] -- ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP ∆
+https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=englishfootballleaguechampionship_1797717600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/280411ebaf804d81f8121bf6eae2411f.png", ⚠️ ⏳ 22:00-00:00 WIB - ] -- SCOTTISH CHAMPIONSHIP ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=scottishchampionship_1797717600.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://global-cdn.cdnx.tech/football/team/5427773b290ec40281efd5e751191a67.png", ⚠️ ⏳ 22:00-00:00 WIB - ] -- GREEK SUPER LEAGUE ∆
