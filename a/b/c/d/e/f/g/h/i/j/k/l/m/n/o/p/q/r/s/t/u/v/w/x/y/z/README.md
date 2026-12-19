@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui:** 20-12-2026 05:28 WIB
+**Diperbarui:** 20-12-2026 05:59 WIB
 
 ### LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok
@@ -9,6 +9,7 @@
 -  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok
 - ⚠️ **[EVENT]** ∆BASKETBALL LARRANAGA VS BIGUA [20 DEC 2026 05:15] [VIP TES]∆
 - ⚠️ **[EVENT]** ∆BASKETBALL LARRANAGA VS BIGUA [SVR2] [20 DEC 2026 05:15] [VIP TES]∆
+- ⚠️ **[BASI]** ∆BASKET - LNB LIVE - JL BOURG VS SIG STRASBOURG [LNB] (20-12 02:30 WIB)∆
 - ⚠️ **[EVENT]** ∆BASKETBALL - CBA: GUANGDONG VS BEIJING ROYAL FIGHTERS [18:35 19/12/26]∆
 - ⚠️ **[EVENT]** ∆BASKETBALL - CBA: GUANGDONG VS BEIJING ROYAL FIGHTERS [18:35 19/12/26]∆
 - ⚠️ **[EVENT]** ∆BASKETBALL - CBA: GUANGDONG VS BEIJING ROYAL FIGHTERS [18:35 19/12/26]∆
@@ -19,43 +20,41 @@
 - ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆
 - ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆
 - ⚠️ **[EVENT]** ∆RYVEX ESPORTS VS CLOUD RISING [11:00 WIB 21/12/2026]∆
-- ⚠️ **[EVENT]** ∆LEARNING PHOSANI WITH OBLIGATOR | DOOM??| VIBES | NEED TEAMS FOR TRIO CMS/TFA/TOB/NEX [11:11 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆UNLEASH THE ZOO | ZOOLIGAN SPIRIT WALKER | ENDGAME PROGRESS | !ZOO [15:07 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [22:13 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆THANKS FOR BEING HERE <3 [15:57 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆FORZA HORIZON 6 & FORZA MOTORSPORT   INDYCAR INVITATIONAL TOUR  SATURDAY SMOOTH SPEED 2026 ! [18:30 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆NBA 2K27  WITH GANG [20:51 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆NBA2K27 EXE. [19:01 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆[FR/ENG] PLAYING LEAGUE WITH MY BUDDIES @B4NG @OLETHEDON [21:48 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆INSANE ROCKET LEAGUE SESH WITH MY BESTIE/S | HAPPY HOLIDAYS!  | KICK PARTNER | !ACTIVITIES !ROBERT !VOICES !COMMANDS [21:53 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆BIG BUCKS BEING MADE [20:05 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆PREMIER [20:19 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆ALL ARMORY ITEMS ARE BEING REMOVED(SOON) [20:23 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆YODHA PREMIER LEAGUE | ECRICKET | LIVESTREAM | [20:30 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆GOONBAITING EVERY1 [20:30 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆CHECK THAT LINK BEFORE... CLICKING! CYBERSEC/IRL/GAMING* #G1C #FBC #DC #CGC #F12 #TZC #CBC [20:32 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆SNIPERCAM3000 | KAREN BEING A KAREN AS ALWAYS [20:55 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆ONE DAY LEFT  | RND CHAMPIONSHIP TOMORROW  [21:08 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆18+ PARTNERED STREAM!! THANK YOU FOR ALL THE  ! #PICKKICK #KICKPARTNER || #F12KICKFAM ||  STREAM 850 [21:16 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆2 DANA DO UNBANA #FACEIT!!! HOCU LI SE VRATITI U 25K PREMIER DO TADA?! [21:29 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆VALHALLA LEAGUE BOWL [21:38 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆ROBLOX BASKETBALL RAGE GAMEPLAY [21:49 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆P.I.T.A. BEING A COWBOY AND OTHER THINGS [21:49 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆[LIVE CHARTING] SATURDAY NFL N CHILL [21:59 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆BERSERK LEAGUE 19/12/2026 - NIGHT SESSION [22:05 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆UCLA BRUINS BASKETBALL DOUBLEHEADER LIVE | UCLA MEN'S & WOMEN'S BASKETBALL | LIVE AUDIO BROADCAST [22:17 19/12/2026]∆
-- ⚠️ **[EVENT]** ∆22:00 WIB AFC BOURNEMOUTH VS COVENTRY CITY∆
-- ⚠️ **[EVENT]** ∆22:00 WIB AFC BOURNEMOUTH VS COVENTRY CITY∆
+- ⚠️ **[EVENT]** ∆I GUESS IT'S BASKETBALL SEASON | KICK PARTNER | !DISCORD [22:39 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE EHOCKEY - 20/12/2026 - NIGHT SESSION [21:55 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆LINK TRUC TIEP RYVEX ESPORTS VS CLOUD RISING 11:00 NGAY 21/12 (11:00 - 21/12)∆
 - ⚠️ **[EVENT]** ∆ ITALIAN SERIE A  GENOA [VS] UDINESE [00:00 WIB 21/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ ITALIAN SERIE A  GENOA [VS] UDINESE [00:00 WIB 21/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ ITALIAN SERIE A  GENOA [VS] UDINESE [00:00 WIB 21/12/2026] [SVR-BHNS 3] ∆
 - ⚠️ **[EVENT]** ∆ BELGIAN PRO LEAGUE  UNION SAINT-GILLOISE [VS] CLUB BRUGGE [00:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ BELGIAN PRO LEAGUE  UNION SAINT-GILLOISE [VS] CLUB BRUGGE [00:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
-- ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  GETAFE [VS] LEVANTE [00:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
-- ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  GETAFE [VS] LEVANTE [00:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  DEPORTIVO ALAVES [VS] ELCHE CF [00:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  DEPORTIVO ALAVES [VS] ELCHE CF [00:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
+- ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  GETAFE [VS] LEVANTE [00:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
+- ⚠️ **[EVENT]** ∆ SPANISH LA LIGA  GETAFE [VS] LEVANTE [00:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ PORTUGUESE PRIMERIA LIGA  CF ESTRELA AMADORA SAD [VS] MARITIMO [01:00 WIB 21/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ PORTUGUESE PRIMERIA LIGA  CF ESTRELA AMADORA SAD [VS] MARITIMO [01:00 WIB 21/12/2026] [SVR-BHNS 2] ∆
-- ⚠️ **[BASI]** ∆ BUNDESLIGA  SCHALKE 04 [VS] BORUSSIA MONCHENGLADBACH [01:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
-- ⚠️ **[BASI]** ∆ BUNDESLIGA  SCHALKE 04 [VS] BORUSSIA MONCHENGLADBACH [01:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
+- ⚠️ **[EVENT]** ∆ BUNDESLIGA  SCHALKE 04 [VS] BORUSSIA MONCHENGLADBACH [01:30 WIB 21/12/2026] [SVR-BHNS 1] ∆
+- ⚠️ **[EVENT]** ∆ BUNDESLIGA  SCHALKE 04 [VS] BORUSSIA MONCHENGLADBACH [01:30 WIB 21/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[BASI]** ∆ ITALIAN SERIE A  ATALANTA [VS] NAPOLI [02:45 WIB 21/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[BASI]** ∆ ITALIAN SERIE A  ATALANTA [VS] NAPOLI [02:45 WIB 21/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ GUATEMALA LIGA NACIONAL  CSD MUNICIPAL [VS] XELAJU MC [07:00 WIB 21/12/2026] [SVR-BHNS 1] ∆
@@ -75,24 +74,26 @@
 - ⚠️ **[EVENT]** ∆ [UPCOMING] WOMEN'S KOREAN V-LEAGUE 2026/27 * GS CALTEX VS KOREA EX CORP (17:00 WIB * 22/12/2026)∆
 - ⚠️ **[EVENT]** ∆ [UPCOMING] WOMEN'S SUPER LEAGUE 2026/27 * MAN CITY VS EVERTON (18:50 WIB * 20/12/2026)∆
 - ⚠️ **[EVENT]** ∆ [UPCOMING] ROSHN SAUDI LEAGUE 26/27 * AL RIYADH VS AL HILAL (21:40 WIB * 21/12/2026)∆
-- ⚠️ **[EVENT]** ∆GRASSHOPPER VS LUZERN [TGL 20/12 00:00 WIB] -- SWITZERLAND SUPER LEAGUE (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆FC BOTOSANI VS FOTBAL CLUB FCSB [TGL 20/12 00:00 WIB] -- ROMANIAN SUPER LIGA (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆KRIENS VS NEUCHATEL XAMAX [TGL 20/12 00:00 WIB] -- SWITZERLAND CHALLENGE LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆AC MILAN VS COMO [TGL 20/12 00:00 WIB] -- ITALIAN SERIE A (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆AC MILAN VS COMO [TGL 20/12 00:00 WIB] -- ITALIAN SERIE A (SERVER 2)∆
+- ⚠️ **[EVENT]** ∆RAAL LA LOUVIERE (W) VS ANDERLECHT WOMEN [TGL 20/12 00:00 WIB] -- BELGIAN WOMEN'S SUPER LEAGUE (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆KRIENS VS NEUCHATEL XAMAX [TGL 20/12 00:00 WIB] -- SWITZERLAND CHALLENGE LEAGUE (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆GRASSHOPPER VS LUZERN [TGL 20/12 00:00 WIB] -- SWITZERLAND SUPER LEAGUE (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆FC BOTOSANI VS FOTBAL CLUB FCSB [TGL 20/12 00:00 WIB] -- ROMANIAN SUPER LIGA (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆LAUSANNE SPORTS VS ST. GALLEN [TGL 20/12 00:00 WIB] -- SWITZERLAND SUPER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆RIJEKA VS SLAVEN BELUPO [TGL 20/12 00:00 WIB] -- CROATIAN FOOTBALL LEAGUE (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆RAAL LA LOUVIERE (W) VS ANDERLECHT WOMEN [TGL 20/12 00:00 WIB] -- BELGIAN WOMEN'S SUPER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆CERCLE BRUGGE VS ZULTE-WAREGEM [TGL 20/12 00:15 WIB] -- BELGIAN PRO LEAGUE (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆RB LEIPZIG VS BORUSSIA DORTMUND [TGL 20/12 00:30 WIB] -- BUNDESLIGA (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆CA OSASUNA VS VILLARREAL CF [TGL 20/12 00:30 WIB] -- SPANISH LA LIGA (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆CA OSASUNA VS VILLARREAL CF [TGL 20/12 00:30 WIB] -- SPANISH LA LIGA (SERVER 2)∆
-- ⚠️ **[EVENT]** ∆MACCABI NETANYA VS BEITAR JERUSALEM [TGL 20/12 00:30 WIB] -- ISRAEL PREMIER LEAGUE (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆UJPEST FC VS FERENCVAROSI TC [TGL 20/12 00:30 WIB] -- HUNGARY FIZZ LIGA (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆ASTERAS AKTOR VS PAOK SALONIKI [TGL 20/12 00:30 WIB] -- GREEK SUPER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆LIVERPOOL VS TOTTENHAM HOTSPUR [TGL 20/12 00:30 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆LIVERPOOL VS TOTTENHAM HOTSPUR [TGL 20/12 00:30 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 2)∆
-- ⚠️ **[EVENT]** ∆ASTERAS AKTOR VS PAOK SALONIKI [TGL 20/12 00:30 WIB] -- GREEK SUPER LEAGUE (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆CA OSASUNA VS VILLARREAL CF [TGL 20/12 00:30 WIB] -- SPANISH LA LIGA (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆CA OSASUNA VS VILLARREAL CF [TGL 20/12 00:30 WIB] -- SPANISH LA LIGA (SERVER 2)∆
+- ⚠️ **[EVENT]** ∆RB LEIPZIG VS BORUSSIA DORTMUND [TGL 20/12 00:30 WIB] -- BUNDESLIGA (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆UJPEST FC VS FERENCVAROSI TC [TGL 20/12 00:30 WIB] -- HUNGARY FIZZ LIGA (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆MACCABI NETANYA VS BEITAR JERUSALEM [TGL 20/12 00:30 WIB] -- ISRAEL PREMIER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆AE KIFISIAS VS ATROMITOS ATHENS [TGL 20/12 01:00 WIB] -- GREEK SUPER LEAGUE (SERVER 1)∆
+- ⚠️ **[BASI]** ∆FC BASEL 1893 VS FC ZURICH [TGL 20/12 02:30 WIB] -- SWITZERLAND SUPER LEAGUE (SERVER 1)∆
+- ⚠️ **[BASI]** ∆VFL BOCHUM 1848 VS 1. FC MAGDEBURG [TGL 20/12 02:30 WIB] -- GERMAN BUNDESLIGA 2 (SERVER 1)∆
 - ⚠️ **[BASI]** ∆AS ROMA VS JUVENTUS [TGL 20/12 02:45 WIB] -- ITALIAN SERIE A (SERVER 2)∆
 - ⚠️ **[EVENT]** ∆WELLINGTON PHOENIX WOMEN VS BRISBANE ROAR WOMEN [TGL 20/12 09:00 WIB] -- AUSTRALIA W-LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆FC TIAMO HIRAKATA VS REINMEER AOMORI FC [TGL 20/12 11:00 WIB] -- JAPANESE FOOTBALL LEAGUE (SERVER 1)∆
@@ -106,11 +107,10 @@
 - ⚠️ **[EVENT]** ∆VENEZIA VS MONZA [TGL 20/12 21:00 WIB] -- ITALIAN SERIE A (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆BESIKTAS JK VS CAYKUR RIZESPOR [TGL 20/12 23:00 WIB] -- TURKISH SUPER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆JEDDAH SPORTS CLUB VS AL-ANWAR CLUB [TGL 22/12 22:25 WIB] -- SAUDI ARABIA DIVISION 1 (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆CHARLOTTE HORNETSVSPORTLAND TRAIL BLAZERS|0D 0H 35M 21S|SUNDAY 20 DECEMBER 2026 06:00:00 WIB(MAIN)∆
-- ⚠️ **[EVENT]** ∆CHARLOTTE HORNETSVSPORTLAND TRAIL BLAZERS|0D 0H 35M 21S|SUNDAY 20 DECEMBER 2026 06:00:00 WIB(BLV POCARI)∆
-- ⚠️ **[EVENT]** ∆GO AHEAD EAGLESVSCAU LAC BO AFC AJAX|0D 17H 20M 21S|SUNDAY 20 DECEMBER 2026 22:45:00 WIB(BLV AQUA)∆
-- ⚠️ **[EVENT]** ∆[BESOK 20:00 WIB]  38:35:20  PYRGOS AFC [VS]  PANTHRAKIKOS  [SVR-BHNS1]∆
+- ⚠️ **[EVENT]** ∆GO AHEAD EAGLESVSCAU LAC BO AFC AJAX|0D 16H 48M 17S|SUNDAY 20 DECEMBER 2026 22:45:00 WIB(BLV AQUA)∆
+- ⚠️ **[EVENT]** ∆[BESOK 20:00 WIB]  38:03:23  PYRGOS AFC [VS]  PANTHRAKIKOS  [SVR-BHNS1]∆
 -  **[TIME]** ∆[LIVE] RIO GRANDE VALLEY VIPERS VS MOTOR CITY CRUISE * LIGA G NBA (03:30 WIB * 20/12/2026) - BG∆ → Edmonton Oilers vs Utah Mammoth
+-  **[TIME]** ∆[LIVE] DELAWARE BLUE COATS VS MEMPHIS HUSTLE * LIGA G NBA (05:30 WIB * 20/12/2026) - BG∆ → Trofeo de Campeones Final: River Plate vs Belgrano
 -  **[KS]** ∆SCTV FHD 1∆ tidak cocok
 -  **[KS]** ∆SCTV FHD 2∆ tidak cocok
 -  **[KS]** ∆SCTV V+∆ tidak cocok
@@ -253,71 +253,42 @@
 -  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [04:12 WIB] [480P]∆ → South Dakota vs South Dakota State
 -  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [04:12 WIB] [480P]∆ → South Dakota vs South Dakota State
 -  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [04:12 WIB] [480P]∆ → South Dakota vs South Dakota State
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI SHI ∆ tidak cocok
--  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 1] | SPAIN PRIMERA LALIGA∆ tidak cocok
--  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 2] | SPAIN PRIMERA LALIGA∆ tidak cocok
--  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 3] | SPAIN PRIMERA LALIGA∆ tidak cocok
--  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 4] | SPAIN PRIMERA LALIGA∆ tidak cocok
--  **[KS]** ∆LIVE BOCHUM VS FC MAGDEBURG | GERMANY BUNDESLIGA 2∆ tidak cocok
--  **[KS]** ∆LIVE AS ROMA VS JUVENTUS [SERVER 1] | ITALY SERIE A∆ tidak cocok
--  **[KS]** ∆LIVE AS ROMA VS JUVENTUS [SERVER 2] | ITALY SERIE A∆ tidak cocok
--  **[KS]** ∆LIVE ALMERIA VS VALLADOLID | SPAIN LALIGA 2∆ tidak cocok
 -  **[KS]** ∆LIVE AROUCA VS CASA PIA | PORTUGAL PRIMEIRA LIGA∆ tidak cocok
--  **[KS]** ∆SIROKO GIJON BASKETBALL VS DPES-SUMIALKI CB CIUDAD DE MOSTOLES [VIP TES]∆ tidak cocok
 -  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 9 SESSION 2 [VIP TES]∆ tidak cocok
+-  **[KS]** ∆SIROKO GIJON BASKETBALL VS DPES-SUMIALKI CB CIUDAD DE MOSTOLES [VIP TES]∆ tidak cocok
 -  **[KS]** ∆CDEFF WOMEN VS SPORTIVA AZORES AIRLINES WOMEN [VIP TES]∆ tidak cocok
--  **[TIME]** ∆BASKETBALL WEST VIRGINIA VS WAKE FOREST [20 DEC 2026 03:30] [VIP TES]∆ → Edmonton Oilers vs Utah Mammoth
--  **[TIME]** ∆BASKETBALL WEST VIRGINIA VS WAKE FOREST [SVR2] [20 DEC 2026 03:30] [VIP TES]∆ → Edmonton Oilers vs Utah Mammoth
 -  **[TIME]** ∆BASKETBALL UNIVERSITY OF WISCONSIN VS AUBURN TIGERS [20 DEC 2026 04:00] [VIP TES]∆ → South Dakota vs South Dakota State
 -  **[TIME]** ∆BASKETBALL UNIVERSITY OF WISCONSIN VS AUBURN TIGERS [SVR2] [20 DEC 2026 04:00] [VIP TES]∆ → South Dakota vs South Dakota State
 -  **[TIME]** ∆BASKETBALL TEXAS A&M-CORPUS CHRISTI VS LAMAR [20 DEC 2026 04:30] [VIP TES]∆ → Sacramento State vs Fresno State
 -  **[TIME]** ∆BASKETBALL TEXAS A&M-CORPUS CHRISTI VS LAMAR [SVR2] [20 DEC 2026 04:30] [VIP TES]∆ → Sacramento State vs Fresno State
 -  **[TIME]** ∆BASKETBALL UNC ASHEVILLE VS MOREHEAD STATE [20 DEC 2026 04:30] [VIP TES]∆ → Sacramento State vs Fresno State
 -  **[TIME]** ∆BASKETBALL UNC ASHEVILLE VS MOREHEAD STATE [SVR2] [20 DEC 2026 04:30] [VIP TES]∆ → Sacramento State vs Fresno State
--  **[TIME]** ∆BASKET - LNB LIVE - JL BOURG VS SIG STRASBOURG [LNB] (20-12 02:30 WIB)∆ → JL Bourg vs Strasbourg
--  **[TIME]** ∆BASKET - ACB LIVE - FORCA LLEIDA VS BREOGAN [ACB] (20-12 03:00 WIB)∆ → Barcelona vs Real Sociedad
--  **[TIME]** ∆MOTOGP CHANNEL 1 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 2 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 3 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 4 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 5 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 6 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 7 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 8 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 9 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 10 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 11 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 12 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 13 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 14 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 15 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 16 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 17 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆MOTOGP CHANNEL 18 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆F1 CHANNEL 10 [20/12 05:16 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆FOOTBALL SV SPORTING VS SV LA FAMA [20 DEC 2026 05:30] [VIP TES]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆FOOTBALL SV SPORTING VS SV LA FAMA [SVR2] [20 DEC 2026 05:30] [VIP TES]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆BASKETBALL PURDUE UNIVERSITY VS COLORADO [20 DEC 2026 05:30] [VIP TES]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆BASKETBALL PURDUE UNIVERSITY VS COLORADO [SVR2] [20 DEC 2026 05:30] [VIP TES]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆BASKETBALL SAMFORD VS WOFFORD [20 DEC 2026 06:00] [VIP TES]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆BASKETBALL SAMFORD VS WOFFORD [SVR2] [20 DEC 2026 06:00] [VIP TES]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆BASKET - ACB LIVE - FORCA LLEIDA VS BREOGAN [ACB] (20-12 03:00 WIB)∆ → Forca Lleida vs Breogan
+-  **[TIME]** ∆MOTOGP CHANNEL 1 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 2 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 3 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 4 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 5 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 6 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 7 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 8 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 9 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 10 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 11 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 12 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 13 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 14 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 15 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 16 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 17 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆MOTOGP CHANNEL 18 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
+-  **[TIME]** ∆F1 CHANNEL 10 [20/12 05:50 WIB]∆ → Devin Haney vs Liam Paro: Prelims
 -  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CHARLOTTE HORNETS VS PORTLAND TRAIL BLAZERS∆ tidak cocok
 -  **[KS]** ∆INDONESIAN CHAMPIONSHIP - PERSIKU KUDUS VS PERSIKAD DEPOK∆ tidak cocok
 -  **[KS]** ∆INDONESIAN CHAMPIONSHIP - DELTRAS SIDOARJO VS KENDAL TORNADO FC∆ tidak cocok
@@ -339,7 +310,7 @@
 -  **[KS]** ∆SPANISH LA LIGA - CA OSASUNA VS VILLARREAL CF∆ tidak cocok
 -  **[KS]** ∆ITALIAN SERIE A - AS ROMA VS JUVENTUS∆ tidak cocok
 -  **[KS]** ∆SPANISH LA LIGA - FC BARCELONA VS REAL SOCIEDAD∆ tidak cocok
--  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [05:23 20-12-2026 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [05:57 20-12-2026 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
 -  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok
 -  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok
 -  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok
@@ -348,31 +319,26 @@
 -  **[KS]** ∆SEJARAH INDONESIA: KONFLIK SAMPIT DI KALIMATAN∆ tidak cocok
 -  **[KS]** ∆SPORTY-CAR-DREAMS-HIDDEN-COSTS!∆ tidak cocok
 -  **[KS]** ∆CHELSEA-REKRUT-PELATIH-BASKET-AIB-KURNIA_67∆ tidak cocok
--  **[TIME]** ∆FC AROUCA VS CASA PIA AC - PRIMEIRA LIGA [FT] (1-1) 03:30 WIB 20-12-2026∆ → Edmonton Oilers vs Utah Mammoth
 -  **[TIME]** ∆SV SPORTING VS SV LA FAMA [05:30 WIB 20/12/2026]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[KS]** ∆XUSOTE -- PDC: WORLD DARTS CHAMPIONSHIP 2027    LIVE∆ tidak cocok
 -  **[KS]** ∆OCWSPORT -- IL GIGANTE DI BREMAAA E' DIOO!! LA ROMA BULLIZZATA: ARRIVA IL BUITRE!! IL CONTENITORE!! COAS MILAN: GILA STAGIONE FINITA! RAMOS FANTASMA!!∆ tidak cocok
+-  **[KS]** ∆LAYTONSPORTSCARDS -- SATURDAY NIGHT GROUP BREAKS W/ LSC!∆ tidak cocok
 -  **[KS]** ∆IUDEXLIVE -- NACIONAL LIGA QUINTA PATIN∆ tidak cocok
--  **[KS]** ∆RETESPORT1042 -- NUOVO CANALE UFFICIALE| RETESPORT 104.2 FM LA RADIO DEI TIFOSI ROMANISTI IN TUTTO IL MONDO∆ tidak cocok
+-  **[KS]** ∆JUAKYNEN -- JUAKYTV 24H | SPORTCENTER∆ tidak cocok
 -  **[KS]** ∆CEREBROCULE -- HABLAMOS DEL BARCA Y DE LAS BOMBAS DE HUMO DEL MERCADO BARCA VS REAL SOCIEDAD LA LIGA∆ tidak cocok
+-  **[KS]** ∆COBRACARDS1 -- COBRA-SAMSTAG  UCC MERLIN  + BUNDESLIGA FLAGSHIP  + NBA HOOPS + F1 FINEST + CHRISTMAS BUNDLES+PERSONALS U.V.M.∆ tidak cocok
+-  **[KS]** ∆RETESPORT1042 -- NUOVO CANALE UFFICIALE| RETESPORT 104.2 FM LA RADIO DEI TIFOSI ROMANISTI IN TUTTO IL MONDO∆ tidak cocok
 -  **[KS]** ∆ROCKETLEAGUEDROPS247∆ tidak cocok
--  **[KS]** ∆FF16SHI KUANG ∆ tidak cocok
--  **[KS]** ∆NBAHUO LONG GUO ∆ tidak cocok
--  **[KS]** ∆XIAO HU YA -R5U4EXC5F1∆ tidak cocok
--  **[KS]** ∆NBAMI HOU TAO ∆ tidak cocok
--  **[KS]** ∆XIAO HU YA -EUF1MIT5EK∆ tidak cocok
 -  **[KS]** ∆CNFLYTU ∆ tidak cocok
--  **[KS]** ∆[LIVE 16M | SHIYOPI MEI RI PEI XIN GANBARU |  117]∆ tidak cocok
--  **[KS]** ∆HD LAURENBABECAMX [20 PEMBOKEP | 1588 FAVS]∆ tidak cocok
--  **[KS]** ∆HD ISA-ANBAR [12 PEMBOKEP | 13557 FAVS]∆ tidak cocok
--  **[KS]** ∆HD MISSCAROLSPH [9 PEMBOKEP | 7932 FAVS]∆ tidak cocok
--  **[KS]** ∆HD BABY_SSTEFF18 [9 PEMBOKEP | 1780 FAVS]∆ tidak cocok
--  **[KS]** ∆HD MARFIL_MILF1 [8 PEMBOKEP | 8858 FAVS]∆ tidak cocok
--  **[KS]** ∆HD FR MISSCECTITO13 [7 PEMBOKEP | 106392 FAVS]∆ tidak cocok
--  **[KS]** ∆HD VE GODDESS_BIGASSCOCK [5 PEMBOKEP | 20815 FAVS]∆ tidak cocok
--  **[KS]** ∆HD SIMONBANE01 [5 PEMBOKEP | 12873 FAVS]∆ tidak cocok
--  **[KS]** ∆SD SEXYAFRICANBADDIE [1 PEMBOKEP | 269 FAVS]∆ tidak cocok
--  **[KS]** ∆HD LONDONBADGIRL [0 PEMBOKEP | 16075 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD XXXCUTEMLSXXX [78 PEMBOKEP | 98221 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD LAURENBABECAMX [32 PEMBOKEP | 1628 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD ISA-ANBAR [13 PEMBOKEP | 13567 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD FR MISSCECTITO13 [11 PEMBOKEP | 106393 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD BABY_SSTEFF18 [11 PEMBOKEP | 1789 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD MISSCAROLSPH [7 PEMBOKEP | 7934 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD B1USHF1OWERR [6 PEMBOKEP | 5125 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD DELIGABY [5 PEMBOKEP | 4689 FAVS]∆ tidak cocok
+-  **[KS]** ∆HD SIMONBANE01 [1 PEMBOKEP | 12874 FAVS]∆ tidak cocok
+-  **[KS]** ∆SD SEXYAFRICANBADDIE [0 PEMBOKEP | 269 FAVS]∆ tidak cocok
 -  **[KS]** ∆SMART FM PEKANBARU∆ tidak cocok
 -  **[KS]** ∆ADITYA FM PEKANBARU∆ tidak cocok
 -  **[KS]** ∆RRI - PRO2 PEKANBARU∆ tidak cocok
@@ -381,10 +347,11 @@
 -  **[KS]** ∆MNC TRIJAYA 104.7 FM LANGSUNG∆ tidak cocok
 -  **[KS]** ∆RRI - PRO1 PEKANBARU∆ tidak cocok
 -  **[KS]** ∆MNC TRIJAYA MANDAILING NATAL LANGSUNG∆ tidak cocok
+-  **[KS]** ∆RRI - PRO4 PEKANBARU∆ tidak cocok
 -  **[KS]** ∆MNC TRIJAYA FM 87.6∆ tidak cocok
 -  **[KS]** ∆HAXNBAUER RADIO∆ tidak cocok
 -  **[KS]** ∆SPORTIFY - K-POP WORKOUT∆ tidak cocok
--  **[TIME]** ∆LINK TRUC TIEP SV SPORTING VS SV LA FAMA 05:30 NGAY 20/12 (05:30 - 20/12)∆ → Trofeo de Campeones Final: River Plate vs Belgrano
+-  **[TIME]** ∆[LIVE] LINK TRUC TIEP SV SPORTING VS SV LA FAMA 05:30 NGAY 20/12 (05:30 - 20/12)∆ → Trofeo de Campeones Final: River Plate vs Belgrano
 -  **[KS]** ∆[2. BUNDESLIGA] BOCHUM VS 1. FC MAGDEBURG | ALEMAN 1 (LA18)∆ tidak cocok
 -  **[KS]** ∆[2. BUNDESLIGA] BOCHUM VS 1. FC MAGDEBURG | ESPANOL 1 (LA18)∆ tidak cocok
 -  **[KS]** ∆[2. BUNDESLIGA] BOCHUM VS 1. FC MAGDEBURG | ESPANOL 2 (LA18)∆ tidak cocok
@@ -399,7 +366,8 @@
 -  **[KS]** ∆[2. BUNDESLIGA] ST. PAULI VS HERTHA BSC | FOX SPORTS 2 (TVF90)∆ tidak cocok
 -  **[KS]** ∆[2. BUNDESLIGA] ST. PAULI VS HERTHA BSC | FOX SPORTS 2 | OP2 (TVF90)∆ tidak cocok
 -  **[KS]** ∆[2. BUNDESLIGA] WOLFSBURG VS ARMINIA BIELEFELD | DISNEY+ (TVF90)∆ tidak cocok
--  **[KS]** ∆[BELGIUM CHALLENGER PRO LEAGUE] CLUB BRUGGE KV U23 VS FRANCS BORAINS (FAWA)∆ tidak cocok
+-  **[KS]** ∆[BASKETBALL] PORTLAND TRAIL BLAZERS VS. CHARLOTTE HORNETS 1 (SPRTSBITE)∆ tidak cocok
+-  **[KS]** ∆[BASKETBALL] PORTLAND TRAIL BLAZERS VS. CHARLOTTE HORNETS 2 (SPRTSBITE)∆ tidak cocok
 -  **[KS]** ∆[BELGIUM PRO LEAGUE] CHARLEROI VS GENK (FAWA)∆ tidak cocok
 -  **[KS]** ∆[BELGIUM PRO LEAGUE] LOMMEL SK VS RAAL LA LOUVIERE (FAWA)∆ tidak cocok
 -  **[KS]** ∆[BUNDESLIGA] AUGSBURG VS PADERBORN 1 (STRM85X)∆ tidak cocok
@@ -431,7 +399,6 @@
 -  **[KS]** ∆[BUNDESLIGA] RB LEIPZIG VS BORUSSIA DORTMUND | DISNEY+ (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[BUNDESLIGA] SCHALKE 04 VS BORUSSIA MONCHENGLADBACH | DISNEY + (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[BUNDESLIGA] UNION BERLIN VS HOFFENHEIM | DISNEY + (STRMXHD)∆ tidak cocok
--  **[KS]** ∆[CAF CHAMPIONS LEAGUE] MAGHREB FEZ VS HOROYA (FAWA)∆ tidak cocok
 -  **[KS]** ∆[CHAMPIONSHIP] BIRMINGHAM CITY VS WEST HAM UNITED 1 (STRM85X)∆ tidak cocok
 -  **[KS]** ∆[CHAMPIONSHIP] BIRMINGHAM CITY VS WEST HAM UNITED 2 (STRM85X)∆ tidak cocok
 -  **[KS]** ∆[CHAMPIONSHIP] BIRMINGHAM CITY VS WEST HAM UNITED 3 (STRM85X)∆ tidak cocok
@@ -458,8 +425,6 @@
 -  **[KS]** ∆[COPA DE FRANCIA] SAINT-PIERRE MILIZAC VS PSG | WIN SPORTS + (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[ENGLISH NATIONAL LEAGUE] TAMWORTH VS HARTLEPOOL (FAWA)∆ tidak cocok
 -  **[KS]** ∆[ENGLISH PREMIER LEAGUE] LIVERPOOL VS TOTTENHAM 2 (FAWA)∆ tidak cocok
--  **[KS]** ∆[ENGLISH PREMIER LEAGUE] LIVERPOOL VS TOTTENHAM 4 (FAWA)∆ tidak cocok
--  **[KS]** ∆[ENGLISH PREMIER LEAGUE] LIVERPOOL VS TOTTENHAM 5 (FAWA)∆ tidak cocok
 -  **[KS]** ∆[EREDIVISIE FEMENINA] AJAX VS FC UTRECHT | DSPORTS + (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[FIP PRO LEAGUE] BELGIUM VS NETHERLANDS | DISNEY+ (TVF90)∆ tidak cocok
 -  **[KS]** ∆[FRANCE PREMIERE LIGUE WOMEN] OL LYONNES W VS FLEURY 91 W (FAWA)∆ tidak cocok
@@ -570,10 +535,19 @@
 -  **[KS]** ∆[LIGA NACIONAL] MUNICIPAL VS XELAJU | FOX DEPORTES USA (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[MUNDIAL DE CLUBES] FINAL | DSPORTS 2 (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[MUNDIAL DE CLUBES] TERCER PUESTO | DSPORTS 2 (STRMXHD)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] ATLANTA HAWKS VS ORLANDO MAGI 2C (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] ATLANTA HAWKS VS ORLANDO MAGIC 1 (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] CHARLOTTE HORNETS VS PORTLAND TRAIL BLAZERS (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] CHARLOTTE HORNETS VS PORTLAND TRAIL BLAZERS 1 (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] DALLAS MAVERICKS VS CHICAGO BULLS 1 (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] DALLAS MAVERICKS VS CHICAGO BULLS 2 (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] DENVER NUGGETS VS LOS ANGELES LAKERS 1 (FAWA)∆ tidak cocok
+-  **[KS]** ∆[NBA BASKETBALL] DENVER NUGGETS VS LOS ANGELES LAKERS 2 (FAWA)∆ tidak cocok
 -  **[KS]** ∆[NBA] BLAZERS VS HORNETS 1 (STP)∆ tidak cocok
 -  **[KS]** ∆[NBA] BLAZERS VS HORNETS 1 (STRM85X)∆ tidak cocok
 -  **[KS]** ∆[NBA] BULLS VS MAVERICKS 1 (STP)∆ tidak cocok
 -  **[KS]** ∆[NBA] BULLS VS MAVERICKS 1 (STRM85X)∆ tidak cocok
+-  **[KS]** ∆[NBA] CHARLOTTE HORNETS VS PORTLAND TRAIL BLAZERS | INGLES 1 (LA18)∆ tidak cocok
 -  **[KS]** ∆[NBA] CHICAGO BULLS VS DALLAS MAVERICKS | NBA LEAGUE PASS 3 (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[NBA] DETROIT PISTONS VS BOSTON CELTICS | NBA LEAGUE PASS 8 (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[NBA] GOLDEN STATE WARRIORS VS MILWAUKEE BUCKS | NBA LEAGUE PASS 9 (STRMXHD)∆ tidak cocok
@@ -771,91 +745,88 @@
 -  **[KS]** ∆[TROFEO DE CAMPEONES] RIVER PLATE VS BELGRANO | TNT SPORTS (STRMXHD)∆ tidak cocok
 -  **[KS]** ∆[UNITED RUGBY CHAMPIONSHIP] CONNACHT VS EDINBURGH (FAWA)∆ tidak cocok
 -  **[KS]** ∆[UNITED RUGBY CHAMPIONSHIP] SHARKS VS BULLS (FAWA)∆ tidak cocok
--  **[TIME]** ∆ SPANISH LA LIGA  RC DEPORTIVO [VS] REAL MADRID [03:00 WIB 21/12/2026] [SVR-BHNS 1] ∆ → Barcelona vs Real Sociedad
--  **[TIME]** ∆ SPANISH LA LIGA  RC DEPORTIVO [VS] REAL MADRID [03:00 WIB 21/12/2026] [SVR-BHNS 2] ∆ → Barcelona vs Real Sociedad
+-  **[TIME]** ∆ SPANISH LA LIGA  RC DEPORTIVO [VS] REAL MADRID [03:00 WIB 21/12/2026] [SVR-BHNS 1] ∆ → Forca Lleida vs Breogan
+-  **[TIME]** ∆ SPANISH LA LIGA  RC DEPORTIVO [VS] REAL MADRID [03:00 WIB 21/12/2026] [SVR-BHNS 2] ∆ → Forca Lleida vs Breogan
 -  **[KS]** ∆OLYMPIACOS PIRAEUS VS AEK ATHENS [LIVE] -- GREEK SUPER LEAGUE (SERVER 1)∆ tidak cocok
 -  **[TIME]** ∆CLUB NXT VS FRANCS BORAINS [TGL 20/12 02:00 WIB] -- BELGIAN CHALLENGER PRO LEAGUE (SERVER 1)∆ → Nick Ball vs Anthony Cacace
--  **[TIME]** ∆FC BASEL 1893 VS FC ZURICH [TGL 20/12 02:30 WIB] -- SWITZERLAND SUPER LEAGUE (SERVER 1)∆ → JL Bourg vs Strasbourg
--  **[TIME]** ∆VFL BOCHUM 1848 VS 1. FC MAGDEBURG [TGL 20/12 02:30 WIB] -- GERMAN BUNDESLIGA 2 (SERVER 1)∆ → JL Bourg vs Strasbourg
--  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD [TGL 20/12 03:00 WIB] -- SPANISH LA LIGA (SERVER 1)∆ → Barcelona vs Real Sociedad
--  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD [TGL 20/12 03:00 WIB] -- SPANISH LA LIGA (SERVER 2)∆ → Barcelona vs Real Sociedad
+-  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD [TGL 20/12 03:00 WIB] -- SPANISH LA LIGA (SERVER 1)∆ → Forca Lleida vs Breogan
+-  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD [TGL 20/12 03:00 WIB] -- SPANISH LA LIGA (SERVER 2)∆ → Forca Lleida vs Breogan
 -  **[TIME]** ∆FC AROUCA VS CASA PIA AC [TGL 20/12 03:30 WIB] -- PORTUGUESE PRIMERIA LIGA (SERVER 1)∆ → Edmonton Oilers vs Utah Mammoth
--  **[TIME]** ∆CHELSEA VS ASTON VILLA [TGL 22/12 03:00 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 2)∆ → Barcelona vs Real Sociedad
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP1 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP2 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP3 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP4 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP5 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP6 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP7 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP8 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP9 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP10 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP11 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP12 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP13 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP14 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP15 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP16 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP17 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP18 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP19 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP20 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP21 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP22 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP23 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP24 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP25 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP26 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP27 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP28 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP29 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP30 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP31 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP32 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP33 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP34 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP35 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP36 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP37 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP38 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP39 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP40 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP41 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP42 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP43 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP44 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP45 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP46 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP47 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP48 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP49 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP50 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP51 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP52 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP53 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP54 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP55 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP56 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP57 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP58 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP59 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP60 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP61 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP62 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP63 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP64 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP65 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP66 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP67 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP68 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP69 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP70 [05:23:49 WIB]∆ → Trofeo de Campeones Final: River Plate vs Belgrano
--  **[TIME]** ∆03:00 WIB FC BARCELONA VS REAL SOCIEDAD | FOOTBALL | DAZN SPORTS - AQ | SVR-BHNS0∆ → Barcelona vs Real Sociedad
--  **[TIME]** ∆03:00 WIB ALMERIA VS REAL VALLADOLID | FOOTBALL | LALIGA HYPERMOTION | SVR-BHNS0∆ → Barcelona vs Real Sociedad
+-  **[TIME]** ∆CHELSEA VS ASTON VILLA [TGL 22/12 03:00 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 2)∆ → Forca Lleida vs Breogan
+-  **[TIME]** ∆CHARLOTTE HORNETSVSPORTLAND TRAIL BLAZERS|0D 0H 3M 17S|SUNDAY 20 DECEMBER 2026 06:00:00 WIB(BLV POCARI)∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP1 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP2 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP3 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP4 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP5 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP6 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP7 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP8 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP9 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP10 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP11 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP12 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP13 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP14 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP15 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP16 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP17 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP18 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP19 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP20 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP21 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP22 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP23 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP24 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP25 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP26 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP27 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP28 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP29 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP30 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP31 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP32 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP33 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP34 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP35 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP36 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP37 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP38 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP39 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP40 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP41 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP42 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP43 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP44 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP45 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP46 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP47 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP48 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP49 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP50 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP51 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP52 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP53 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP54 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP55 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP56 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP57 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP58 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP59 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP60 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP61 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP62 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP63 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP64 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP65 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP66 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP67 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP68 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP69 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
+-  **[TIME]** ∆THE DIVINE CHILD YUANBAO EP70 [05:57:32 WIB]∆ → Charlotte Hornets vs Portland Trail Blazers
 -  **[TIME]** ∆04:49 WIB REGATAS LIMA VS CIRCOLO SPORTIVO ITALIANOVOLLYBRE | SVR-BHNS0∆ → Philadelphia Eagles vs Seattle Seahawks
--  **[KS]** ∆ROMA VS. JUVENTUS  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
 -  **[KS]** ∆WINTER SHOWCASE: OSCEOLA MAGIC VS. MAINE CELTICS  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
+-  **[KS]** ∆WINTER SHOWCASE: DELAWARE BLUE COATS VS. MEMPHIS HUSTLE  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
 -  **[KS]** ∆DAY 2" TVG-LOGO="HTTP://SVR-BHNS02.CHANNELL.MY.ID/EVENT/EVENT14/PRIME.PHP?YHJHS=AHR0CHM6LY9PBWFNZXMTBMEUC3NSLWLTYWDLCY1HBWF6B24UY29TL2LTYWDLCY9XL0JXX01FRELBWF9BVKLGX01FQVNVUKVNRU5UXZEZMDY2OTYTVDQVAW1HZ2VZL1MVBGUTDGFYZ2V0LWLTYWDLCY1WCM9KL2FTEM4XLMR2LMD0AS40ZJJLYZNJYY1LOTQ5LTRKNWQTYJG1ZS01MZC2ZWUZODM5NZKVMI9CT1HBULQTMTZYOS9LBI1VUY5FVVIXOTIWLTEWODBFQ0XZJTDDMTKYMC0XMDGWJTDDL0CVYNVUZGXLL0JVDHRVBVJPZ2H0Q2FYZEDYYWRPZW50MTZ4OS5WBMCTL0CVMDEVZGLNAXRHBC92AWRLBY9TZXJJAC9ZDWJZL2JLBMVMAXQTAWQVYS1ML2ZYZWV3AXROYWRZL2XVZ29ZL2NOYW5UZWXZLWXVZ28TD2HPDGUUCG5NJTDDMC0WLTE5MJATMTA4MCSWLTATMTKYMC0XMDGWKZE1NZGTODQ3LTI2MY0XNTZFA3YWNTM0OTHMNJJKMJE4MDNMZMNIZJI4ZGEYMZRJZMU5ZL9TWDYYNF9GTWPWZ18UANBLZW" GROUP-TITLE="LIVE EVENT: PRIME SPORTS",ROCKSTAR ENERGY OPEN-BRECKENRIDGE. DAY 2  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
 -  **[KS]** ∆SIMON FRASER VS COLORADO SCHOOL OF MINES - MEN'S BASKETBALL  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
 -  **[KS]** ∆KANSAS CITY COMETS VS. LEHIGH VALLEY SPIRITS  | PRIME SPORTS | SVR-BHNS0∆ tidak cocok
