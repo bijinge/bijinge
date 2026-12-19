@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui:** 20-12-2026 02:52 WIB
+**Diperbarui:** 20-12-2026 03:21 WIB
 
 ### LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok
@@ -13,13 +13,13 @@
 - ⚠️ **[EVENT]** ∆BASKETBALL - CBA: GUANGDONG VS BEIJING ROYAL FIGHTERS [18:35 19/12/26]∆
 - ⚠️ **[EVENT]** ∆DARTS PDC WORLD CHAMPIONSHIP - 02/12/2026 02:15∆
 - ⚠️ **[EVENT]** ∆[20-12-2026] (11:30 WIB) PUTRA: SQUAD 180 VS SATRIA VC MOJOKERTO - LIVOLI DIVISI 1∆
-- ⚠️ **[BASI]** ∆[LIVE] DRAGONS RHONDORF VS. AHORN CAMP BASKETS [00:45 WIB 20-12-2026]∆
-- ⚠️ **[EVENT]** ∆[LIVE] EN BASKETS SCHWELM VS. LOK BERNAU [01:15 WIB 20-12-2026]∆
-- ⚠️ **[EVENT]** ∆[LIVE] ESSEN - REGIONSLIGA MANNER (ESSEN 2026/27) [01:15 WIB 20-12-2026]∆
+- ⚠️ **[BASI]** ∆[LIVE] EN BASKETS SCHWELM VS. LOK BERNAU [01:15 WIB 20-12-2026]∆
 - ⚠️ **[EVENT]** ∆ESPORTS PLAY & PRO [08:30 - 09:00]∆
 - ⚠️ **[EVENT]** ∆MAKMUR JAYA ESPORTS [10:00 - 11:00]∆
 - ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [18:30 - 19:00]∆
 - ⚠️ **[EVENT]** ∆RYVEX ESPORTS VS CLOUD RISING [11:00 WIB 21/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [14:15 19/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [14:16 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆LEARNING PHOSANI WITH OBLIGATOR | DOOM??| VIBES | NEED TEAMS FOR TRIO CMS/TFA/TOB/NEX [11:11 19/12/2026]∆
 - ⚠️ **[EVENT]** ∆B8 ESPORTS V WBT | DAY 5 | DRACULAN SEASON 8 [11:24 19/12/2026]∆
 -  **[KS]** ∆ODISHA MASTERS 2026 BADMINTON LIVE SCORE [SPORTS STATS] [VIP TES]∆ tidak cocok
@@ -53,79 +53,15 @@
 -  **[KS]** ∆BARU DEBUT LANGSUNG MAKAN KORBAN! SEKALI LOMPAT HEADSHOT BOY ARNEZ TRENDING DI LIGA VOLI KOREA [GALERI TIMNAS] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆BOY ARNEZ PENUHI SELURUH TV DI NEGRI GINGSENG [GLADISPORT] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆ANIME CHAMPIONS X MSNOEMPATHYTTV SIMULCAST EP 39 [NOEMPATHYTTVYT] [VIP TES]∆ tidak cocok
--  **[TIME]** ∆[LIVE] SIOUX FALLS SKYFORCE VS WINDY CITY BULLS * LIGA G NBA (00:30 WIB * 20/12/2026) - BG∆ → Liverpool vs Tottenham Hotspur
--  **[TIME]** ∆[LIVE] EVOLUTION GREEN AVERSA VS VIRTUS VOLLEY FANO * SERIE A2 (00:30 WIB * 20/12/2026) - BG∆ → Liverpool vs Tottenham Hotspur
--  **[TIME]** ∆[LIVE] SUR SEEDS EL EJIDO FS VS QUESOS EL HIDALGO MANZANARES * LIGA PRIME FUTSAL (02:30 WIB * 20/12/2026) - BG∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆[LIVE] BRESCIA W VS CHIERI '76 W * SERIE A1 WANITA (02:30 WIB * 20/12/2026) - BG∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆[LIVE] REGGIO EMILIA VS PINETO * SERIE A2 (02:30 WIB * 20/12/2026) - BG∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆[LIVE] AS ROMA VS JUVENTUS FC * SERIE A (02:45 WIB * 20/12/2026) - BG∆ → Connacht vs Edinburgh
--  **[KS]** ∆SCTV FHD 1∆ tidak cocok
--  **[KS]** ∆SCTV FHD 2∆ tidak cocok
--  **[KS]** ∆SCTV V+∆ tidak cocok
 -  **[KS]** ∆SCTV HD∆ tidak cocok
 -  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok
--  **[KS]** ∆RCTI (V+B)∆ tidak cocok
--  **[KS]** ∆RCTI (R+B)∆ tidak cocok
--  **[KS]** ∆RCTI FHD 1∆ tidak cocok
--  **[KS]** ∆RCTI FHD 2∆ tidak cocok
 -  **[KS]** ∆RCTI (RCTI+)∆ tidak cocok
 -  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok
--  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok
--  **[KS]** ∆INDOSIAR V+∆ tidak cocok
--  **[KS]** ∆INDOSIAR (1)∆ tidak cocok
--  **[KS]** ∆INDOSIAR FHD∆ tidak cocok
--  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok
 -  **[KS]** ∆INDOSIAR HD∆ tidak cocok
 -  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok
--  **[KS]** ∆MNCTV - FHD∆ tidak cocok
--  **[KS]** ∆MNC TV (V+)∆ tidak cocok
--  **[KS]** ∆MNC TV (R+B)∆ tidak cocok
 -  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok
 -  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok
 -  **[KS]** ∆TVRI SPORT [VIP TES]∆ tidak cocok
--  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok
--  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok
--  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok
--  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok
--  **[KS]** ∆WELLBEING TV∆ tidak cocok
--  **[KS]** ∆SPORT FISHING TV∆ tidak cocok
--  **[KS]** ∆SPOTV∆ tidak cocok
--  **[KS]** ∆BEINSPORTS 1∆ tidak cocok
--  **[KS]** ∆BEINSPORTS 2∆ tidak cocok
--  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok
--  **[KS]** ∆SPOTV 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
--  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok
--  **[KS]** ∆T SPORTS 7∆ tidak cocok
--  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok
--  **[KS]** ∆FIGHT SPORTS∆ tidak cocok
--  **[KS]** ∆TNT SPORTS 2∆ tidak cocok
--  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok
--  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok
--  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok
--  **[KS]** ∆F1 TV∆ tidak cocok
--  **[KS]** ∆TNT SPORT 2∆ tidak cocok
--  **[KS]** ∆SPOTV 2∆ tidak cocok
--  **[KS]** ∆SPORTSTARS∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 3∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
--  **[KS]** ∆SPOTV 1∆ tidak cocok
--  **[KS]** ∆SPOTV 1∆ tidak cocok
--  **[KS]** ∆SPORTSTARS∆ tidak cocok
--  **[KS]** ∆WLGAMING ESPORTS VS TEAM PHANTASMA∆ tidak cocok
 -  **[KS]** ∆SPOTV 2 (VISION+)∆ tidak cocok
 -  **[KS]** ∆FIGHT SPORTS (VISION+)∆ tidak cocok
 -  **[KS]** ∆SPORTSTARS∆ tidak cocok
@@ -152,10 +88,16 @@
 -  **[KS]** ∆SPORTSTARS 1 (V+)∆ tidak cocok
 -  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok
 -  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok
+-  **[KS]** ∆SPOTV (V+)∆ tidak cocok
 -  **[KS]** ∆SPOTV 2 (V+)∆ tidak cocok
 -  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok
 -  **[KS]** ∆MOTOGP∆ tidak cocok
+-  **[KS]** ∆F1 TV∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS XTRA∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 1 (VISION+)∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 2 (VISION+)∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 3 (VISION+)∆ tidak cocok
@@ -172,6 +114,7 @@
 -  **[KS]** ∆TSN SPORTS 3∆ tidak cocok
 -  **[KS]** ∆TSN SPORTS 4∆ tidak cocok
 -  **[KS]** ∆TNT SPORTS 1∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 2∆ tidak cocok
 -  **[KS]** ∆TNT SPORTS 3∆ tidak cocok
 -  **[KS]** ∆TNT SPORTS 4∆ tidak cocok
 -  **[KS]** ∆TSN SPORTS 5∆ tidak cocok
@@ -181,7 +124,10 @@
 -  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
 -  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
+-  **[KS]** ∆SPORTSTARS∆ tidak cocok
 -  **[KS]** ∆SPORTSTARS 2∆ tidak cocok
+-  **[KS]** ∆SPOTV∆ tidak cocok
+-  **[KS]** ∆SPOTV 2∆ tidak cocok
 -  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok
 -  **[KS]** ∆NFL CHANNEL∆ tidak cocok
 -  **[KS]** ∆WEDOSPORTS∆ tidak cocok
@@ -197,66 +143,68 @@
 -  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok
 -  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok
 -  **[KS]** ∆TVRI SPORT∆ tidak cocok
--  **[TIME]** ∆BERKANE VS SIMBA [AFRIKA: LIGA CHAMPIONS CAF] [02:00 WIB] [480P]∆ → Hamburg vs Gummersbach
--  **[TIME]** ∆MAGHREB FEZ VS HOROYA [AFRIKA: LIGA CHAMPIONS CAF] [02:00 WIB] [480P]∆ → Hamburg vs Gummersbach
--  **[TIME]** ∆MAGHREB FEZ VS HOROYA [AFRIKA: LIGA CHAMPIONS CAF] [02:00 WIB] [480P]∆ → Hamburg vs Gummersbach
--  **[TIME]** ∆BOCHUM VS MAGDEBURG [JERMAN: 2. BUNDESLIGA] [02:29 WIB] [480P]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆BOCHUM VS MAGDEBURG [JERMAN: 2. BUNDESLIGA] [02:29 WIB] [480P]∆ → Reggio Emilia vs Pineto
+-  **[TIME]** ∆BOCHUM VS MAGDEBURG [JERMAN: 2. BUNDESLIGA] [02:30 WIB] [480P]∆ → Reggio Emilia vs Pineto
+-  **[TIME]** ∆BOCHUM VS MAGDEBURG [JERMAN: 2. BUNDESLIGA] [02:30 WIB] [480P]∆ → Reggio Emilia vs Pineto
 -  **[TIME]** ∆CHARLEROI VS GENK [BELGIA: LIGA JUPILER] [02:44 WIB] [480P]∆ → Connacht vs Edinburgh
 -  **[TIME]** ∆CHARLEROI VS GENK [BELGIA: LIGA JUPILER] [02:44 WIB] [480P]∆ → Connacht vs Edinburgh
 -  **[TIME]** ∆AS ROMA VS JUVENTUS [ITALIA: SERIE A] [02:44 WIB] [480P]∆ → Connacht vs Edinburgh
 -  **[TIME]** ∆AS ROMA VS JUVENTUS [ITALIA: SERIE A] [02:44 WIB] [480P]∆ → Connacht vs Edinburgh
 -  **[TIME]** ∆AS ROMA VS JUVENTUS [ITALIA: SERIE A] [02:44 WIB] [480P]∆ → Connacht vs Edinburgh
+-  **[TIME]** ∆ALMERIA VS VALLADOLID [SPANYOL: LALIGA2] [03:00 WIB] [480P]∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆BERKANE VS SIMBA [AFRIKA: LIGA CHAMPIONS CAF] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆BARCELONA VS REAL SOCIEDAD [SPANYOL: LALIGA] [03:03 WIB] [720P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MAGHREB FEZ VS HOROYA [AFRIKA: LIGA CHAMPIONS CAF] [03:04 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MAGHREB FEZ VS HOROYA [AFRIKA: LIGA CHAMPIONS CAF] [03:04 WIB] [480P]∆ → Rochester Americans vs Hamilton Hammers
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE DUO GUAN SHI KE ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NAN DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHUANG DA ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU NU DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU SHI YU QI JING DIAN CHANG CI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
 -  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU CHEN YU FEI JING DIAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU HUN SHUANG ZHUAN CHANG ∆ tidak cocok
--  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LI ZONG WEI JING DIAN ZHUAN CHANG ∆ tidak cocok
--  **[KS]** ∆LIVE ALVERCA VS GIL VICENTE | PORTUGAL PRIMEIRA LIGA∆ tidak cocok
--  **[KS]** ∆LIVE AE KIFISIA FC VS ATROMITOS | GREECE SUPER LEAGUE∆ tidak cocok
+-  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 1] | SPAIN PRIMERA LALIGA∆ tidak cocok
+-  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 2] | SPAIN PRIMERA LALIGA∆ tidak cocok
+-  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 3] | SPAIN PRIMERA LALIGA∆ tidak cocok
+-  **[KS]** ∆LIVE BARCELONA VS REAL SOCIEDAD [SERVER 4] | SPAIN PRIMERA LALIGA∆ tidak cocok
 -  **[KS]** ∆LIVE BOCHUM VS FC MAGDEBURG | GERMANY BUNDESLIGA 2∆ tidak cocok
--  **[KS]** ∆LIVE BASEL VS ZURICH | SWISS SUPER LEAGUE∆ tidak cocok
 -  **[KS]** ∆LIVE AS ROMA VS JUVENTUS [SERVER 1] | ITALY SERIE A∆ tidak cocok
 -  **[KS]** ∆LIVE AS ROMA VS JUVENTUS [SERVER 2] | ITALY SERIE A∆ tidak cocok
--  **[KS]** ∆VALENCIA BASKET VS OSES CONSTRUCCION [VIP TES]∆ tidak cocok
--  **[KS]** ∆BALONCESTO FUENLABRADA VS PALMER BASKET [VIP TES]∆ tidak cocok
+-  **[KS]** ∆LIVE ALMERIA VS VALLADOLID | SPAIN LALIGA 2∆ tidak cocok
+-  **[KS]** ∆CIUDAD MOLINA BASKET VS AMICS CASTELL [VIP TES]∆ tidak cocok
 -  **[KS]** ∆RIA VS LOGROBASKET LOGI7 [VIP TES]∆ tidak cocok
+-  **[KS]** ∆VALENCIA BASKET VS OSES CONSTRUCCION [VIP TES]∆ tidak cocok
 -  **[KS]** ∆BASKET CARTAGENA VS SOL GIRON [VIP TES]∆ tidak cocok
 -  **[KS]** ∆RENAISSANCE DE BERKANE VS SIMBA SPORTS CLUB [VIP TES]∆ tidak cocok
 -  **[KS]** ∆DERTHONA BASKET VS SCAFATI BASKET [VIP TES]∆ tidak cocok
+-  **[KS]** ∆SIROKO GIJON BASKETBALL VS DPES-SUMIALKI CB CIUDAD DE MOSTOLES [VIP TES]∆ tidak cocok
 -  **[KS]** ∆WORLD DARTS CHAMPIONSHIP VS DAY 9 SESSION 2 [VIP TES]∆ tidak cocok
--  **[TIME]** ∆BASKETBALL MEDI BAYREUTH VS EISBAREN BREMERHAVEN [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL MEDI BAYREUTH VS EISBAREN BREMERHAVEN [SVR2] [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
+-  **[KS]** ∆RC SPORTING CHARLEROI VS RACING GENK [VIP TES]∆ tidak cocok
 -  **[TIME]** ∆BASKETBALL KK KRKA VS KK CEDEVITA OLIMPIJA [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
 -  **[TIME]** ∆BASKETBALL KK KRKA VS KK CEDEVITA OLIMPIJA [SVR2] [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL DRAGONS RHONDORF VS BIS BASKETS SPEYER [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL DRAGONS RHONDORF VS BIS BASKETS SPEYER [SVR2] [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL NEUSTADT VS ISERLOHN [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL NEUSTADT VS ISERLOHN [SVR2] [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL SC RIST WEDEL VS SG BRAUNSCHWEIG [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
--  **[TIME]** ∆BASKETBALL SC RIST WEDEL VS SG BRAUNSCHWEIG [SVR2] [20 DEC 2026 01:00] [VIP TES]∆ → Florida Panthers vs Calgary Flames
 -  **[TIME]** ∆BASKETBALL KOBLENZ VS ETB MINERS [20 DEC 2026 01:30] [VIP TES]∆ → Ascoli vs Modena
 -  **[TIME]** ∆BASKETBALL KOBLENZ VS ETB MINERS [SVR2] [20 DEC 2026 01:30] [VIP TES]∆ → Ascoli vs Modena
 -  **[TIME]** ∆BASKETBALL ARTLAND DRAGONS VS HAKRO MERLINS CRAILSHEIM [20 DEC 2026 01:30] [VIP TES]∆ → Ascoli vs Modena
@@ -285,32 +233,40 @@
 -  **[TIME]** ∆BASKETBALL PALLACANESTRO CANTU VS TRENTO [SVR2] [20 DEC 2026 02:30] [VIP TES]∆ → Reggio Emilia vs Pineto
 -  **[TIME]** ∆FOOTBALL RC SPORTING CHARLEROI VS RACING GENK [20 DEC 2026 02:45] [VIP TES]∆ → Connacht vs Edinburgh
 -  **[TIME]** ∆FOOTBALL RC SPORTING CHARLEROI VS RACING GENK [SVR2] [20 DEC 2026 02:45] [VIP TES]∆ → Connacht vs Edinburgh
+-  **[TIME]** ∆BASKETBALL BEIRUT CLUB VS SAGESSE AL HEKMEH BEIRUT [20 DEC 2026 02:45] [VIP TES]∆ → Connacht vs Edinburgh
+-  **[TIME]** ∆BASKETBALL BEIRUT CLUB VS SAGESSE AL HEKMEH BEIRUT [SVR2] [20 DEC 2026 02:45] [VIP TES]∆ → Connacht vs Edinburgh
+-  **[TIME]** ∆BASKETBALL LLEIDA VS RIO BREOGAN [20 DEC 2026 03:00] [VIP TES]∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆BASKETBALL LLEIDA VS RIO BREOGAN [SVR2] [20 DEC 2026 03:00] [VIP TES]∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆BASKETBALL CAXIAS DO SUL VS SAO JOSE [20 DEC 2026 03:00] [VIP TES]∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆BASKETBALL CAXIAS DO SUL VS SAO JOSE [SVR2] [20 DEC 2026 03:00] [VIP TES]∆ → Stade Francais Paris vs Stade Toulousain
 -  **[TIME]** ∆BASKET - ACB LIVE - UNICAJA VS JOVENTUT BADALONA [ACB] (20-12 01:30 WIB)∆ → Ascoli vs Modena
--  **[TIME]** ∆BASKET - LEGA A LIVE - UDINE VS BC ROMA [LEGA A] (20-12 02:00 WIB)∆ → Hamburg vs Gummersbach
 -  **[TIME]** ∆BASKET - BBL LIVE - WURZBURGER KICKERS VS SYNTAINICS MBC [BBL] (20-12 02:00 WIB)∆ → Hamburg vs Gummersbach
+-  **[TIME]** ∆BASKET - LEGA A LIVE - UDINE VS BC ROMA [LEGA A] (20-12 02:00 WIB)∆ → Hamburg vs Gummersbach
 -  **[TIME]** ∆BASKET - LEGA A LIVE - TORTONA VS SCAFATI [LEGA A] (20-12 02:00 WIB)∆ → Hamburg vs Gummersbach
 -  **[TIME]** ∆BASKET - LNB LIVE - JL BOURG VS SIG STRASBOURG [LNB] (20-12 02:30 WIB)∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 1 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 2 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 3 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 4 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 5 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 6 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 7 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 8 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 9 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 10 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 11 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 12 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 13 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 14 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 15 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 16 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 17 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆MOTOGP CHANNEL 18 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
--  **[TIME]** ∆F1 CHANNEL 10 [20/12 02:35 WIB]∆ → Reggio Emilia vs Pineto
+-  **[TIME]** ∆BASKET - ACB LIVE - FORCA LLEIDA VS BREOGAN [ACB] (20-12 03:00 WIB)∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆MOTOGP CHANNEL 1 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 2 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 3 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 4 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 5 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 6 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 7 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 8 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 9 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 10 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 11 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 12 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 13 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 14 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 15 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 16 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 17 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆MOTOGP CHANNEL 18 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
+-  **[TIME]** ∆F1 CHANNEL 10 [20/12 03:07 WIB]∆ → Rochester Americans vs Hamilton Hammers
 -  **[KS]** ∆[LIVE] ITALIAN SERIE A - AS ROMA VS JUVENTUS∆ tidak cocok
--  **[KS]** ∆[STANDBY] SPANISH LA LIGA - FC BARCELONA VS REAL SOCIEDAD∆ tidak cocok
+-  **[KS]** ∆[LIVE] SPANISH LA LIGA - FC BARCELONA VS REAL SOCIEDAD∆ tidak cocok
+-  **[KS]** ∆[STANDBY] NATIONAL BASKETBALL ASSOCIATION - CHARLOTTE HORNETS VS PORTLAND TRAIL BLAZERS∆ tidak cocok
 -  **[KS]** ∆INDONESIAN CHAMPIONSHIP - DE RED FC VS PERSELA LAMONGAN∆ tidak cocok
 -  **[KS]** ∆INDONESIAN CHAMPIONSHIP - PERSIKU KUDUS VS PERSIKAD DEPOK∆ tidak cocok
 -  **[KS]** ∆INDONESIAN CHAMPIONSHIP - DELTRAS SIDOARJO VS KENDAL TORNADO FC∆ tidak cocok
@@ -330,9 +286,9 @@
 -  **[KS]** ∆BUNDESLIGA - RB LEIPZIG VS BORUSSIA DORTMUND∆ tidak cocok
 -  **[KS]** ∆ENGLISH PREMIER LEAGUE - LIVERPOOL VS TOTTENHAM HOTSPUR∆ tidak cocok
 -  **[KS]** ∆SPANISH LA LIGA - CA OSASUNA VS VILLARREAL CF∆ tidak cocok
--  **[TIME]** ∆RENAISSANCE DE BERKANE VS SIMBA SPORTS CLUB [TES VIP] [02:51 20-12-2026 WIB]∆ → Connacht vs Edinburgh
--  **[TIME]** ∆AL-RAYYAN SPORTS CLUB VS AL WAHDA(UAE) [TES VIP] [02:51 20-12-2026 WIB]∆ → Connacht vs Edinburgh
--  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [02:51 20-12-2026 WIB]∆ → Connacht vs Edinburgh
+-  **[TIME]** ∆RC SPORTING CHARLEROI VS RACING GENK [TES VIP] [03:19 20-12-2026 WIB]∆ → Edmonton Oilers vs Utah Mammoth
+-  **[TIME]** ∆RENAISSANCE DE BERKANE VS SIMBA SPORTS CLUB [TES VIP] [03:19 20-12-2026 WIB]∆ → Edmonton Oilers vs Utah Mammoth
+-  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [03:19 20-12-2026 WIB]∆ → Edmonton Oilers vs Utah Mammoth
 -  **[TIME]** ∆[20-12-2026] (02:25 WIB) BANCA VALSABBINA MILLENIUM BRESCIA VS REALE MUTUA FENERA CHIERI '76 - ITALIAN WOMEN'S VOLLEYBALL SERIE A1∆ → Reggio Emilia vs Pineto
 -  **[TIME]** ∆[LIVE] FOR FREE ! HANDBALL MANNER REGIONALLIGA NORDRHEIN BTB AACHEN	- HC WEIDEN [01:50 WIB 20-12-2026]∆ → Ambri-Piotta vs Zurich
 -  **[KS]** ∆DEWAN PERWAKILAN MOBILE LEGENDS : TOP LINE KERJA DI ESPORTS CUMA DI EVOS∆ tidak cocok
@@ -343,22 +299,23 @@
 -  **[KS]** ∆SEJARAH INDONESIA: KONFLIK SAMPIT DI KALIMATAN∆ tidak cocok
 -  **[KS]** ∆SPORTY-CAR-DREAMS-HIDDEN-COSTS!∆ tidak cocok
 -  **[KS]** ∆CHELSEA-REKRUT-PELATIH-BASKET-AIB-KURNIA_67∆ tidak cocok
--  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD - LA LIGA [NS] (0-0) 03:00 WIB 20-12-2026∆ → Stade Francais Paris vs Stade Toulousain
+-  **[TIME]** ∆FC BARCELONA VS REAL SOCIEDAD - LA LIGA [LIVE] (2-0) 03:00 WIB 20-12-2026∆ → Stade Francais Paris vs Stade Toulousain
 -  **[KS]** ∆CUSESPORTSTALK -- 'CUSE GAMEDAY: SYRACUSE VS. PROVIDENCE BASKETBALL POSTGAME SHOW 12-19-26∆ tidak cocok
+-  **[KS]** ∆KINGCAP702 -- KINGCAPSPORTS LIVE∆ tidak cocok
+-  **[KS]** ∆ZENITH9GAMING -- BARCELONA VS REAL SOCIEDAD | LIGA ESPANOLA 2026 SIMULACION & GAMEPLAY∆ tidak cocok
+-  **[KS]** ∆UBIETOO -- JORNADA 17 DE LALIGA -  FC BARCELONA [VS] REAL SOCIEDAD  !LIBRO !DISCORD !SUB∆ tidak cocok
 -  **[KS]** ∆XUSOTE -- PDC: WORLD DARTS CHAMPIONSHIP 2027    LIVE∆ tidak cocok
 -  **[KS]** ∆TVBADEN1 -- 3. LIGA WEST: TV BADEN - TK HANNOVER∆ tidak cocok
--  **[KS]** ∆VCGREIFSWALD -- 3.LIGA HERREN: VC GREIFSWALD 1 VS. TSGL SCHONEICHE∆ tidak cocok
+-  **[KS]** ∆SHANE_GOONER -- ROMA V JUVENTUSLIVE SERIE A WATCH-ALONGMASSIVE GAME∆ tidak cocok
 -  **[KS]** ∆IUDEXLIVE -- NACIONAL LIGA QUINTA PATIN∆ tidak cocok
+-  **[KS]** ∆VCGREIFSWALD -- 3.LIGA HERREN: VC GREIFSWALD 1 VS. TSGL SCHONEICHE∆ tidak cocok
 -  **[KS]** ∆TIEMPODEJUEGOCOPE -- OSASUNA VS VILLARREAL EN DIRECTO | LALIGA | TIEMPO DE JUEGO COPE | EN VIVO∆ tidak cocok
--  **[KS]** ∆CEREBROCULE -- HABLAMOS DEL BARCA Y DE LAS BOMBAS DE HUMO DEL MERCADO BARCA VS REAL SOCIEDAD LA LIGA∆ tidak cocok
--  **[KS]** ∆URSATV_ESPORTS∆ tidak cocok
 -  **[KS]** ∆ROCKETLEAGUEDROPS247∆ tidak cocok
--  **[KS]** ∆FF16SHI KUANG ∆ tidak cocok
--  **[KS]** ∆NBAZUO YOU JUN ∆ tidak cocok
--  **[KS]** ∆XIAO HU YA -R5U4EXC5F1∆ tidak cocok
--  **[KS]** ∆NBAHUO LONG GUO ∆ tidak cocok
 -  **[KS]** ∆NBA2K23Z∆ tidak cocok
--  **[KS]** ∆F1ZUI GAO HUA ZHI ∆ tidak cocok
+-  **[KS]** ∆NBAHUO LONG GUO ∆ tidak cocok
+-  **[KS]** ∆FF16SHI KUANG ∆ tidak cocok
+-  **[KS]** ∆XIAO HU YA -R5U4EXC5F1∆ tidak cocok
+-  **[KS]** ∆NBAZUO YOU JUN ∆ tidak cocok
 - ❌ Error: hour must be in 0..23
 
 ---
