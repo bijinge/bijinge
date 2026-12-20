@@ -1,154 +1,40 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyhe0r1ge4/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Juventus Youth vs Fiorentina U20 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z318q66hxjqo9jd/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Ankarademirspor vs Inegolspor 17:00 ngày 20/12 (17:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=b0af893a9c2ae6cfa55829e2452128c8&wsABSTime=1797804340
+https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=34054fde4b60a22bc61503207d568110&wsABSTime=1797806260
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Barito Putera vs PSBS Biak 15:30 ngày 20/12 (15:30 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="xoilac live", Link trực tiếp Arsenal vs Manchester United 23:30 ngày 20/12 (23:30 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=8418c09271db95ee5156a45df5c2882b&wsABSTime=1797804335
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797763061-0-0-b2dba2537351ebe3e1351b626ff32ff7
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Qingdao Guoxin vs Ningbo Rockets 18:35 ngày 20/12 (18:35 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="xoilac live", Link trực tiếp Brighton vs Ipswich Town 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel27.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Shandong Hi-Speed vs Shenzhen Leopards 18:35 ngày 20/12 (18:35 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel29.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh2epqvy9/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Kuching City FC vs Selangor FC 15:45 ngày 20/12 (15:45 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel14.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Bhayangkara Presisi vs Borneo FC Samarinda 15:30 ngày 20/12 (15:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel11.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghv7vm0ve/image/small" group-title="xoilac live", Link trực tiếp Boeung Angkor vs Dangkor Senchey 18:00 ngày 20/12 (18:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=c0548130a85b810748edfec83c135d6c&wsABSTime=1797804343
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Tianjin Pioneers vs Jilin Northeast Tigers 18:35 ngày 20/12 (18:35 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=3c26c3301e7eadbba677c0e6c931e43c&wsABSTime=1797804342
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Arema FC vs Persib Bandung 15:30 ngày 20/12 (15:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel6.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghjj0r6od/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Hantharwady Utd vs ISPE FC 16:00 ngày 20/12 (16:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel7.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/8y39mp1h6jmojxg/image/small" group-title="xoilac live", Link trực tiếp Genclerbirligi S.K. vs Corum FK 17:30 ngày 20/12 (17:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel12.flv
+https://live3979.zundrixmediapipeline.com/live/channel1.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyhe0r1ge4/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Cagliari U20 vs Lecce U20 17:00 ngày 20/12 (17:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=10bf8dff3766711540cec7058983d787&wsABSTime=1797804344
+https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=cce36caa3c5292c4064673c01cb1a17d&wsABSTime=1797806261
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/v2y8m4ptx1ml074/image/small" group-title="xoilac live", Link trực tiếp Uralmash vs Unics Kazan 18:00 ngày 20/12 (18:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=f5c26339c2da8206d7c6ff59d73c8709&wsABSTime=1797804348
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/e4wyrn4hj1q86pv/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Hồng Kông FC vs Kitchee 15:30 ngày 20/12 (15:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=510bb071b47a98a474201495a5acc891&wsABSTime=1797804343
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghvz6m0ve/image/small" group-title="xoilac live", Link trực tiếp Nữ AS Celtas vs Nữ Granada 18:00 ngày 20/12 (18:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=29c7830eef8fdc0e19ba6207401d23f9&wsABSTime=1797804342
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/v2y8m4ptx1ml074/image/small" group-title="xoilac live", Link trực tiếp MBA Moscow vs Enisey 19:00 ngày 20/12 (19:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=6d4ad80b77727cf9c4b3b2b3b80e3994&wsABSTime=1797804342
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Beijing Ducks vs Liaoning Flying 18:35 ngày 20/12 (18:35 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel49.flv?wsSecret=dac2c69ed4bd457b803b3c211882a55e&wsABSTime=1797804347
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2gh4xwm0ve/image/small" group-title="xoilac live", Link trực tiếp Bình Phước vs Sông Lam Nghệ An 18:00 ngày 20/12 (18:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="xoilac live", Link trực tiếp Sunderland vs Crystal Palace 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 https://live3979.zundrixmediapipeline.com/live/channel5.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="xoilac live", [LIVE] Link trực tiếp PSPS Riau vs Sumsel United 15:30 ngày 20/12 (15:30 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghvz6m0ve/image/small" group-title="xoilac live", Link trực tiếp Nữ AS Celtas vs Nữ Granada 18:00 ngày 20/12 (18:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=a5391c3a8eba8878eb714cdd077642f2&wsABSTime=1797804341
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghjj0r6od/image/small" group-title="xoilac live", [LIVE] Yadanarbon FC vs Yangon United (16:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel10.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9dn1m1ghnn3moep/image/small" group-title="xoilac live", Link trực tiếp Thanh Hóa U19 vs TC - Viettel U19 II 17:00 ngày 20/12 (17:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=3c9b30e826fd5e8d3811c65c35901136&wsABSTime=1797804342
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z318q66hxjqo9jd/image/small" group-title="xoilac live", [LIVE] Ankarademirspor vs Inegolspor (17:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=df3b67cf2abe11e00afe575709fb7249&wsABSTime=1797804346
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghv7vm0ve/image/small" group-title="xoilac live", Link trực tiếp Svay Rieng FC vs Kirivong Chey 18:00 ngày 20/12 (18:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=44a0cd9a428d6e27a8a8b39b4bb07f2d&wsABSTime=1797804346
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh28pqvy9/image/small" group-title="xoilac live", Link trực tiếp Real Kashmir FC vs Rajasthan United FC 17:30 ngày 20/12 (17:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=ec2317c8d475edb2ad6cc747ac2b692d&wsABSTime=1797804348
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekhgorepzj/image/small" group-title="xoilac live", Link trực tiếp Istanbulspor vs Sivasspor 17:30 ngày 20/12 (17:30 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel28.flv
+https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=f567d4ab7bce2ea47ca340a2e35ca235&wsABSTime=1797806263
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Shanghai Sharks vs Jiangsu Dragons 18:35 ngày 20/12 (18:35 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
@@ -156,231 +42,333 @@ https://live3979.zundrixmediapipeline.com/live/channel28.flv
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 https://live3979.zundrixmediapipeline.com/live/channel25.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd0zryox/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Taoyuan Leopards vs Taipei Taishin Mars 16:00 ngày 20/12 (16:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghv7vm0ve/image/small" group-title="xoilac live", Link trực tiếp Boeung Angkor vs Dangkor Senchey 18:00 ngày 20/12 (18:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=8dbbad32645e9188dc205872fe6a734a&wsABSTime=1797804348
+https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=1f9e88bc6f8da31d34a40666f9f392b3&wsABSTime=1797806264
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/xz318q6ntxmo9jd/image/small" group-title="xoilac live", Link trực tiếp Tofas Spor Kulübü vs Cayirova Belediyesi 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/8y39mp1h6jmojxg/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Genclerbirligi S.K. vs Corum FK 17:30 ngày 20/12 (17:30 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=c3ce9f6addc4d87e814fb5be815c2771&wsABSTime=1797804349
+https://live3979.zundrixmediapipeline.com/live/channel12.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gx7lm7phpnm2wdk/image/small" group-title="xoilac live", Link trực tiếp Vizela vs Penafiel 18:00 ngày 20/12 (18:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=0fae08155de0e75b618f5c1e2d88201c&wsABSTime=1797806264
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghv7vm0ve/image/small" group-title="xoilac live", Link trực tiếp Svay Rieng FC vs Kirivong Chey 18:00 ngày 20/12 (18:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=2bee3da243e1247dc935af15f5d59fe8&wsABSTime=1797806268
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghv7vm0ve/image/small" group-title="xoilac live", Link trực tiếp Visakha FC vs Tiffy Army 18:00 ngày 20/12 (18:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel17.flv?wsSecret=7599c0f4a2bbddc4972bd5a26e3951da&wsABSTime=1797806264
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghjj0r6od/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Hantharwady Utd vs ISPE FC 16:00 ngày 20/12 (16:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel7.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh28pqvy9/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Real Kashmir FC vs Rajasthan United FC 17:30 ngày 20/12 (17:30 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=b2b9afeb31fb3598a07276a1ce4ecfeb&wsABSTime=1797806267
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/xz318q6ntxmo9jd/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Tofas Spor Kulübü vs Cayirova Belediyesi 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=b5e7a253c70eacce872f9c3a55142ddb&wsABSTime=1797806266
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh2epqvy9/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Kuching City FC vs Selangor FC 15:45 ngày 20/12 (15:45 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel14.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Tianjin Pioneers vs Jilin Northeast Tigers 18:35 ngày 20/12 (18:35 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=7ca93939686df96621c1f5f1f97068f4&wsABSTime=1797806265
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Beijing Ducks vs Liaoning Flying 18:35 ngày 20/12 (18:35 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel49.flv?wsSecret=731e8afbde99142a7b353f5148fa8393&wsABSTime=1797806266
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekhgorepzj/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Istanbulspor vs Sivasspor 17:30 ngày 20/12 (17:30 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel28.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/xz318q6ntxmo9jd/image/small" group-title="xoilac live", Link trực tiếp Fenerbahçe Istanbul vs Turk Telekom 19:30 ngày 20/12 (19:30 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=1430cdeae70c1f841468ac6687c1b75b&wsABSTime=1797804347
+https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=d274ccde34c0375dee6ea2e044f12470&wsABSTime=1797806267
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z318q66hxjqo9jd/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Ankaraspor FK vs Elazigspor 17:00 ngày 20/12 (17:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=ded996b639c8a725f46f3281e904f1d8&wsABSTime=1797804347
+https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=dcf4ef6339badbf596dbe92aecce03ea&wsABSTime=1797806263
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/0l965mk8tom1ge4/image/small" group-title="xoilac live", Link trực tiếp Löwen Braunschweig vs Ratiopharm Ulm 00:00 ngày 21/12 (00:00 - 21/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/v2y8m4ptx1ml074/image/small" group-title="xoilac live", Link trực tiếp MBA Moscow vs Enisey 19:00 ngày 20/12 (19:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=9ccbb167634d1280442a10e4e4fa1fea&wsABSTime=1797804437
+https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=f1c104c8615c71a3f2c018e782f05be0&wsABSTime=1797806263
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/v2y8m4ptx1ml074/image/small" group-title="xoilac live", Link trực tiếp Uralmash vs Unics Kazan 18:00 ngày 20/12 (18:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=da35aa0aa61f96571c8d2fe77c1ff86f&wsABSTime=1797806271
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyhe0r1ge4/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Juventus Youth vs Fiorentina U20 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=7998f175cf7617dfff8dc5ef90fbfa34&wsABSTime=1797806262
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="xoilac live", Link trực tiếp Fiorentina vs Bologna 18:30 ngày 20/12 (18:30 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel15.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd0zryox/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Taoyuan Leopards vs Taipei Taishin Mars 16:00 ngày 20/12 (16:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=31d0ddff8ca09c18ff46182a8857638c&wsABSTime=1797806268
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Qingdao Guoxin vs Ningbo Rockets 18:35 ngày 20/12 (18:35 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel27.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghjj0r6od/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Yadanarbon FC vs Yangon United 16:30 ngày 20/12 (16:30 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/ngy0or5gteqwzv3/image/small" group-title="xoilac live", Link trực tiếp Shandong Hi-Speed vs Shenzhen Leopards 18:35 ngày 20/12 (18:35 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel29.flv
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="xoilac live", Link trực tiếp Cleveland Cavaliers vs Utah Jazz 06:00 ngày 21/12 (06:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=0bdd89f2928e9875f69b0dfe56d41912&wsABSTime=1797804444
+https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=ac74783f51a5046f828df869f3f4d560&wsABSTime=1797806369
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="xoilac live", Link trực tiếp Toronto Raptors vs Houston Rockets 03:30 ngày 21/12 (03:30 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=267af68727daec6b456e575f1b44c890&wsABSTime=1797804446
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/7jednm9ktxryox8/image/small" group-title="xoilac live", Link trực tiếp Zaragoza vs Real Madrid 01:00 ngày 21/12 (01:00 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=be6d4e639153d918ada0c043b72fcc62&wsABSTime=1797804442
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/0l965mk8tom1ge4/image/small" group-title="xoilac live", Link trực tiếp Jena vs Bayern Munchen 21:00 ngày 20/12 (21:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=157b0cd4db5bac63c42b13b9b244c6f0&wsABSTime=1797804442
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/pxwrxjfgk42myk0/image/small" group-title="xoilac live", Link trực tiếp Svyatoslav Gulin vs Giorgio Tabacco 17:00 ngày 20/12 (17:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel32.flv
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Beşiktaş vs Nữ Vakifbank 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/gy0or58h410rwzv/image/small" group-title="xoilac live", Link trực tiếp Nữ UYBA Volleyball vs Nữ Imoco Volley 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 https://live3979.zundrixmediapipeline.com/live/channel33.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="xoilac live", Link trực tiếp New Orleans Pelicans vs San Antonio Spurs 07:00 ngày 21/12 (07:00 - 21/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/p3glrw2fy15rdyj/image/small" group-title="xoilac live", Link trực tiếp Oriol Roca Batalla vs Nicolás Kicker 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=ba434c5d34744ee1e56d928667b3ae01&wsABSTime=1797804449
+https://live3979.zundrixmediapipeline.com/live/channel32.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/7jednm9ktxryox8/image/small" group-title="xoilac live", Link trực tiếp Bizkaia Bilbao Basket vs Barcelona 23:00 ngày 20/12 (23:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/0l965mk8tom1ge4/image/small" group-title="xoilac live", Link trực tiếp Löwen Braunschweig vs Ratiopharm Ulm 00:00 ngày 21/12 (00:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=d53c5ce14250a82a391cdf2a2c451e42&wsABSTime=1797804446
+https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=b5ba2f28a308ae8e1015e735fb302512&wsABSTime=1797806367
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ Budowlani Lodz vs Nữ MKS Kalisz 21:00 ngày 20/12 (21:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/7jednm9ktxryox8/image/small" group-title="xoilac live", Link trực tiếp Zaragoza vs Real Madrid 01:00 ngày 21/12 (01:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=c54929530414ee21cbcb480b4ea123c2&wsABSTime=1797804452
+https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=ece8de1a579240e46ec19e7dd6756931&wsABSTime=1797806368
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/jednm9ef259ryox/image/small" group-title="xoilac live", Link trực tiếp Ekaterina Alexandrova vs Joanna Garland 21:30 ngày 20/12 (21:30 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/l965mk4f283r1ge/image/small" group-title="xoilac live", Link trực tiếp Aneta Kladivova/Aneta Laboutkova vs Madeleine Brooks/Lara Salden 20:00 ngày 20/12 (20:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
 https://live3979.zundrixmediapipeline.com/live/channel31.flv
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Eczacibasi vs Nữ Nilufer Bld 22:00 ngày 20/12 (22:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="xoilac live", Link trực tiếp Toronto Raptors vs Houston Rockets 03:30 ngày 21/12 (03:30 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=aa5acdf073fd0dc887ba083b933d10f4&wsABSTime=1797804453
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/4wyrn3h8d1vm86p/image/small" group-title="xoilac live", Link trực tiếp Sporting de Espinho vs Sporting CP 01:00 ngày 21/12 (01:00 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=a59653b9b077623d5d06a5ca6069cc31&wsABSTime=1797804464
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Galatasaray vs Nữ THY 23:00 ngày 20/12 (23:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=dbd5390e02cfff04b17848b907fb5386&wsABSTime=1797804461
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/competition/zp5rz5pfjjgr82w/image/small" group-title="xoilac live", Link trực tiếp Dark Passage vs ⁠Sawadika 20:00 ngày 20/12 (20:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live3979.zundrixmediapipeline.com/live/channel30.flv
+https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=b1c244184d3fa7aa1bece1bd68e12dba&wsABSTime=1797806369
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/tennis/competition/x7lm7nfk167q2wd/image/small" group-title="xoilac live", Link trực tiếp Mateus Alves vs Juan Pablo Ficovich 23:00 ngày 20/12 (23:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel50.flv?wsSecret=2f153e227a77fcdd3cadc4fcf25274e4&wsABSTime=1797804452
+https://live1.quickscoreboardz.com/live/channel50.flv?wsSecret=4306d11deeab80429648c04b337f6f51&wsABSTime=1797806372
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Zeren Spor vs Nữ Aras Kargo 20:00 ngày 20/12 (20:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Galatasaray vs Nữ THY 23:00 ngày 20/12 (23:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=10c80ab9523478a42e3a5a3632c72b90&wsABSTime=1797804454
+https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=33e5f9084f0a9873287663f747d53b8f&wsABSTime=1797806376
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/e4wyrn3he7zm86p/image/small" group-title="xoilac live", Link trực tiếp Nữ Peru vs Nữ Deportivo Soan 04:15 ngày 21/12 (04:15 - 21/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/7jednm9ktxryox8/image/small" group-title="xoilac live", Link trực tiếp Bizkaia Bilbao Basket vs Barcelona 23:00 ngày 20/12 (23:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=a97aea913ec9a8b89f823f3aee4e6b99&wsABSTime=1797804462
+https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=0ddca2d263616713ac4929366bd2e3be&wsABSTime=1797806366
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ Chemik Police vs Nữ Opole 02:30 ngày 21/12 (02:30 - 21/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/0l965mk8tom1ge4/image/small" group-title="xoilac live", Link trực tiếp Jena vs Bayern Munchen 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=2ee2392801d169ff3c2768c19515209a&wsABSTime=1797804465
+https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=82f5593209f81d84a6348534ff4330c8&wsABSTime=1797806367
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ LKS Lodz vs Nữ Wroclaw 02:30 ngày 07/01 (02:30 - 07/01)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ Budowlani Lodz vs Nữ MKS Kalisz 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=7987c8bbff7ccdc446a62e118978a838&wsABSTime=1797804463
+https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=c00e0e35ad5fa98a2fa5d6a00bdc904a&wsABSTime=1797806379
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/gy0or58h410rwzv/image/small" group-title="xoilac live", Link trực tiếp Nữ Bergamo vs Nữ Novara 00:00 ngày 21/12 (00:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=7fa100d97c1a8014eca6eebe985a2205&wsABSTime=1797804461
+https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=66e188ef8362575adfdb8cc9c0fb8e39&wsABSTime=1797806378
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ Chemik Police vs Nữ Opole 02:30 ngày 21/12 (02:30 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=795b60bf6e08e3ec55987fd1644d2693&wsABSTime=1797806382
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="xoilac live", Link trực tiếp New Orleans Pelicans vs San Antonio Spurs 07:00 ngày 21/12 (07:00 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=8aba0c07de8c4f7d490598c2eeb6aad8&wsABSTime=1797806370
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/lol/competition/zp5rz5pfjjgr82w/image/small" group-title="xoilac live", Link trực tiếp CITA Kaizen vs ITU Rangers 17:00 ngày 20/12 (17:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live3979.zundrixmediapipeline.com/live/channel30.flv
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Zeren Spor vs Nữ Aras Kargo 20:00 ngày 20/12 (20:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=0fed7b04f71eeb82210ff3acc3e50ae5&wsABSTime=1797806376
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/dn1m1nh4ex5qoep/image/small" group-title="xoilac live", Link trực tiếp Nữ Eczacibasi vs Nữ Nilufer Bld 22:00 ngày 20/12 (22:00 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=38a058d5b0f26a38c4369801292ccde8&wsABSTime=1797806378
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/pxwrxdhg907myk0/image/small" group-title="xoilac live", Link trực tiếp Nữ LKS Lodz vs Nữ Wroclaw 02:30 ngày 07/01 (02:30 - 07/01)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=c25c45a1956fe32cd42974249ca9e5fe&wsABSTime=1797806382
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/e4wyrn3he7zm86p/image/small" group-title="xoilac live", Link trực tiếp Nữ Peru vs Nữ Deportivo Soan 04:15 ngày 21/12 (04:15 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=744db9b6b1bd0d4ca7fbab0d9dcf79e8&wsABSTime=1797806379
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/e4wyrn3he7zm86p/image/small" group-title="xoilac live", Link trực tiếp Nữ Rebaza Acosta vs Nữ Geminis 04:30 ngày 21/12 (04:30 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=16f6f5eca5c4b53c88e9de6f0abdb893&wsABSTime=1797804465
+https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=48ea26e58abab3ffe6d0e2fb77a581af&wsABSTime=1797806383
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/x7lm792h0ngr2wd/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Execration vs Team Nemesis Academy 14:00 ngày 20/12 (14:00 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/volleyball/competition/4wyrn3h8d1vm86p/image/small" group-title="xoilac live", Link trực tiếp Sporting de Espinho vs Sporting CP 01:00 ngày 21/12 (01:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel70.flv?wsSecret=8e68f182d26d6c0029f15ef40dab0c87&wsABSTime=1797804542
+https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=d002cc250668585c966c7a2c45a069c1&wsABSTime=1797806381
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/n54qle1tx9emvy9/image/small" group-title="xoilac live", [LIVE] Link trực tiếp Monaspa vs Legends Gaming 15:09 ngày 20/12 (15:09 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel76.flv?wsSecret=333241749226e2b100bd25cc993a9eee&wsABSTime=1797804545
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/n54qle1tx9emvy9/image/small" group-title="xoilac live", Link trực tiếp Zero Tenacity vs 4pirates 00:00 ngày 21/12 (00:00 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel74.flv?wsSecret=6f202f73d49f40e32bbc3a027cadce87&wsABSTime=1797804544
+https://live1.quickscoreboardz.com/live/channel76.flv?wsSecret=44406f69cb2c9b573f57bdedcb25da85&wsABSTime=1797806461
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/23xmvxdidgerg8n/image/small" group-title="xoilac live", Link trực tiếp Team Synapse vs Team lynx 20:00 ngày 20/12 (20:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel70.flv?wsSecret=0c0b12f194b7fa630da5b3b0a8178a98&wsABSTime=1797804546
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/x7lm792h0ngr2wd/image/small" group-title="xoilac live", Link trực tiếp Ryvex Esports vs Cloud Rising 11:00 ngày 21/12 (11:00 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel76.flv?wsSecret=47cf039e4f84f481d2d56abad57f67ea&wsABSTime=1797804548
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/n54qle1tx9emvy9/image/small" group-title="xoilac live", Link trực tiếp Yellow Submarine vs Legends Gaming 21:00 ngày 20/12 (21:00 - 20/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel71.flv?wsSecret=0e656219f9bc46612f9fff2751110935&wsABSTime=1797804546
+https://live1.quickscoreboardz.com/live/channel70.flv?wsSecret=17c5223283361b4f5f87683510b55a6f&wsABSTime=1797806461
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/23xmvxdidgerg8n/image/small" group-title="xoilac live", Link trực tiếp L1GA TEAM vs CasinOK 23:00 ngày 20/12 (23:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel73.flv?wsSecret=1e8805f532ebeb861f6dab348294bcf3&wsABSTime=1797804546
+https://live1.quickscoreboardz.com/live/channel73.flv?wsSecret=a135429e6af6564680b67161cfc5af02&wsABSTime=1797806461
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/csgo/competition/k82rep4fj67qepz/image/small" group-title="xoilac live", Link trực tiếp NAVI Junior vs QUAZAR 18:30 ngày 20/12 (18:30 - 20/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/n54qle1tx9emvy9/image/small" group-title="xoilac live", Link trực tiếp Yellow Submarine vs Legends Gaming 21:00 ngày 20/12 (21:00 - 20/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel77.flv?wsSecret=fc7305dc773fde52a45f29b33c0c66e7&wsABSTime=1797804547
+https://live1.quickscoreboardz.com/live/channel71.flv?wsSecret=45568c6c4e42b78e01de9a3558b42d9c&wsABSTime=1797806462
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/csgo/competition/x7lm79xu2n3r2wd/image/small" group-title="xoilac live", Link trực tiếp HEROIC vs Inner Circle/B8 winner 01:00 ngày 21/12 (01:00 - 21/12)
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/n54qle1tx9emvy9/image/small" group-title="xoilac live", Link trực tiếp Zero Tenacity vs 4pirates 00:00 ngày 21/12 (00:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel78.flv?wsSecret=c7631b0354e89a7c568bd8681e0e4889&wsABSTime=1797804548
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/x7lm792h0ngr2wd/image/small" group-title="xoilac live", Link trực tiếp Cloud Rising vs Execration 14:00 ngày 21/12 (14:00 - 21/12)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel71.flv?wsSecret=3f539343aae8061b1201b3e5dfb5b944&wsABSTime=1797804547
+https://live1.quickscoreboardz.com/live/channel74.flv?wsSecret=c3bcf13436b4cd5c9462db30b698eab5&wsABSTime=1797806461
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/23xmvxdidgerg8n/image/small" group-title="xoilac live", Link trực tiếp Team Spirit Academy vs Modus 02:00 ngày 21/12 (02:00 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel70.flv?wsSecret=deb008922595ad93e469039c9a68b68d&wsABSTime=1797804547
+https://live1.quickscoreboardz.com/live/channel70.flv?wsSecret=5d6c8a8079a029581288005e6c14a3a9&wsABSTime=1797806462
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/x7lm792h0ngr2wd/image/small" group-title="xoilac live", Link trực tiếp Cloud Rising vs Execration 14:00 ngày 21/12 (14:00 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel71.flv?wsSecret=8b3c6b8b46747b8c9e6a55c3f6764b49&wsABSTime=1797806464
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/dota2/competition/x7lm792h0ngr2wd/image/small" group-title="xoilac live", Link trực tiếp Ryvex Esports vs Cloud Rising 11:00 ngày 21/12 (11:00 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel76.flv?wsSecret=7946becf2c0f65735b525cc7b1ee5566&wsABSTime=1797806463
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/csgo/competition/k82rep4fj67qepz/image/small" group-title="xoilac live", Link trực tiếp NAVI Junior vs QUAZAR 18:30 ngày 20/12 (18:30 - 20/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel77.flv?wsSecret=e2942374421b74baf64244f8255d7a40&wsABSTime=1797806463
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/csgo/competition/x7lm79xu2n3r2wd/image/small" group-title="xoilac live", Link trực tiếp HEROIC vs Inner Circle/B8 winner 01:00 ngày 21/12 (01:00 - 21/12)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+#EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
+https://live1.quickscoreboardz.com/live/channel78.flv?wsSecret=442d68773749f3739dbfe795b849422d&wsABSTime=1797806464
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/csgo/competition/l7oqd9ou9odm510/image/small" group-title="xoilac live", Link trực tiếp 9z vs FALCONETA/PAPAGAIO winner 02:30 ngày 21/12 (02:30 - 21/12)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
 #EXTVLCOPT:http-origin=https://xl365.domainkqt.cc
-https://live1.quickscoreboardz.com/live/channel79.flv?wsSecret=ccf2b1d6f1a9b25c13032231e26fed43&wsABSTime=1797804549
+https://live1.quickscoreboardz.com/live/channel79.flv?wsSecret=c27cbe6e53b975369e04bc934324208a&wsABSTime=1797806463
 
