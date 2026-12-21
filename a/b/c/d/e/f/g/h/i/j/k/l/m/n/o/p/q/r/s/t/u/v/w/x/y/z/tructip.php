@@ -1,21 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yadanarbon FC (W) vs Yangon City Women" tvg-logo="https://media2.16m50.tv/media/club/18232.webp" group-title="truct-tiep live",LIVE Yadanarbon FC (W) vs Yangon City Women [66']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bengaluru United vs Chanmari FC" tvg-logo="https://media2.16m50.tv/media/club/12634.webp" group-title="truct-tiep live",LIVE FC Bengaluru United vs Chanmari FC [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/ndqmli9zn95brkv_0a06768c1aa782c9c6e9528f37e3cc51_autoChange.m3u8?auth_key=1797863392-0-0-b8f625c9e201f205f1f3401092e99b5d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Chinland FC vs Shan United" tvg-logo="https://media2.16m50.tv/media/club/21956.webp" group-title="truct-tiep live",LIVE Chinland FC vs Shan United [64']
+https://live.hztx2020.com/live/14786627_4ad5b890968af7402f8b6b946a5a1a1c_autoChange.m3u8?auth_key=1797866992-0-0-850c6f36168a6ac706dd697d18f11f6d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs Sabah Baku [65']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360603_582e492352312bb261ee50ffb98803e5_autoChange.m3u8?auth_key=1797863392-0-0-bd2d5be6057347c999aef17fd33fbba9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Lazio U20 vs Verona Youth" tvg-logo="https://media2.16m50.tv/media/club/2449.webp" group-title="truct-tiep live",LIVE Lazio U20 vs Verona Youth [Đang đá]
+https://live.hztx2020.com/live/14215792_aa42d43103afdae34758d46c8a5d4295_autoChange.m3u8?auth_key=1797866992-0-0-f1e7d8420c0743fc9d8422e227d3c3d2
+#EXTINF:-1 tvg-id="" tvg-name="LIVE SHB Da Nang vs Cong An Ha Noi FC" tvg-logo="https://media2.16m50.tv/media/club/2605.webp" group-title="truct-tiep live",LIVE SHB Da Nang vs Cong An Ha Noi FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14236018_3c57f1406f63ec426205113347910985_autoChange.m3u8?auth_key=1797863392-0-0-bb4247cfabad3393c59cfb750eb77c2c
-#EXTINF:-1 tvg-id="" tvg-name="LIVE FC Bengaluru United vs Chanmari FC" tvg-logo="https://media2.16m50.tv/media/club/12634.webp" group-title="truct-tiep live",LIVE FC Bengaluru United vs Chanmari FC [Đang đá]
+https://live2.hztx2020.com/live/14360847_f051f756a34c6527604a8f59b4bb6c1c_autoChange.m3u8?auth_key=1797866993-0-0-c86441a0d96e38da531eb550f255c509
+#EXTINF:-1 tvg-id="" tvg-name="LIVE XM Hai Phong FC vs Cong An Ho Chi Minh City" tvg-logo="https://media2.16m50.tv/media/club/2551.webp" group-title="truct-tiep live",LIVE XM Hai Phong FC vs Cong An Ho Chi Minh City [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14786627_4ad5b890968af7402f8b6b946a5a1a1c_autoChange.m3u8?auth_key=1797863392-0-0-bc8f8a1c488b4e4b99910c199a5a2153
-#EXTINF:-1 tvg-id="" tvg-name="LIVE İmişli FK vs Sabah Baku" tvg-logo="https://media2.16m50.tv/media/club/5861.webp" group-title="truct-tiep live",LIVE İmişli FK vs Sabah Baku [2']
+https://live.hztx2020.com/live/14360848_394fd644bc8833977ae7bfb0cddc8252_autoChange.m3u8?auth_key=1797866993-0-0-6c698cf5f4618f864071db5c7e74dd3d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bac Ninh vs CLB Thanh Hoa" tvg-logo="https://media2.16m50.tv/media/club/5542.webp" group-title="truct-tiep live",LIVE Bac Ninh vs CLB Thanh Hoa [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14215792_aa42d43103afdae34758d46c8a5d4295_autoChange.m3u8?auth_key=1797864832-0-0-969d0d1e3a44fd5217d511e089657102
+https://live1.hztx2020.com/live/14360846_74ded09213206dc358d7ff584a04f660_autoChange.m3u8?auth_key=1797866993-0-0-534c721528a02da5bbe1d35ff7007dc5
