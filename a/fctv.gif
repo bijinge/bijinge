@@ -1,9 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="New_Zealand_vs_Australia" tvg-logo="" group-title="livectv [vip tes]",New Zealand vs Australia [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/16500800nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1044394/index.m3u8
 #EXTINF:-1 tvg-id="Bishoftu_Ketema_vs_Debre_Birhan_Ketema" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/30a07d99f1e998754b127edb48f9fbd9.png!w80" group-title="livectv [vip tes]",Bishoftu Ketema vs Debre Birhan Ketema [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -19,6 +14,16 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/sn7roq69nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1040960.m3u8
+#EXTINF:-1 tvg-id="New_Zealand_vs_Australia" tvg-logo="" group-title="livectv [vip tes]",New Zealand vs Australia [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/16500800nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1044394/index.m3u8
+#EXTINF:-1 tvg-id="Semifinal_Putra__Squad_180_vs_Bintang_Mahameru_Bekasi" tvg-logo="" group-title="livectv [vip tes]",Semifinal Putra: Squad 180 vs Bintang Mahameru Bekasi [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/3qq6p6ssnUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1044370.m3u8
 #EXTINF:-1 tvg-id="Bishoftu_Ketema_vs_Debre_Birhan_Ketema" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/30a07d99f1e998754b127edb48f9fbd9.png!w80" group-title="livectv [vip tes]",Bishoftu Ketema vs Debre Birhan Ketema [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
