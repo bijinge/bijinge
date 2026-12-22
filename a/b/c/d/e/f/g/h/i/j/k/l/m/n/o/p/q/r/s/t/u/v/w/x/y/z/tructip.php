@@ -1,37 +1,41 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hoang Anh Gia Lai vs Hong Linh Ha Tinh" tvg-logo="https://media2.16m50.tv/media/club/2474.webp" group-title="truct-tiep live",LIVE Hoang Anh Gia Lai vs Hong Linh Ha Tinh [62']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Braga U23 vs Estrela FC U23" tvg-logo="https://media2.16m50.tv/media/club/69.webp" group-title="truct-tiep live",LIVE Braga U23 vs Estrela FC U23 [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14360850_261dbe99b7ea4a09f196336b5ff860a7_autoChange.m3u8?auth_key=1797953386-0-0-70a4510e33a15b889ce6019c502dd567
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sululta Ketema vs Dire Dawa City" tvg-logo="https://media2.16m50.tv/media/club/6248.webp" group-title="truct-tiep live",LIVE Sululta Ketema vs Dire Dawa City [65']
+https://live2.hztx2020.com/live/14246303_41fa503a68c7e6af3aaaf57286bd0130_autoChange.m3u8?auth_key=1797956991-0-0-d18130e2afb5466aafae97d9783a68a0
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sisaket United" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sisaket United [67']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14837931_a7e2ca183ec8519706d9324485e21f86_autoChange.m3u8?auth_key=1797953385-0-0-666cedfa222e739941453afbbf919151
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Braga U23 vs Estrela FC U23" tvg-logo="https://media2.16m50.tv/media/club/69.webp" group-title="truct-tiep live",LIVE Braga U23 vs Estrela FC U23 [Đang đá]
+https://live.hztx2020.com/live/14445232_3c1be0605b246f93de5328f21d5ed057_autoChange.m3u8?auth_key=1797956991-0-0-fba3c9ff33bbbf944b18bf93c50a00fc
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Ninh Binh FC vs The Cong-Viettel" tvg-logo="https://media2.16m50.tv/media/club/2604.webp" group-title="truct-tiep live",LIVE Ninh Binh FC vs The Cong-Viettel [62']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/14246303_41fa503a68c7e6af3aaaf57286bd0130_autoChange.m3u8?auth_key=1797953385-0-0-2dda35bd7b8897f3deae8459faaad7c4
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Rayong FC vs Sisaket United" tvg-logo="https://media2.16m50.tv/media/club/2623.webp" group-title="truct-tiep live",LIVE Rayong FC vs Sisaket United [Đang đá]
+https://live3.hztx2020.com/live/14360851_d738985e90b6d81aca8b889f4019f058_autoChange.m3u8?auth_key=1797956991-0-0-0b09042bf7d2877edaab2f65a3c6b454
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Portimonense U23 vs Leixoes U23" tvg-logo="https://media2.16m50.tv/media/club/7654.webp" group-title="truct-tiep live",LIVE Portimonense U23 vs Leixoes U23 [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14445232_3c1be0605b246f93de5328f21d5ed057_autoChange.m3u8?auth_key=1797953385-0-0-928d2f73d752e465bda53e3113251da9
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Ninh Binh FC vs The Cong-Viettel" tvg-logo="https://media2.16m50.tv/media/club/2604.webp" group-title="truct-tiep live",LIVE Ninh Binh FC vs The Cong-Viettel [Đang đá]
+https://live1.hztx2020.com/live/14246311_1749ecb4acb8687b1f821021686cc29c_autoChange.m3u8?auth_key=1797956991-0-0-359ab53b353726cdc2c9bf0cbfc56e27
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Farense U23 vs Penafiel U23" tvg-logo="https://media2.16m50.tv/media/club/7598.webp" group-title="truct-tiep live",LIVE Farense U23 vs Penafiel U23 [64']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live3.hztx2020.com/live/14360851_d738985e90b6d81aca8b889f4019f058_autoChange.m3u8?auth_key=1797953385-0-0-8ca90b929f2c2420eb56a4e269377f4f
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Portimonense U23 vs Leixoes U23" tvg-logo="https://media2.16m50.tv/media/club/7654.webp" group-title="truct-tiep live",LIVE Portimonense U23 vs Leixoes U23 [Đang đá]
+https://live.hztx2020.com/live/14246306_3259b33c175469d0020f25dfff978b1b_autoChange.m3u8?auth_key=1797956991-0-0-12ec63842c9d7761d89e8e72558cd790
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24086.webp" group-title="truct-tiep live",LIVE Bengaluru FC vs Minerva Punjab [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14246311_1749ecb4acb8687b1f821021686cc29c_autoChange.m3u8?auth_key=1797953385-0-0-ade808a662c1fc1ef2fc5b9cee8b1d56
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Farense U23 vs Penafiel U23" tvg-logo="https://media2.16m50.tv/media/club/7598.webp" group-title="truct-tiep live",LIVE Farense U23 vs Penafiel U23 [Đang đá]
+https://live.hztx2020.com/live/14512639_870c523bf58707cd567490b2c52c0fe0_autoChange.m3u8?auth_key=1797956991-0-0-b2b8c5d5ad4870c7778ba0dcb0bd4f57
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Konyaspor vs Umraniyespor" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",LIVE Konyaspor vs Umraniyespor [60']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14246306_3259b33c175469d0020f25dfff978b1b_autoChange.m3u8?auth_key=1797953385-0-0-5ff7b6f2c605b063e6dd39efc718b4cb
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bengaluru FC vs Minerva Punjab" tvg-logo="https://media2.16m50.tv/media/club/24086.webp" group-title="truct-tiep live",LIVE Bengaluru FC vs Minerva Punjab [Đang đá]
+https://live.hztx2020.com/live/14777622_b5e3a4766b967b5ab9da6e1e66be70df_autoChange.m3u8?auth_key=1797956991-0-0-595dd5626232be304a9051bb6edd6128
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri" tvg-logo="https://media2.16m50.tv/media/club/3465.webp" group-title="truct-tiep live",LIVE Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14512639_870c523bf58707cd567490b2c52c0fe0_autoChange.m3u8?auth_key=1797954578-0-0-72998a3c9faa485df39051cd2daa8205
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Konyaspor vs Umraniyespor" tvg-logo="https://media2.16m50.tv/media/club/831.webp" group-title="truct-tiep live",LIVE Konyaspor vs Umraniyespor [Đang đá]
+https://live1.hztx2020.com/live/14302213_125685b0eed95988d84c9d77a6f96468_autoChange.m3u8?auth_key=1797956992-0-0-c9c06e3c47159c8829b8a16e9fc25359
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta" tvg-logo="https://media2.16m50.tv/media/club/763.webp" group-title="truct-tiep live",LIVE Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta [-1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14777622_b5e3a4766b967b5ab9da6e1e66be70df_autoChange.m3u8?auth_key=1797954578-0-0-b9b37602f9e24a48f930ad440ac0e123
+https://live2.hztx2020.com/live/14302214_6d393a8353105020dad1c4006a42f07e_autoChange.m3u8?auth_key=1797956992-0-0-0ff4896e1acb6cb0c6c750637497c25d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE True Bangkok United vs Singha Chiangrai United" tvg-logo="https://media2.16m50.tv/media/club/22682.webp" group-title="truct-tiep live",LIVE True Bangkok United vs Singha Chiangrai United [Đang đá]
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT: http-referrer=https://tructiep-hd.club/
+https://live.hztx2020.com/live/14176671_2379e5637f1709b19d6e01dfd942b2a0_autoChange.m3u8?auth_key=1797956992-0-0-ca08d7e9bebdd3192022cc33bd0cc1ce
