@@ -1,33 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Yokohama FC vs Yokohama F. Marinos" tvg-logo="https://media2.16m50.tv/media/club/5375.webp" group-title="truct-tiep live",LIVE Yokohama FC vs Yokohama F. Marinos [70']
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Jilin U18 vs Jiangsu U18" tvg-logo="https://media2.16m50.tv/media/club/28729.webp" group-title="truct-tiep live",LIVE Jilin U18 vs Jiangsu U18 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/14793118_c62dbcc25c002135f1b97a53b9c8bac3_autoChange.m3u8?auth_key=1798039785-0-0-045719cb4c286818a07e2575a351c044
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Bandirmaspor vs Genclerbirligi S.K." tvg-logo="https://media2.16m50.tv/media/club/3410.webp" group-title="truct-tiep live",LIVE Bandirmaspor vs Genclerbirligi S.K. [64']
+https://live2.hztx2020.com/live/zrkn6i1lgzrhwql_d305a25abc47603280d3bccb064a1af5_autoChange.m3u8?auth_key=1798043395-0-0-b0be1e90c452403d631bf1f387f6a508
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Hubei U18 vs Anhui U18" tvg-logo="https://media2.16m50.tv/media/club/28719.webp" group-title="truct-tiep live",LIVE Hubei U18 vs Anhui U18 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14777611_3884dafb16c67451e24ebcd1c3998f3e_autoChange.m3u8?auth_key=1798039785-0-0-d9a6dd98ae038b66b11798de64b417ef
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Mingachevir vs FK MOIK Baku" tvg-logo="https://media2.16m50.tv/media/club/712.webp" group-title="truct-tiep live",LIVE Mingachevir vs FK MOIK Baku [66']
+https://live1.hztx2020.com/live/m2q15i8exvobe76_28483fd70f7c81fdc1edc216fae43f3b_autoChange.m3u8?auth_key=1798043395-0-0-5b62951447cde252eef56f395b110463
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Tianjin U18 vs Zhejiang U18" tvg-logo="https://media2.16m50.tv/media/club/28720.webp" group-title="truct-tiep live",LIVE Tianjin U18 vs Zhejiang U18 [66']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jek33i8lzo2a9ko_becf69e5e0c1540babcc3a23cad94c8a_autoChange.m3u8?auth_key=1798039784-0-0-c34b9e29d065779d250d3678935762ed
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Rasisalai United vs PT Prachuap FC" tvg-logo="https://media2.16m50.tv/media/club/2686.webp" group-title="truct-tiep live",LIVE Rasisalai United vs PT Prachuap FC [Đang đá]
+https://live.hztx2020.com/live/jr7owiyl85dsgq0_1c3d092340eb1ff8e46ca06836a87d9f_autoChange.m3u8?auth_key=1798043395-0-0-5b6f7d8ec6909d272e14fef4ea75afd1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sukhothai FC vs BG Pathum United" tvg-logo="https://media2.16m50.tv/media/club/22897.webp" group-title="truct-tiep live",LIVE Sukhothai FC vs BG Pathum United [63']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/14183856_2d6bbe955401b12156c57d3b73ef29de_autoChange.m3u8?auth_key=1798039784-0-0-08b1a2dd38e398493c839f7443066f2d
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Jilin U18 vs Jiangsu U18" tvg-logo="https://media2.16m50.tv/media/club/28729.webp" group-title="truct-tiep live",LIVE Jilin U18 vs Jiangsu U18 [Đang đá]
+https://live4.hztx2020.com/live/14176673_f22a847546c07dcc030bc5ceefa6ea93_autoChange.m3u8?auth_key=1798043393-0-0-6f7fd72d79656ccedcea79e583f9c340
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Persib Bandung vs Bhayangkara Presisi Indonesia FC" tvg-logo="https://media2.16m50.tv/media/club/7470.webp" group-title="truct-tiep live",LIVE Persib Bandung vs Bhayangkara Presisi Indonesia FC [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live2.hztx2020.com/live/zrkn6i1lgzrhwql_d305a25abc47603280d3bccb064a1af5_autoChange.m3u8?auth_key=1798041585-0-0-647b556ec181fee65a81f66ea2e6368e
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Hubei U18 vs Anhui U18" tvg-logo="https://media2.16m50.tv/media/club/28719.webp" group-title="truct-tiep live",LIVE Hubei U18 vs Anhui U18 [Đang đá]
+https://live.hztx2020.com/live/14302209_d607e25618ed87be8613f656c758e857_autoChange.m3u8?auth_key=1798043393-0-0-bbc917ddc170b0ce18b91ee22506b3b6
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Sivasspor vs Samsunspor" tvg-logo="https://media2.16m50.tv/media/club/2542.webp" group-title="truct-tiep live",LIVE Sivasspor vs Samsunspor [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live1.hztx2020.com/live/m2q15i8exvobe76_28483fd70f7c81fdc1edc216fae43f3b_autoChange.m3u8?auth_key=1798041585-0-0-9400d1844f4eb4b8b137e4907da7d895
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Tianjin U18 vs Zhejiang U18" tvg-logo="https://media2.16m50.tv/media/club/28720.webp" group-title="truct-tiep live",LIVE Tianjin U18 vs Zhejiang U18 [Đang đá]
+https://live.hztx2020.com/live/14777623_e635e66656a4ae3965a3a1c1617d8c79_autoChange.m3u8?auth_key=1798043393-0-0-3fc9d5f055b6867897073f8b1b753f9d
+#EXTINF:-1 tvg-id="" tvg-name="LIVE Uthai Thani Forest vs Buriram United" tvg-logo="https://media2.16m50.tv/media/club/8744.webp" group-title="truct-tiep live",LIVE Uthai Thani Forest vs Buriram United [Đang đá]
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live.hztx2020.com/live/jr7owiyl85dsgq0_1c3d092340eb1ff8e46ca06836a87d9f_autoChange.m3u8?auth_key=1798041585-0-0-dc22cfb3db0a2255dd5ef3a5269b6288
-#EXTINF:-1 tvg-id="" tvg-name="LIVE Sukhothai FC vs BG Pathum United" tvg-logo="https://media2.16m50.tv/media/club/22897.webp" group-title="truct-tiep live",LIVE Sukhothai FC vs BG Pathum United [Đang đá]
+https://live1.hztx2020.com/live/14176674_31567d317c189a7cd7b157271cfbd12b_autoChange.m3u8?auth_key=1798043393-0-0-35f33f21bd772dd0d3a371c5de32cbc1
+#EXTINF:-1 tvg-id="" tvg-name="LIVE KF Laci vs Skenderbeu Korca" tvg-logo="https://media2.16m50.tv/media/club/3387.webp" group-title="truct-tiep live",LIVE KF Laci vs Skenderbeu Korca [1']
 #EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT: http-referrer=https://tructiep-hd.club/
-https://live4.hztx2020.com/live/14176673_f22a847546c07dcc030bc5ceefa6ea93_autoChange.m3u8?auth_key=1798041586-0-0-b5b21d5f86c98d74c6cbfe098aaec558
+https://live.hztx2020.com/live/14163088_cee0ae7770b193b4aaca897efc910bba_autoChange.m3u8?auth_key=1798044950-0-0-71d16e600c2724586772ba5e5259eec7
