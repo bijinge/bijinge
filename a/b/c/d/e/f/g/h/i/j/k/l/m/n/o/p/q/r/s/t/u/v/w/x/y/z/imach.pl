@@ -4,22 +4,22 @@ https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp", ⚠️  00:00-02:00 WIB - New York Knicks vs San Antonio Spurs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.sportslive.wine/
-https://live-en.aisports.cc/moviebox/298828677717058128_1_7461384223795434544/playlist.m3u8?sign=6931237fdbb0ab3d4af4e996ce9bcfd1&t=1798218277
+https://live-en.aisports.cc/moviebox/298828677717058128_1_7461384223795434544/playlist.m3u8?sign=2abde62e91ba3c6a5a951995a2cf0eef&t=1798220455
 #EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/basketball.webp", ⚠️  00:00-02:00 WIB - New York Knicks vs San Antonio Spurs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://pullal-ac.njyg56.com/
-https://pullal-ac.njyg56.com/live/sd-6wXrYAxQJg7UXU3YBg.m3u8?auth_key=1798219140-0-0-f54a8248b0ba096968e06f8f19ab69ff
+https://pullal-ac.njyg56.com/live/sd-6wXrYAxQJg7UXU3YBg.m3u8?auth_key=1798221420-0-0-d9aef30bbdcafe93d6fb7cc2f4cec742
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp", ⚠️  00:30-02:30 WIB - HC Siazar vs Sloboda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-tob.yiom1.com/
+https://pullws-tob.yiom1.com/sport/201_6192845_1/playlist.m3u8?wsSecret=93fb14a129e504540b7a111bb3f58e07&wsABSTime=6B2EAE6C
+#EXTINF:-1 tvg-url="" group-title=" 🛡️SIARAN LANGSUNG🛡️" tvg-id="" tvg-logo="https://static.vipbox.ga/img/home/hockey.webp", ⚠️  00:30-02:30 WIB - HC Siazar vs Sloboda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://pullws-ac.yiom1.com/
+https://pullws-ac.yiom1.com/sport/201_6192845_1.flv?wsSecret=f4ee855a216c5d1d100aca59dc1eaa5f&wsABSTime=6B2EAD40
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://i.ytimg.com/vi/i0kUK1CAljI/default.jpg?v=59", ⚠️ ⏳ 09:36-11:36 WIB - AM 45 LIVE - U  ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=am45liveu_1798277760.0
 #EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://i.ytimg.com/vi/QrXO8k4PpFE/default.jpg?v=16", ⚠️ ⏳ 12:30-14:30 WIB - PM 25 LIVE -  ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=pm25live_1798288200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/football/competition/7cc4e152c3bd41bc7f6658cc6ef88eae.png", ⚠️ ⏳ 22:00-00:00 WIB - ] 1920X1080 ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1920x1080_1798322400.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/basketball/team/b7ceee3b48fa0f0bcf1a705348539cbb.png", ⚠️ ⏳ 22:30-00:30 WIB - ] 1280X720 ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1280x720_1798324200.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/football/team/05e87b1dbb904915a4a97fc095b73d20.png", ⚠️ ⏳ 22:35-00:35 WIB - ] 1280X720 ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1280x720_1798324500.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/football/team/05e87b1dbb904915a4a97fc095b73d20.png", ⚠️ ⏳ 22:35-00:35 WIB - ] 1920X1080 ∆
-https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1920x1080_1798324500.0
-#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/basketball/team/f1927a27cf6e35dcc5286dde124d6b46.png", ⚠️ ⏳ 23:00-01:00 WIB - ] 1280X720 ∆
+#EXTINF:-1 group-title="📅 JADWAL 24 JAM" tvg-logo="https://img-prod.51lxlg.com/basketball/competition/0b7c31e0aed62cb7f4188466e936568c.png", ⚠️ ⏳ 23:00-01:00 WIB - ] 1280X720 ∆
 https://bhns.bhns.workers.dev/?url=http://0.now1.tv:80/CC///CC.php?m=1280x720_1798326000.0
