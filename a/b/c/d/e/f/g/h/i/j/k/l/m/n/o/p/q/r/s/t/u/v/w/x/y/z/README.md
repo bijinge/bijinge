@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui:** 26-12-2026 03:35 WIB
+**Diperbarui:** 26-12-2026 04:15 WIB
 
 ### LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok
@@ -7,6 +7,7 @@
 -  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok
 -  **[KS]** ⚠️MNC TV⚠️ tidak cocok
 -  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok
+-  **[TIME]** ∆NBA | BOSTON CELTICS VS MIAMI HEAT [62-41] (02:30 WIB)∆ → Boston Celtics vs Miami Heat
 -  **[TIME]** ∆BASKET NATIONAL BASKETBALL ASSOCIATION BOSTON CELTICS VS MIAMI HEAT [2026-12-26 02:30] 1920X1080 [VIP TES]∆ → Boston Celtics vs Miami Heat
 -  **[TIME]** ∆BASKET NATIONAL BASKETBALL ASSOCIATION BOSTON CELTICS VS MIAMI HEAT [2026-12-26 02:30] 1920X1080 [VIP TES]∆ → Boston Celtics vs Miami Heat
 -  **[TIME]** ∆BASKET NATIONAL BASKETBALL ASSOCIATION BOSTON CELTICS VS MIAMI HEAT [2026-12-26 02:30] 1920X1080 [VIP TES]∆ → Boston Celtics vs Miami Heat
