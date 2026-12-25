@@ -1,5 +1,5 @@
 # LAPORAN
-**Diperbarui:** 25-12-2026 12:35 WIB
+**Diperbarui:** 25-12-2026 13:31 WIB
 
 ### LIVE1.M3U
 -  **[KS]** ⚠️SCTV⚠️ tidak cocok
@@ -7,37 +7,32 @@
 -  **[KS]** ⚠️INDOSIAR⚠️ tidak cocok
 -  **[KS]** ⚠️MNC TV⚠️ tidak cocok
 -  **[KS]** ⚠️TVRI SPORT⚠️ tidak cocok
-- ⚠️ **[EVENT]** ∆OLAHRAGA JAPANESE UNIVERSITY CHAMPIONSHIP TOKAI UNIVERSITY VS TOYO UNIVERSITY [2026-12-25 11:00] 1280X720 [VIP TES]∆
-- ⚠️ **[EVENT]** ∆OLAHRAGA JAPANESE UNIVERSITY CHAMPIONSHIP TOKAI UNIVERSITY VS TOYO UNIVERSITY [2026-12-25 11:00] 1280X720 [VIP TES]∆
-- ⚠️ **[EVENT]** ∆OLAHRAGA JAPANESE UNIVERSITY CHAMPIONSHIP TOKAI UNIVERSITY VS TOYO UNIVERSITY [2026-12-25 11:00] 1920X1078 [VIP TES]∆
-- ⚠️ **[EVENT]** ∆OLAHRAGA JAPANESE UNIVERSITY CHAMPIONSHIP TOKAI UNIVERSITY VS TOYO UNIVERSITY [2026-12-25 11:00] 1920X1078 [VIP TES]∆
 - ⚠️ **[EVENT]** ∆[26-12-2026] (15:22 WIB) JAVA UNITED FC VS DEWA UNITED BANTEN FC - BRI SUPER LEAGUE∆
 - ⚠️ **[EVENT]** ∆INSIDE OUT ASIA: SUPER LEAGUE [02:00 - 03:00]∆
 - ⚠️ **[BASI]** ∆ESPORTS PLAY & PRO [10:30 - 11:00]∆
-- ⚠️ **[EVENT]** ∆ESPORTS SPECTATOR BY SL [11:30 - 12:00]∆
+- ⚠️ **[BASI]** ∆ESPORTS SPECTATOR BY SL [11:30 - 12:00]∆
+- ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [12:30 - 13:00]∆
 - ⚠️ **[EVENT]** ∆ALTER EGO ESPORTS [17:00 - 17:30]∆
 - ⚠️ **[EVENT]** ∆ESPORTS SPECTATOR BY SL [18:30 - 19:00]∆
-- ⚠️ **[EVENT]** ∆TOKAI UNIVERSITY VS TOYO UNIVERSITY - JAPANESE UNIVERSITY CHAMPIONSHIP [FT] (1-1) 11:00 WIB 25-12-2026∆
 - ⚠️ **[EVENT]** ∆PWD SPORTS CLUB VS BASHUNDHARA KINGS [15:30 WIB 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆DIREBORN VS RYVEX ESPORTS [11:00 WIB 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [22:14 24/12/2026]∆
-- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE 24/7 [22:14 24/12/2026]∆
-- ⚠️ **[EVENT]** ∆BERSERK LEAGUE 24/12/2026 - NIGHT SESSION [21:56 24/12/2026]∆
-- ⚠️ **[EVENT]** ∆EAFC 27  NEW  CAREER MODE [00:24 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆BERSERK LEAGUE 25/12/2026 - NIGHT SESSION WITH LIVE COMMENTARY [02:39 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE EHOCKEY - 25/12/2026 - NIGHT SESSION [02:41 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆ZHENG WEIGANG DING KEYUN VS JIANG ZHENBANG ZHANG CHI [14:30 WIB 25/12/2026]∆
+- ⚠️ **[BASI]** ∆DIREBORN VS RYVEX ESPORTS [11:00 WIB 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆A NIGHT OF BEING NAUGHTY AND NICE IN A BATTLE OF WAR [03:21 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆JAPAN  DAY 444 OF BEING HOMELESS [03:49 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆BERSERK LEAGUE 25/12/2026 - MORNING SESSION WITH LIVE COMMENTARY [06:02 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆BABUUUUU!!!(LEAGUE OF LEGENDS)[(PA-TEICAN JIA KE , ZI FEN ZHUAN YONG NOABATA-WOCHI TSUVTUBERHAVCCAN JIA TOPEI XIN MOOK)]  [04:35 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆KINGCAPSPORTS LIVE [04:42 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆BOOGLECORD LEAGUE 7 REGULAR SEASON | !DISCORD [04:58 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆[(XUE !!)] NI-TOUO-KINGUNOLIAN XI !!NANBA-ZU3 [05:01 25/12/2026]∆
-- ⚠️ **[EVENT]** ∆3V3 LEAGUE [05:24 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆BEING RUSSIAN | DONATE PLEASE I'M DYING [05:29 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆PREMIER SOLOCOOLEST VTUBER IN THE WORLDDD !GIVEAWAY !SHOP [05:38 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE BOWL [05:40 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆ISHCHU BUST NA FUT CHAMPIONS [05:48 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE EHOCKEY - 25/12/2026 - MORNING SESSION [05:49 25/12/2026]∆
+- ⚠️ **[EVENT]** ∆BERSERK LEAGUE 25/12/2026 - MORNING SESSION [06:02 25/12/2026]∆
 - ⚠️ **[EVENT]** ∆18+ PARTNERED STREAM!! THANK YOU FOR ALL THE  ! #PICKKICK #KICKPARTNER || #F12KICKFAM ||  STREAM 855 [21:00 24/12/2026]∆
-- ⚠️ **[EVENT]** ∆VALHALLA LEAGUE BOWL [21:40 24/12/2026]∆
 - ⚠️ **[EVENT]** ∆WARSAKEN BLITZ CLASSIC - NASHVILLELOU LIVE - PRESENTED BY DKDB NFL DRAFT PROJECTIONS AT DRAFTKING.COM [23:17 23/12/2026]∆
 - ⚠️ **[EVENT]** ∆MERRY CHRISTMAS! | VERIFICATION GRIND! | DRINKS AND CIGARS | #F12KICKFAM [23:54 24/12/2026]∆
-- ⚠️ **[EVENT]** ∆[LIVE] LINK TRUC TIEP DIREBORN VS RYVEX ESPORTS 11:00 NGAY 25/12 (11:00 - 25/12)∆
+- ⚠️ **[BASI]** ∆LINK TRUC TIEP DIREBORN VS RYVEX ESPORTS 11:00 NGAY 25/12 (14:00 - 25/12)∆
 - ⚠️ **[EVENT]** ∆LINK TRUC TIEP PWD SPORTS CLUB VS BASHUNDHARA KINGS 15:30 NGAY 25/12 (15:30 - 25/12)∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  BALI UNITED [VS] PERSEBAYA SURABAYA [15:30 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  BALI UNITED [VS] PERSEBAYA SURABAYA [15:30 WIB 26/12/2026] [SVR-BHNS 2] ∆
@@ -52,18 +47,18 @@
 - ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  BURIRAM UNITED [VS] TRUE BANGKOK UNITED [18:00 WIB 26/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  PT PRACHUAP FC [VS] AYUTTHAYA UNITED [18:30 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  PT PRACHUAP FC [VS] AYUTTHAYA UNITED [18:30 WIB 26/12/2026] [SVR-BHNS 2] ∆
-- ⚠️ **[EVENT]** ∆ THAI LEAGUE 2  CHAINAT HORNBILL FC [VS] BEC TERO SASANA [19:00 WIB 25/12/2026] [SVR-BHNS 1] ∆
-- ⚠️ **[EVENT]** ∆ THAI LEAGUE 2  CHAINAT HORNBILL FC [VS] BEC TERO SASANA [19:00 WIB 25/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  GARUDAYAKSA FC [VS] ISENMULANG KALTENG [19:00 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  GARUDAYAKSA FC [VS] ISENMULANG KALTENG [19:00 WIB 26/12/2026] [SVR-BHNS 2] ∆
+- ⚠️ **[EVENT]** ∆ THAI LEAGUE 2  CHAINAT HORNBILL FC [VS] BEC TERO SASANA [19:00 WIB 25/12/2026] [SVR-BHNS 1] ∆
+- ⚠️ **[EVENT]** ∆ THAI LEAGUE 2  CHAINAT HORNBILL FC [VS] BEC TERO SASANA [19:00 WIB 25/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  PSS SLEMAN [VS] PERSATUAN SEPAKBOLA INDONESIA JAKARTA [19:00 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ INDONESIAN SUPER LEAGUE  PSS SLEMAN [VS] PERSATUAN SEPAKBOLA INDONESIA JAKARTA [19:00 WIB 26/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ VIETNAM NATIONAL CHAMPION LEAGUE  CONG AN HO CHI MINH CITY [VS] DONG NAI [19:15 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ VIETNAM NATIONAL CHAMPION LEAGUE  CONG AN HO CHI MINH CITY [VS] DONG NAI [19:15 WIB 26/12/2026] [SVR-BHNS 2] ∆
-- ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  SINGHA CHIANGRAI UNITED [VS] RAYONG FC [19:30 WIB 26/12/2026] [SVR-BHNS 1] ∆
-- ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  SINGHA CHIANGRAI UNITED [VS] RAYONG FC [19:30 WIB 26/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ ENGLISH PREMIER LEAGUE  ASTON VILLA [VS] LEEDS UNITED [19:30 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ ENGLISH PREMIER LEAGUE  ASTON VILLA [VS] LEEDS UNITED [19:30 WIB 26/12/2026] [SVR-BHNS 2] ∆
+- ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  SINGHA CHIANGRAI UNITED [VS] RAYONG FC [19:30 WIB 26/12/2026] [SVR-BHNS 1] ∆
+- ⚠️ **[EVENT]** ∆ THAI LEAGUE 1  SINGHA CHIANGRAI UNITED [VS] RAYONG FC [19:30 WIB 26/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ ENGLISH PREMIER LEAGUE  TOTTENHAM HOTSPUR [VS] BOURNEMOUTH AFC [22:00 WIB 26/12/2026] [SVR-BHNS 1] ∆
 - ⚠️ **[EVENT]** ∆ ENGLISH PREMIER LEAGUE  TOTTENHAM HOTSPUR [VS] BOURNEMOUTH AFC [22:00 WIB 26/12/2026] [SVR-BHNS 2] ∆
 - ⚠️ **[EVENT]** ∆ [UPCOMING] WOMEN'S KOREAN V-LEAGUE 2026/27 * JUNGKWANGJANG VS GS CALTEX (14:00 WIB * 25/12/2026)∆
@@ -77,12 +72,12 @@
 - ⚠️ **[EVENT]** ∆FOOLAD KHOZESTAN VS GOL GOHAR FC [TGL 25/12 20:30 WIB] -- IRAN PRO LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆SHABAB AL AHLI VS AL WAHDA(UAE) [TGL 25/12 22:40 WIB] -- UNITED ARAB EMIRATES ADNOC PRO-LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆BURIRAM UNITED VS TRUE BANGKOK UNITED [TGL 26/12 18:00 WIB] -- THAI LEAGUE 1 (SERVER 1)∆
+- ⚠️ **[EVENT]** ∆ASTON VILLA VS LEEDS UNITED [TGL 26/12 19:30 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆BOLTON WANDERERS VS BURNLEY [TGL 26/12 19:30 WIB] -- ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆CLUB BRUGGE VS RC SPORTING CHARLEROI [TGL 26/12 19:30 WIB] -- BELGIAN PRO LEAGUE (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆ASTON VILLA VS LEEDS UNITED [TGL 26/12 19:30 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆TOTTENHAM HOTSPUR VS BOURNEMOUTH AFC [TGL 26/12 22:00 WIB] -- ENGLISH PREMIER LEAGUE (SERVER 1)∆
 - ⚠️ **[EVENT]** ∆WOLVERHAMPTON WANDERERS VS SWANSEA CITY [TGL 26/12 22:00 WIB] -- ENGLISH FOOTBALL LEAGUE CHAMPIONSHIP (SERVER 1)∆
-- ⚠️ **[EVENT]** ∆WASHINGTON WIZARDSVSPORTLAND TRAIL BLAZERS|1D 12H 27M 5S|SUNDAY 27 DECEMBER 2026 01:00:00 WIB(BLV POCARI)∆
+- ⚠️ **[EVENT]** ∆WASHINGTON WIZARDSVSPORTLAND TRAIL BLAZERS|1D 11H 34M 53S|SUNDAY 27 DECEMBER 2026 01:00:00 WIB(BLV POCARI)∆
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE GOYANG SONO SKYGUNNERS VS ULSAN MOBIS PHOEBUS [2026-12-25 12:00] 1280X720 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE GOYANG SONO SKYGUNNERS VS ULSAN MOBIS PHOEBUS [2026-12-25 12:00] 1280X720 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE GOYANG SONO SKYGUNNERS VS ULSAN MOBIS PHOEBUS [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
@@ -91,8 +86,12 @@
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [2026-12-25 12:00] 1280X720 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKET KOREAN BASKETBALL LEAGUE CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP JUMONJI GAKUIN UNIVERSITY WOMEN VS TOYO UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1080 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP JUMONJI GAKUIN UNIVERSITY WOMEN VS TOYO UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1080 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP JUMONJI GAKUIN UNIVERSITY WOMEN VS TOYO UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP JUMONJI GAKUIN UNIVERSITY WOMEN VS TOYO UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP CHUKYO UNIVERSITY WOMEN VS NIHON UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1080 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP CHUKYO UNIVERSITY WOMEN VS NIHON UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1080 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP CHUKYO UNIVERSITY WOMEN VS NIHON UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆OLAHRAGA JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP CHUKYO UNIVERSITY WOMEN VS NIHON UNIVERSITY WOMEN [2026-12-25 12:00] 1920X1078 [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[KS]** ∆BASKET KOREAN BASKETBALL LEAGUE: CHANGWON LG FALCONS VS. DAEGU PETROLEUM CORPORATION PEGASUS [LIVE] [VIP TES]∆ tidak cocok
@@ -115,93 +114,35 @@
 -  **[KS]** ∆LIVE DON'T MISS THE POPULAR GAMES OF THE TAIWAN BASKETBALL LEAGUE! LET YOU HIT EVERY HIGHLIGHT MOMENT [LIVE] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆LIVE DON'T MISS THE POPULAR GAMES OF THE TAIWAN BASKETBALL LEAGUE! LET YOU HIT EVERY HIGHLIGHT MOMENT [LIVE] [VIP TES]∆ tidak cocok
 -  **[KS]** ∆LIVE DON'T MISS THE POPULAR GAMES OF THE TAIWAN BASKETBALL LEAGUE! LET YOU HIT EVERY HIGHLIGHT MOMENT [LIVE] [VIP TES]∆ tidak cocok
--  **[KS]** ∆SM ESPORTS VS YOUR GUILD GUILD TEST LIVE4VS41VS1 ROAD TO 5K SUBSCRIBERS [SHIVAM MANDAL007] [VIP TES]∆ tidak cocok
--  **[KS]** ∆LNKAA KII HAAR [TOP SECRET SPORTS] [VIP TES]∆ tidak cocok
--  **[KS]** ∆TRANSPORTING PIXAR CARS & FRUITS WITH COLORED & JOHN DEERE VS CLAAS VS TRACTORS - BEAMNG.DRIVE #962 [DRIVE WAY] [VIP TES]∆ tidak cocok
--  **[KS]** ∆SCTV FHD 1∆ tidak cocok
--  **[KS]** ∆SCTV FHD 2∆ tidak cocok
--  **[KS]** ∆SCTV V+∆ tidak cocok
--  **[KS]** ∆SCTV∆ tidak cocok
--  **[KS]** ∆SCTV [VIP TES]∆ tidak cocok
--  **[KS]** ∆RCTI (V+B)∆ tidak cocok
--  **[KS]** ∆RCTI WORLD∆ tidak cocok
--  **[KS]** ∆RCTI (R+B)∆ tidak cocok
--  **[KS]** ∆RCTI FHD 1∆ tidak cocok
--  **[KS]** ∆RCTI FHD 2∆ tidak cocok
--  **[KS]** ∆RCTI [VIP TES]∆ tidak cocok
--  **[KS]** ∆INDOSIAR (MY)∆ tidak cocok
--  **[KS]** ∆INDOSIAR V+∆ tidak cocok
--  **[KS]** ∆INDOSIAR (1)∆ tidak cocok
--  **[KS]** ∆INDOSIAR FHD∆ tidak cocok
--  **[KS]** ∆INDOSIAR DIGITAL∆ tidak cocok
--  **[KS]** ∆INDOSIAR HD∆ tidak cocok
--  **[KS]** ∆INDOSIAR [VIP TES]∆ tidak cocok
--  **[KS]** ∆MNCTV - FHD∆ tidak cocok
--  **[KS]** ∆MNC TV (V+)∆ tidak cocok
--  **[KS]** ∆MNC TV (R+B)∆ tidak cocok
--  **[KS]** ∆MNC TV (RCTI+)∆ tidak cocok
--  **[KS]** ∆MNC TV [VIP TES]∆ tidak cocok
--  **[KS]** ∆TVRI SPORT [VIP TES]∆ tidak cocok
--  **[KS]** ∆ASTRO BADMINTON∆ tidak cocok
--  **[KS]** ∆ASTRO BADMINTON 2∆ tidak cocok
--  **[KS]** ∆ASTRO SPORTS PLUS∆ tidak cocok
--  **[KS]** ∆ASTRO PREMIER LEGUEA 2∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 1∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 10∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 2∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 3∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 4∆ tidak cocok
--  **[KS]** ∆HBOMAX PREMIERE 5∆ tidak cocok
--  **[KS]** ∆WELLBEING TV∆ tidak cocok
--  **[KS]** ∆SPORT FISHING TV∆ tidak cocok
--  **[KS]** ∆SPOTV∆ tidak cocok
--  **[KS]** ∆BEINSPORTS 1∆ tidak cocok
--  **[KS]** ∆BEINSPORTS 2∆ tidak cocok
--  **[KS]** ∆BEINSPORTS EXTRA∆ tidak cocok
--  **[KS]** ∆SPOTV 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 1∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
--  **[KS]** ∆CCTV-GOLF & TENNIS∆ tidak cocok
--  **[KS]** ∆T SPORTS 7∆ tidak cocok
--  **[KS]** ∆LIKE GECKO) CHROME/149.0.0.0 SAFARI/537.36",GO3 SPORT 1∆ tidak cocok
--  **[KS]** ∆FIGHT SPORTS∆ tidak cocok
--  **[KS]** ∆TNT SPORTS 2∆ tidak cocok
--  **[KS]** ∆STRONGMAN CHAMPIONS LEAGUE∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS EXTRA ID∆ tidak cocok
--  **[KS]** ∆ONE CHAMPIONSIP∆ tidak cocok
--  **[KS]** ∆CHAMPIONS GOLF 1∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok
--  **[KS]** ∆F1 TV∆ tidak cocok
--  **[KS]** ∆TNT SPORT 2∆ tidak cocok
--  **[KS]** ∆SPOTV 2∆ tidak cocok
--  **[KS]** ∆SPORTSTARS∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 2∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 3∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 2∆ tidak cocok
--  **[KS]** ∆BEIN SPORTS 3∆ tidak cocok
--  **[KS]** ∆SPOTV 1∆ tidak cocok
--  **[KS]** ∆SPOTV 2∆ tidak cocok
--  **[KS]** ∆SPORTSTARS∆ tidak cocok
--  **[KS]** ∆DIREBORN VS RYVEX ESPORTS∆ tidak cocok
--  **[KS]** ∆XTREM SPORTS∆ tidak cocok
--  **[KS]** ∆SPORTS TV [VIP TES]∆ tidak cocok
--  **[KS]** ∆XTREM SPORTS [VIP TES]∆ tidak cocok
--  **[KS]** ∆LIGA SENTRA ID [VIP TES]∆ tidak cocok
--  **[KS]** ∆SCTV (VIDIO)∆ tidak cocok
--  **[KS]** ∆RCTI (R+)∆ tidak cocok
--  **[KS]** ∆INDOSIAR (VIDIO)∆ tidak cocok
--  **[KS]** ∆MNC TV (R+)∆ tidak cocok
--  **[KS]** ∆MNC TV WORLD (V+)∆ tidak cocok
--  **[KS]** ∆TVRI SPORT∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 2 (V+)∆ tidak cocok
--  **[KS]** ∆SPORTSTARS 3 (V+)∆ tidak cocok
--  **[KS]** ∆FIGHT SPORTS (V+)∆ tidak cocok
--  **[KS]** ∆MOTOGP∆ tidak cocok
--  **[KS]** ∆WEDOSPORTS∆ tidak cocok
--  **[KS]** ∆ONE SPORTS∆ tidak cocok
 -  **[TIME]** ∆OK SAVINGSBANK VS KOREAN AIR [MEN'S/WOMEN'S KOREANV-LEAGUE] [12:00 WIB] [480P]∆ → Goyang Sono vs Mobis Phoebus
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI CHANG ZHI JI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆CBLLIAN SAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE FU WU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU YI YU MAO QIU ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 10HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 11HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HUO JIAN SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 13HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SAI ER BI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆TI TAN LAN YU ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆ZHAO XIN TONG WEI LAI KE QI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XIAO TE SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE SHI PIN JING XUAN ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 12HAO ZHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 1TAI JIE SHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆DING JUN HUI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA YU MAO QIU FU TAI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆XI JIN SI SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIN DAN ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU HUN SHUANG ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆YU MAO QIU LIANG WANG ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆LUO BU SAI SHI ZHUAN CHANG ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆SI NUO KE REN WU ZHI ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
+-  **[KS]** webp" group-title="♪LIVE SPORTS VIP♪",∆HU YA SI NUO KE 2TAI JIE SHUO ∆ tidak cocok
 -  **[KS]** ∆LIVE CERAMICA CLEOPATRA VS AL AHLY CAIRO | EGYPT PREMIER LEAGUE∆ tidak cocok
 -  **[TIME]** ∆BASKETBALL GOYANG SONO SKYGUNNERS VS PHOEBUS [25 DEC 2026 12:00] [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL GOYANG SONO SKYGUNNERS VS PHOEBUS [SVR2] [25 DEC 2026 12:00] [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
@@ -209,7 +150,6 @@
 -  **[TIME]** ∆BASKETBALL CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [SVR2] [25 DEC 2026 12:00] [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [25 DEC 2026 12:00] [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS [SVR2] [25 DEC 2026 12:00] [VIP TES]∆ → Goyang Sono vs Mobis Phoebus
--  **[TIME]** ∆TENNIS - ARYNA SABALENKA VS NAOMI OSAKA VS ARYNA SABALENKA [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL - GOYANG CARROT JUMPERS VS MOBIS PHOEBUS [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL - GOYANG CARROT JUMPERS VS MOBIS PHOEBUS [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL - GOYANG CARROT JUMPERS VS MOBIS PHOEBUS [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
@@ -217,30 +157,42 @@
 -  **[TIME]** ∆BASKETBALL - LG SAKERS VS INCHEON [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL - LG SAKERS VS INCHEON [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
 -  **[TIME]** ∆BASKETBALL - CHANGWON LG SAKERS VS DAEGU KOGAS PEGASUS VS CHANGWON LG SAKERS [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
--  **[TIME]** ∆MOTOGP CHANNEL 1 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 2 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 3 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 4 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 5 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 6 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 7 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 8 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 9 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 10 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 11 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 12 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 13 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 14 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 15 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 16 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 17 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆MOTOGP CHANNEL 18 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆F1 CHANNEL 10 [25/12 12:23 WIB]∆ → HC Metallist vs HC Partizan
--  **[KS]** ∆[STANDBY] BRI SUPER LEAGUE - PERSIB BANDUNG VS BHAYANGKARA LAMPUNG∆ tidak cocok
--  **[KS]** ∆FORMULA 1 - CHRISTMAS SPECIAL | DAZN F1∆ tidak cocok
--  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [12:33 25-12-2026 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆DIREBORN VS RYVEX ESPORTS [TES VIP] [12:33 25-12-2026 WIB]∆ → HC Metallist vs HC Partizan
--  **[TIME]** ∆ALTER EGO ESPORTS [12:30 - 13:00]∆ → HC Metallist vs HC Partizan
+-  **[TIME]** ∆TENNIS - ARYNA SABALENKA VS NAOMI OSAKA VS ARYNA SABALENKA [12:00 25/12/26]∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆MOTOGP CHANNEL 1 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 2 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 3 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 4 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 5 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 6 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 7 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 8 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 9 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 10 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 11 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 12 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 13 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 14 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 15 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 16 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 17 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆MOTOGP CHANNEL 18 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆F1 CHANNEL 10 [25/12 13:19 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[TIME]** ∆AFC AJAX VS DEN BOSCH [TES VIP] [13:23 25-12-2026 WIB]∆ → Ningbo Waves vs Shenyang Seagulls
+-  **[KS]** ∆WEDOSPORTS∆ tidak cocok
+-  **[KS]** ∆ONE SPORTS∆ tidak cocok
+-  **[KS]** ∆MNCTV (VS OS6)∆ tidak cocok
+-  **[KS]** ∆MNCTV (R+)∆ tidak cocok
+-  **[KS]** ∆MNCTV WORLD∆ tidak cocok
+-  **[KS]** ∆SCTV (V1)∆ tidak cocok
+-  **[KS]** ∆SCTV (V2)∆ tidak cocok
+-  **[KS]** ∆SCTV (OXY)∆ tidak cocok
+-  **[KS]** ∆RCTI (VS)∆ tidak cocok
+-  **[KS]** ∆RCTI (R+)∆ tidak cocok
+-  **[KS]** ∆RCTI WORLD∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (V1)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (V2)∆ tidak cocok
+-  **[KS]** ∆INDOSIAR (OXY)∆ tidak cocok
+-  **[KS]** ∆TVRI SPORT∆ tidak cocok
 -  **[KS]** ∆MAKMUR JAYA ESPORTS (48 EPISODES) | RATED : PG-13∆ tidak cocok
 -  **[KS]** ∆GRAND FINAL CBN CHAMPIONSHIP SERIES SEASON 5∆ tidak cocok
 -  **[KS]** ∆DUEL SENGIT DI LAPANGAN: SPORTIVITAS SHIN TAE-YONG DAN PATRICK KLUIVERT∆ tidak cocok
@@ -248,18 +200,33 @@
 -  **[KS]** ∆SEJARAH INDONESIA: KONFLIK SAMPIT DI KALIMATAN∆ tidak cocok
 -  **[KS]** ∆SPORTY-CAR-DREAMS-HIDDEN-COSTS!∆ tidak cocok
 -  **[KS]** ∆CHELSEA-REKRUT-PELATIH-BASKET-AIB-KURNIA_67∆ tidak cocok
+-  **[TIME]** ∆JUMONJI GAKUIN UNIVERSITY WOMEN VS TOYO UNIVERSITY WOMEN - JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP [FT] (1-1) 12:00 WIB 25-12-2026∆ → Goyang Sono vs Mobis Phoebus
+-  **[TIME]** ∆CHUKYO UNIVERSITY WOMEN VS NIHON UNIVERSITY WOMEN - JAPANESE WOMEN'S UNIVERSITY CHAMPIONSHIP [FT] (0-0) 12:00 WIB 25-12-2026∆ → Goyang Sono vs Mobis Phoebus
 -  **[KS]** ∆KINGCAP702 -- KINGCAPSPORTS LIVE∆ tidak cocok
--  **[KS]** ∆BIGSEANVR -- MERRY UNCMAS | SPORTS BETTING RESEARCH  | $1000 BANKROLL U CHALLENGE | !BANKROLL | !DISCORD∆ tidak cocok
 -  **[KS]** ∆MENHIKS -- SOBOLENKO A VS OSAKA N ( LEGKII TENNIS)∆ tidak cocok
 -  **[KS]** ∆957THEFAN -- SPORTSRADIO 610 LIVESTREAM∆ tidak cocok
--  **[KS]** ∆ZENITH9GAMING -- PHILADELPHIA EAGLES VS HOUSTON TEXANS LIVE NFL WATCH PARTY LIVE PLAY BY PLAY & SCORE + MADDEN SIMULATION & GAMEPLAY∆ tidak cocok
 -  **[KS]** ∆CROWDNOVA --  PHILADELPHIA EAGLES VS HOUSTON TEXANS / NFL NIGHT PARTY / LIVE SCORE + MADDEN 27 SIMULATION∆ tidak cocok
--  **[KS]** ∆THELIVINGLEAGUE -- THE LIVING LEAGUE  TYPE !JOIN TO START YOUR FOOTBALL CAREER | LIVE 3D FOOTBALL SIM∆ tidak cocok
 -  **[KS]** ∆NSGOL -- PHILADELPHIA EAGLES VS HOUSTON TEXANS LIVE NFL-SIMULATION∆ tidak cocok
--  **[KS]** ∆E_FOOTVOLLEY --  EFOOTVOLLEY |  LIGA NACIONAL DE FUTEVOLEI∆ tidak cocok
+-  **[KS]** ∆WALTERFOOTBALL -- WEEK 16 NFL PICKS∆ tidak cocok
+-  **[KS]** ∆NBA2K23Z∆ tidak cocok
+-  **[KS]** ∆FF16SHI KUANG ∆ tidak cocok
+-  **[KS]** ∆NBA2K23Z∆ tidak cocok
+-  **[KS]** ∆NBAZUO YOU JUN ∆ tidak cocok
+-  **[KS]** ∆NBAHUO LONG GUO ∆ tidak cocok
 -  **[KS]** ∆COME CHILL!!WE ROBBIN AND RUNNIN  DEGEN AND ENJOYING BEING HOME GAMING∆ tidak cocok
--  **[KS]** ∆[LIVE 53M | MO BAI KONG LAI  PINKYSPICE XIN MENBA- |  368]∆ tidak cocok
--  **[KS]** ∆[LIVE 1H | 5GZI DA MO [SOS]UTAUTAULIN NONIZIIROKIYANBASU |  368]∆ tidak cocok
+-  **[KS]** ∆[LIVE 28M | SEMITOTSUPURANKA-SRANBASADA-KOGACHIYANNOCHIBARIMASU |  1434]∆ tidak cocok
+-  **[KS]** ∆SMART FM PEKANBARU∆ tidak cocok
+-  **[KS]** ∆ADITYA FM PEKANBARU∆ tidak cocok
+-  **[KS]** ∆RRI - PRO2 PEKANBARU∆ tidak cocok
+-  **[KS]** ∆MNC TRIJAYA SURABAYA LANGSUNG∆ tidak cocok
+-  **[KS]** ∆VALVOLINE FM∆ tidak cocok
+-  **[KS]** ∆MNC TRIJAYA 104.7 FM LANGSUNG∆ tidak cocok
+-  **[KS]** ∆RRI - PRO1 PEKANBARU∆ tidak cocok
+-  **[KS]** ∆MNC TRIJAYA MANDAILING NATAL LANGSUNG∆ tidak cocok
+-  **[KS]** ∆RRI - PRO4 PEKANBARU∆ tidak cocok
+-  **[KS]** ∆MNC TRIJAYA FM 87.6∆ tidak cocok
+-  **[KS]** ∆HAXNBAUER RADIO∆ tidak cocok
+-  **[KS]** ∆SPORTIFY - K-POP WORKOUT∆ tidak cocok
 -  **[KS]** ∆[EGYPT PREMIER LEAGUE] PETROJET VS MODERN SPORT (FAWA)∆ tidak cocok
 -  **[KS]** ∆[LIVE EVENT] SPORTSCENTER | DISNEY+ (TVF90)∆ tidak cocok
 -  **[KS]** ∆[NBA] CHICAGO BULLS VS MIAMI HEAT | NBA LEAGUE PASS 5 (STRMXHD)∆ tidak cocok
@@ -282,8 +249,92 @@
 -  **[TIME]** ∆[LIVE] MEN'S KOREAN V-LEAGUE 2026/27 * OK SAVINGSBANK VS KOREAN AIR (12:00 WIB * 25/12/2026)∆ → Goyang Sono vs Mobis Phoebus
 -  **[KS]** ∆DUBAI UNITED VS KHOR FAKKAN SSC [LIVE] -- UNITED ARAB EMIRATES ADNOC PRO-LEAGUE (SERVER 1)∆ tidak cocok
 -  **[KS]** ∆AL-AIN FC VS AJMAN [LIVE] -- UNITED ARAB EMIRATES ADNOC PRO-LEAGUE (SERVER 1)∆ tidak cocok
--  **[KS]** ∆TOTTENHAM HOTSPUR [[VS]] BOURNEMOUTH AFC [2006M]∆ tidak cocok
+-  **[KS]** ∆TOTTENHAM HOTSPUR [[VS]] BOURNEMOUTH AFC [1954M]∆ tidak cocok
 -  **[KS]** ∆DATANBAB∆ tidak cocok
+-  **[KS]** ∆NBC SPORTS | PREMIER LEAGUE∆ tidak cocok
+-  **[KS]** ∆NBC SPORTS∆ tidak cocok
+-  **[KS]** ∆MOTOGP TV∆ tidak cocok
+-  **[KS]** ∆MOTOGP TV RUSIA∆ tidak cocok
+-  **[KS]** ∆DD SPORTS∆ tidak cocok
+-  **[KS]** ∆N SPORTS∆ tidak cocok
+-  **[KS]** ∆FUBO SPORTS INDIA | SERVER 1∆ tidak cocok
+-  **[KS]** ∆FUBO SPORTS INDIA | SERVER 2∆ tidak cocok
+-  **[KS]** ∆PREMIER SPORTS 1 UK∆ tidak cocok
+-  **[KS]** ∆FSBL SPORTS∆ tidak cocok
+-  **[KS]** ∆OMAN SPORT∆ tidak cocok
+-  **[KS]** ∆W-SPORT∆ tidak cocok
+-  **[KS]** ∆CBS SPORTS∆ tidak cocok
+-  **[KS]** ∆FTF SPORTS∆ tidak cocok
+-  **[KS]** ∆RYZ SPORTS NETWORK∆ tidak cocok
+-  **[KS]** ∆SWERVE WOMENS SPORTS∆ tidak cocok
+-  **[KS]** ∆SPORTSGRID∆ tidak cocok
+-  **[KS]** ∆WOMEN'S SPORTS NETWORK∆ tidak cocok
+-  **[KS]** ∆CHGO SPORTS∆ tidak cocok
+-  **[KS]** ∆PHLY SPORTS∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1 ID∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2 ID∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3 ID∆ tidak cocok
+-  **[KS]** ∆FIGHT SPORTS∆ tidak cocok
+-  **[KS]** ∆SPOTV 2 ID∆ tidak cocok
+-  **[KS]** ∆WEDOTV SPORTS∆ tidak cocok
+-  **[KS]** ∆ONE SPORTS∆ tidak cocok
+-  **[KS]** ∆TAP SPORTS∆ tidak cocok
+-  **[KS]** ∆PREMIER SPORTS∆ tidak cocok
+-  **[KS]** ∆EDGE SPORT∆ tidak cocok
+-  **[KS]** ∆SOLAR SPORTS∆ tidak cocok
+-  **[KS]** ∆T SPORTS 7∆ tidak cocok
+-  **[KS]** ∆SBS SPORTS∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1 AU∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 2 AU∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 3 AU∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS N SPANYOL∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS 1 SPANYOL∆ tidak cocok
+-  **[KS]** ∆SKY BUNDESLIGA 3∆ tidak cocok
+-  **[KS]** ∆SKY BUNDESLIGA 4∆ tidak cocok
+-  **[KS]** ∆SKY BUNDESLIGA 5∆ tidak cocok
+-  **[KS]** ∆SKY SPORT PREMIER LEAGUE∆ tidak cocok
+-  **[KS]** ∆SKY SPORTS PREMIER LEAGUE∆ tidak cocok
+-  **[KS]** ∆SKY SPORT F1∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 1∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 2∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 3∆ tidak cocok
+-  **[KS]** ∆TNT SPORTS 4∆ tidak cocok
+-  **[KS]** ∆SPOTV TH∆ tidak cocok
+-  **[KS]** ∆SPORTV∆ tidak cocok
+-  **[KS]** ∆SPORTV2∆ tidak cocok
+-  **[KS]** ∆DSPORTS∆ tidak cocok
+-  **[KS]** ∆DSPORTS2∆ tidak cocok
+-  **[KS]** ∆DSPORTS+∆ tidak cocok
+-  **[KS]** ∆NOVA SPORT 1∆ tidak cocok
+-  **[KS]** ∆NOVA SPORT 2∆ tidak cocok
+-  **[KS]** ∆SPORT 1∆ tidak cocok
+-  **[KS]** ∆SPORT 2∆ tidak cocok
+-  **[KS]** ∆RTVS SPORT∆ tidak cocok
+-  **[KS]** ∆EUROSPORT 1 SLOVAKIA∆ tidak cocok
+-  **[KS]** ∆EUROSPORT 2 SLOVAKIA∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 1∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 2∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 3∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 4∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 5∆ tidak cocok
+-  **[KS]** ∆FOX SPORTS UK∆ tidak cocok
+-  **[KS]** ∆ONE CHAMPIONSHIP | SERVER 1∆ tidak cocok
+-  **[KS]** ∆ONE CHAMPIONSHIP | SERVER 2∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 4∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 5∆ tidak cocok
+-  **[KS]** ∆FOX2 SPORTS∆ tidak cocok
+-  **[KS]** ∆T SPORTS∆ tidak cocok
+-  **[KS]** ∆SPOTV 2 PH∆ tidak cocok
+-  **[KS]** ∆TRUE SPORTS 5∆ tidak cocok
+-  **[KS]** ∆TRUE SPORTS 7∆ tidak cocok
+-  **[KS]** ∆FUBO SPORTS∆ tidak cocok
+-  **[KS]** ∆PRIMA SPORTS 1∆ tidak cocok
+-  **[KS]** ∆FUBO SPORTS∆ tidak cocok
+-  **[KS]** ∆PREMIER SPORTS 2∆ tidak cocok
+-  **[KS]** ∆BEIN SPORTS ID 2∆ tidak cocok
+-  **[KS]** ∆SPOTV PH∆ tidak cocok
+-  **[KS]** ∆SPOTV TH∆ tidak cocok
+-  **[KS]** ∆THE NBA CHANNEL∆ tidak cocok
 
 ---
 
