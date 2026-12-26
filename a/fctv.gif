@@ -1,69 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="New_Zealand_vs_Australia" tvg-logo="" group-title="livectv [vip tes]",New Zealand vs Australia [vip tes]
+#EXTINF:-1 tvg-id="PT_Prachuap_FC_vs_Ayutthaya_United" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/568f4b544f3d286be88ecffebb132726.png!w80" group-title="livectv [vip tes]",PT Prachuap FC vs Ayutthaya United [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/78nr1p25nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050447/index.m3u8
-#EXTINF:-1 tvg-id="M_A4S_Koh_Kood_Cabana_vs_Diamond_Food_Fine_Chef" tvg-logo="" group-title="livectv [vip tes]",M A4S Koh Kood Cabana vs Diamond Food Fine Chef [vip tes]
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/37n99r78nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047257.m3u8
+#EXTINF:-1 tvg-id="Test_Series_South_Africa_vs_England" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/cricket/competition/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80" group-title="livectv [vip tes]",Test Series South Africa vs England [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/451n2op4nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1049857.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/9726qqppnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050965/index.m3u8
 #EXTINF:-1 tvg-id="Perth_Scorchers_vs_Melbourne_Stars" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/cricket/competition/04730b30c473d2ffdb8552d179927eee.png!w80" group-title="livectv [vip tes]",Perth Scorchers vs Melbourne Stars [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/s88104p7nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047223/index.m3u8
-#EXTINF:-1 tvg-id="Test_Series_South_Africa_vs_England" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/cricket/competition/7d82975f4b3354e8b70c04bf8dc0ba02.png!w80" group-title="livectv [vip tes]",Test Series South Africa vs England [vip tes]
+#EXTINF:-1 tvg-id="New_Zealand_vs_Australia" tvg-logo="" group-title="livectv [vip tes]",New Zealand vs Australia [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/59917r09nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050592/index.m3u8
-#EXTINF:-1 tvg-id="Dong_Nai_City_vs_Da_Nang_Youth" tvg-logo="" group-title="livectv [vip tes]",Dong Nai City vs Da Nang Youth [vip tes]
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/78nr1p25nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050447/index.m3u8
+#EXTINF:-1 tvg-id="Jiutai_Rural_Commercial_Bank_vs_Beijing_Royal_Fighters" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/c9fb45931aa7e6c7f04f5c8a2f6b8d43.png!w80" group-title="livectv [vip tes]",Jiutai Rural Commercial Bank vs Beijing Royal Fighters [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/r47p5o54nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050642.m3u8
-#EXTINF:-1 tvg-id="Maik_Ze_Fendi_vs_Fenerbah" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/cbedbc618c7bfec7f61f9a5412d03390.png!w80" group-title="livectv [vip tes]",Maik Ze Fendi vs Fenerbah [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/8196522qnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050833/index.m3u8
-#EXTINF:-1 tvg-id="Ho_Chi_Minh_City_vs_Thai_Nguyen" tvg-logo="" group-title="livectv [vip tes]",Ho Chi Minh City vs Thai Nguyen [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/nr84o744nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050640.m3u8
-#EXTINF:-1 tvg-id="Ha_Tinh_vs_Vinh_Long" tvg-logo="" group-title="livectv [vip tes]",Ha Tinh vs Vinh Long [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/n937sp76nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050637.m3u8
-#EXTINF:-1 tvg-id="Perth_vs_Adelaide_Giants" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/baseball/competition/cb92ea98631cdf57b17ddc18d6feb326.png!w80" group-title="livectv [vip tes]",Perth vs Adelaide Giants [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/s1q3qsr0nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047217.m3u8
-#EXTINF:-1 tvg-id="W_3M_Film_vs_RSU" tvg-logo="" group-title="livectv [vip tes]",W 3M Film vs RSU [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/6421r49onUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1049859.m3u8
-#EXTINF:-1 tvg-id="Buriram_United_vs_True_Bangkok_United" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/568f4b544f3d286be88ecffebb132726.png!w80" group-title="livectv [vip tes]",Buriram United vs True Bangkok United [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/3o7sqs53nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047239.m3u8
-#EXTINF:-1 tvg-id="Phrae_United_FC_vs_Chiangmai_United_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/d2f9575cacf67f4141fc8dc62f311696.png!w80" group-title="livectv [vip tes]",Phrae United FC vs Chiangmai United FC [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/n552q782nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047237.m3u8
-#EXTINF:-1 tvg-id="Tiffy_Army_FC_vs_Preah_Khan_Reach_Svay_Rieng_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/0dce8bd82890630514bafbf170f99f5e.png!w80" group-title="livectv [vip tes]",Tiffy Army FC vs Preah Khan Reach Svay Rieng FC [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/57p0090nnUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047229.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q866oo48nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047949/index.m3u8
 #EXTINF:-1 tvg-id="Kanchanaburi_Power_FC_vs_Nongbua_Pitchaya_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/d2f9575cacf67f4141fc8dc62f311696.png!w80" group-title="livectv [vip tes]",Kanchanaburi Power FC vs Nongbua Pitchaya FC [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -74,41 +34,26 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/39pp6orqnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047951/index.m3u8
-#EXTINF:-1 tvg-id="Ziraat_Bankasi_vs_Istanbul_GSK" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/90b5d58d5ff5583d0a40a4cc91909172.png!w80" group-title="livectv [vip tes]",Ziraat Bankasi vs Istanbul GSK [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/674750o8nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047242/index.m3u8
-#EXTINF:-1 tvg-id="Hidden_Warriors__vs_3F_Galaxy_By_Bda" tvg-logo="" group-title="livectv [vip tes]",Hidden Warriors  vs 3F Galaxy By Bda [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/r177n4ssnUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050593.m3u8
-#EXTINF:-1 tvg-id="MBA_Moscow_Women_vs_VLSU_Vladimir_University_Women" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/c3166941c3c0bf1b5d8291732391ba17.png!w80" group-title="livectv [vip tes]",MBA Moscow Women vs VLSU Vladimir University Women [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/sop75223nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047953/index.m3u8
-#EXTINF:-1 tvg-id="PT_Prachuap_FC_vs_Ayutthaya_United" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/568f4b544f3d286be88ecffebb132726.png!w80" group-title="livectv [vip tes]",PT Prachuap FC vs Ayutthaya United [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/37n99r78nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1047257.m3u8
 #EXTINF:-1 tvg-id="Shanghai_Blackbird_vs_Shandong_Honey_Badger" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.png!w80" group-title="livectv [vip tes]",Shanghai Blackbird vs Shandong Honey Badger [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/3813sqr1nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1049605/index.m3u8
-#EXTINF:-1 tvg-id="Jiutai_Rural_Commercial_Bank_vs_Beijing_Royal_Fighters" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/c9fb45931aa7e6c7f04f5c8a2f6b8d43.png!w80" group-title="livectv [vip tes]",Jiutai Rural Commercial Bank vs Beijing Royal Fighters [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q866oo48nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047949/index.m3u8
 #EXTINF:-1 tvg-id="Shanxi_Fenjiu_vs_Qingdao_Guoxin_Aquatic_Products" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/c9fb45931aa7e6c7f04f5c8a2f6b8d43.png!w80" group-title="livectv [vip tes]",Shanxi Fenjiu vs Qingdao Guoxin Aquatic Products [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q43r7s95nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047947/index.m3u8
+#EXTINF:-1 tvg-id="Hidden_Warriors__vs_3F_Galaxy_By_Bda" tvg-logo="" group-title="livectv [vip tes]",Hidden Warriors  vs 3F Galaxy By Bda [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/r177n4ssnUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050593.m3u8
+#EXTINF:-1 tvg-id="Garudayaksa_FC_vs_Isenmulang_Kalteng" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png!w80" group-title="livectv [vip tes]",Garudayaksa FC vs Isenmulang Kalteng [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/7r4nso8nnUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047264.m3u8
 #EXTINF:-1 tvg-id="Beijing_Shougang_vs_Guangdong_Dongguan_Dayi" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/c9fb45931aa7e6c7f04f5c8a2f6b8d43.png!w80" group-title="livectv [vip tes]",Beijing Shougang vs Guangdong Dongguan Dayi [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -124,16 +69,6 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/on8p6nr3nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047282.m3u8
-#EXTINF:-1 tvg-id="Muangthong_United_vs_Chanthaburi_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/d2f9575cacf67f4141fc8dc62f311696.png!w80" group-title="livectv [vip tes]",Muangthong United vs Chanthaburi FC [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q2098r90nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047280.m3u8
-#EXTINF:-1 tvg-id="Garudayaksa_FC_vs_Isenmulang_Kalteng" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png!w80" group-title="livectv [vip tes]",Garudayaksa FC vs Isenmulang Kalteng [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/7r4nso8nnUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047264.m3u8
 #EXTINF:-1 tvg-id="FUS_Rabat_Women_vs_WAC_Casablanca__W_" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a866852b22c974f8b9c1ad13937dc3c7.png!w80" group-title="livectv [vip tes]",FUS Rabat Women vs WAC Casablanca (W) [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -143,12 +78,22 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/514n491snUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050962.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/46868206nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050975.m3u8
 #EXTINF:-1 tvg-id="HK_JinNiu_vs_Jiangsu_Yannan_Suke" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/89c4ae7c1e21e4219149a70f6faab848.png!w80" group-title="livectv [vip tes]",HK JinNiu vs Jiangsu Yannan Suke [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/01501ss6nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1049603/index.m3u8
+#EXTINF:-1 tvg-id="Muangthong_United_vs_Chanthaburi_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/d2f9575cacf67f4141fc8dc62f311696.png!w80" group-title="livectv [vip tes]",Muangthong United vs Chanthaburi FC [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q2098r90nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047280.m3u8
+#EXTINF:-1 tvg-id="c_ninh_vs_Youth_BC_Information___B" tvg-logo="" group-title="livectv [vip tes]",c ninh vs Youth BC Information - B [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q3ro1r24nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050638.m3u8
 #EXTINF:-1 tvg-id="Cong_An_Ho_Chi_Minh_City_vs_Truong_Tuoi_Dong_Nai" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png!w80" group-title="livectv [vip tes]",Cong An Ho Chi Minh City vs Truong Tuoi Dong Nai [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -164,31 +109,11 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/797o2rq4nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050960.m3u8
-#EXTINF:-1 tvg-id="c_ninh_vs_Youth_BC_Information___B" tvg-logo="" group-title="livectv [vip tes]",c ninh vs Youth BC Information - B [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q3ro1r24nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050638.m3u8
-#EXTINF:-1 tvg-id="Bolton_Wanderers_vs_Burnley" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/349caefc8ea220e4e840776502a67d90.png!w80" group-title="livectv [vip tes]",Bolton Wanderers vs Burnley [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q27r5p83nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047422/index.m3u8
 #EXTINF:-1 tvg-id="Aston_Villa_vs_Leeds_United" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/42703a6d65494454a252c12de6606767.png!w80" group-title="livectv [vip tes]",Aston Villa vs Leeds United [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/60o612o4nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050961.m3u8
-#EXTINF:-1 tvg-id="Singha_Chiangrai_United_vs_Rayong_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/568f4b544f3d286be88ecffebb132726.png!w80" group-title="livectv [vip tes]",Singha Chiangrai United vs Rayong FC [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/37284r94nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047344.m3u8
-#EXTINF:-1 tvg-id="Debre_Birhan_Ketema_vs_Batu_Ketema" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/30a07d99f1e998754b127edb48f9fbd9.png!w80" group-title="livectv [vip tes]",Debre Birhan Ketema vs Batu Ketema [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/98506149nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050944/index.m3u8
 #EXTINF:-1 tvg-id="Muang_Loei_United_vs_Mahasarakham_SBT_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/d2f9575cacf67f4141fc8dc62f311696.png!w80" group-title="livectv [vip tes]",Muang Loei United vs Mahasarakham SBT FC [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
@@ -199,13 +124,73 @@ https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGok
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q27r5p83nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047422/index.m3u8
-#EXTINF:-1 tvg-id="Club_Brugge_vs_RC_Sporting_Charleroi" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a9eb31c940c541218492e72d24baddad.png!w80" group-title="livectv [vip tes]",Club Brugge vs RC Sporting Charleroi [vip tes]
+#EXTINF:-1 tvg-id="Singha_Chiangrai_United_vs_Rayong_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/568f4b544f3d286be88ecffebb132726.png!w80" group-title="livectv [vip tes]",Singha Chiangrai United vs Rayong FC [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/o18rqns1nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1048057/index.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/37284r94nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1047344.m3u8
+#EXTINF:-1 tvg-id="Debre_Birhan_Ketema_vs_Batu_Ketema" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/30a07d99f1e998754b127edb48f9fbd9.png!w80" group-title="livectv [vip tes]",Debre Birhan Ketema vs Batu Ketema [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/98506149nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050944/index.m3u8
+#EXTINF:-1 tvg-id="Al_Thaid_vs_Al_Bataeh" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/684a3d03405f1e1f3db1a06088745316.png!w80" group-title="livectv [vip tes]",Al Thaid vs Al Bataeh [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/32456q6onUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047394/index.m3u8
+#EXTINF:-1 tvg-id="Galatasaray_S_K__vs_Turk_Telekom" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/cbedbc618c7bfec7f61f9a5412d03390.png!w80" group-title="livectv [vip tes]",Galatasaray S.K. vs Turk Telekom [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/r92sop1snUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1050951/index.m3u8
+#EXTINF:-1 tvg-id="Al_Jazira_Al_Hamra_vs_FC_Palm_City" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/684a3d03405f1e1f3db1a06088745316.png!w80" group-title="livectv [vip tes]",Al-Jazira Al-Hamra vs FC Palm City [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/9o029op2nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047392/index.m3u8
+#EXTINF:-1 tvg-id="Vegas_vs_Etoile_du_Congo" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/c8e75a494838c9f596b0b4a7ec6e3e63.png!w80" group-title="livectv [vip tes]",Vegas vs Etoile du Congo [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/4o61n25onUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047454/index.m3u8
+#EXTINF:-1 tvg-id="Oman_Club_vs_Al_Seeb_SC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/4d8f23952227a600b864dee412333967.png!w80" group-title="livectv [vip tes]",Oman Club vs Al Seeb SC [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/p7r9rqopnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047396/index.m3u8
+#EXTINF:-1 tvg-id="Bnei_Sakhnin_vs_Hapoel_Beer_Sheva" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/55d826dc58a5ef261a6211e24fbfa397.png!w80" group-title="livectv [vip tes]",Bnei Sakhnin vs Hapoel Beer Sheva [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/7p5930o6nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1048160/index.m3u8
+#EXTINF:-1 tvg-id="Qarabag_Khankendi_vs_Al_Shimali" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/092b49b1b266eaea82f56d9980f3c574.png!w80" group-title="livectv [vip tes]",Qarabag Khankendi vs Al Shimali [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/06qqr7nrnUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047439/index.m3u8
+#EXTINF:-1 tvg-id="Altekma_vs_Fenerbahce" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/90b5d58d5ff5583d0a40a4cc91909172.png!w80" group-title="livectv [vip tes]",Altekma vs Fenerbahce [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/9o84r421nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047452/index.m3u8
 #EXTINF:-1 tvg-id="Sheffield_United_vs_Middlesbrough" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/349caefc8ea220e4e840776502a67d90.png!w80" group-title="livectv [vip tes]",Sheffield United vs Middlesbrough [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/797o2rq4nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1050960.m3u8
+#EXTINF:-1 tvg-id="Bolton_Wanderers_vs_Burnley" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/349caefc8ea220e4e840776502a67d90.png!w80" group-title="livectv [vip tes]",Bolton Wanderers vs Burnley [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q27r5p83nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1047422/index.m3u8
+#EXTINF:-1 tvg-id="Club_Brugge_vs_RC_Sporting_Charleroi" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a9eb31c940c541218492e72d24baddad.png!w80" group-title="livectv [vip tes]",Club Brugge vs RC Sporting Charleroi [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/o18rqns1nUE0pQbiY3OfLKxhZGO4p3EgZv50o3N%253D/hedy/sx_1048057/index.m3u8
+#EXTINF:-1 tvg-id="Aston_Villa_vs_Leeds_United" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/42703a6d65494454a252c12de6606767.png!w80" group-title="livectv [vip tes]",Aston Villa vs Leeds United [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/60o612o4nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1050961.m3u8
