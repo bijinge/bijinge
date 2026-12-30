@@ -1,51 +1,66 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Brisbane_Roar_vs_Perth_Glory" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a84499fb6fbf42729271d6b70d22492d.png!w80" group-title="livectv [vip tes]",Brisbane Roar vs Perth Glory [vip tes]
+#EXTINF:-1 tvg-id="Perth_Lynx_Women_vs_Melbourne_Boomers_Women" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/adfacd9ff5bd3d2c98649d33a48acd92.png!w80" group-title="livectv [vip tes]",Perth Lynx Women vs Melbourne Boomers Women [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/060o57o0nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1054838/index.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/07p7p3r7nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1053661/index.m3u8
 #EXTINF:-1 tvg-id="England_vs_South_Africa" tvg-logo="" group-title="livectv [vip tes]",England vs South Africa [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/p12sos35nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1053929/index.m3u8
-#EXTINF:-1 tvg-id="SHB_Da_Nang_U19_vs_HVBD_Nutifood_U19" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/ec45baab7f3e2272e3da4875fdf785b9.png!w80" group-title="livectv [vip tes]",SHB Da Nang U19 vs HVBD Nutifood U19 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/8n72r104nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1055689.m3u8
-#EXTINF:-1 tvg-id="TT_Gia_Lai__15_00_30_12_2026_vs_GI" tvg-logo="" group-title="livectv [vip tes]",TT Gia Lai |15:00-30.12.2026 vs GI [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/0op80773nUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1055546.m3u8
 #EXTINF:-1 tvg-id="Perth_Scorchers_vs_Sydney_Thunder" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/cricket/competition/04730b30c473d2ffdb8552d179927eee.png!w80" group-title="livectv [vip tes]",Perth Scorchers vs Sydney Thunder [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/s0n800q6nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1055647/index.m3u8
+#EXTINF:-1 tvg-id="Ulsan_Mobis_Phoebus_vs_Daegu_KOGAS_Pegasus" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/f841aa3bd3c2aeffca04f78bfaeecaf7.png!w80" group-title="livectv [vip tes]",Ulsan Mobis Phoebus vs Daegu KOGAS Pegasus [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/3oq07916nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1054552/index.m3u8
+#EXTINF:-1 tvg-id="Thanh_Hoa_U19_vs_Song_Lam_Nghe_An_U19" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/ec45baab7f3e2272e3da4875fdf785b9.png!w80" group-title="livectv [vip tes]",Thanh Hoa U19 vs Song Lam Nghe An U19 [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q9pon979nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1055497.m3u8
+#EXTINF:-1 tvg-id="BNK_Sum_Women_vs_Sinhan_Bank_S_Birds" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/4e9c38d3348a4a7a33ed282d12145c22.png!w80" group-title="livectv [vip tes]",BNK Sum Women vs Sinhan Bank S-Birds [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/028600q5nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1054550/index.m3u8
+#EXTINF:-1 tvg-id="Brisbane_Roar_vs_Perth_Glory" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a84499fb6fbf42729271d6b70d22492d.png!w80" group-title="livectv [vip tes]",Brisbane Roar vs Perth Glory [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/42s1r73pnUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1055621/index.m3u8
 #EXTINF:-1 tvg-id="New_Zealand_vs_Australia" tvg-logo="" group-title="livectv [vip tes]",New Zealand vs Australia [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
 https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/p87q8qo8nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1055541/index.m3u8
-#EXTINF:-1 tvg-id="Ayutthaya_FC_vs_Ratchaburi_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/6b2dff569b6aabac57cf11a5279b4ccf.png!w80" group-title="livectv [vip tes]",Ayutthaya FC vs Ratchaburi FC [vip tes]
+#EXTINF:-1 tvg-id="Suwon_KEPCO_Vixtorm_vs_Rush___Cash" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/6645290b650ff4c939b50c21a3dbad46.png!w80" group-title="livectv [vip tes]",Suwon KEPCO Vixtorm vs Rush & Cash [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/s3s8r68rnUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1053392.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/p585n515nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1053855.m3u8
+#EXTINF:-1 tvg-id="IBK_Women_vs_Daejeon_KGC_Women" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/4286a09b03f2374add7e6125d3f14ca5.png!w80" group-title="livectv [vip tes]",IBK Women vs Daejeon KGC Women [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/1q6np2o3nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1053857.m3u8
+#EXTINF:-1 tvg-id="Nagasaki_verka_vs_Akita_Northern_Happinets" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/basketball/competition/9a7a56a8f76cf7d415b774616af1e4f0.png!w80" group-title="livectv [vip tes]",Nagasaki verka vs Akita Northern Happinets [vip tes]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
+#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/27on0n88nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1053666/index.m3u8
 #EXTINF:-1 tvg-id="Brisbane_Roar_vs_Perth_Glory" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/a84499fb6fbf42729271d6b70d22492d.png!w80" group-title="livectv [vip tes]",Brisbane Roar vs Perth Glory [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/060o57o0nUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1054838/index.m3u8
-#EXTINF:-1 tvg-id="Ayutthaya_FC_vs_Ratchaburi_FC" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/6b2dff569b6aabac57cf11a5279b4ccf.png!w80" group-title="livectv [vip tes]",Ayutthaya FC vs Ratchaburi FC [vip tes]
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/42s1r73pnUE0pQbiY3OfLKxhZGO4p3EgZl50o3N%253D/hedy/sx_1055621/index.m3u8
+#EXTINF:-1 tvg-id="Thanh_Hoa_U19_vs_Song_Lam_Nghe_An_U19" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/ec45baab7f3e2272e3da4875fdf785b9.png!w80" group-title="livectv [vip tes]",Thanh Hoa U19 vs Song Lam Nghe An U19 [vip tes]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
 #EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/s3s8r68rnUE0pQbiY3A4YKEmZQNkYwA4p3EgZv5iozH%253D/super/3x_1053392.m3u8
-#EXTINF:-1 tvg-id="SHB_Da_Nang_U19_vs_HVBD_Nutifood_U19" tvg-logo="https://logos1.tcpwe138stya.ru/aelogo/football/competition/ec45baab7f3e2272e3da4875fdf785b9.png!w80" group-title="livectv [vip tes]",SHB Da Nang U19 vs HVBD Nutifood U19 [vip tes]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://morgan01bp.l3qeezeachv2i683fast.cfd
-#EXTVLCOPT:http-referrer=https://morgan01bp.l3qeezeachv2i683fast.cfd/
-https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/8n72r104nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1055689.m3u8
+https://exsample.d-n-s.name/fctv.php/token-cEV5yriTffeGvDF6yvY5yzqAlMPWjSrjOSGokKBJQjiks-bMHUJED40yrhVWXlEZQHfbxTFnlvx1IsAKF0FAusljTg..b/cfall/s2001/v3b/q9pon979nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%253D/super/3x_1055497.m3u8
